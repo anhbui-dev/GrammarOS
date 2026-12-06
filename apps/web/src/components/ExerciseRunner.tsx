@@ -111,7 +111,7 @@ export function ExerciseRunner({
             </label>
           ) : out ? null : (
             <RuledInput value={response} onChange={setResponse} onSubmit={submit} autoFocus
-              rows={ex.type === "concept" ? 4 : 2}
+              rows={10}
               label={ex.type === "error_correction" ? vi.ex.fixHere : vi.ex.writeHere} />
           )}
         </div>
@@ -367,7 +367,7 @@ export function ErrorRewrite({
           <AnnotatedSentence text={text}
             marks={marksFromIssues(text, (out.feedback.issues ?? []).map((i) => ({ ...i, explanation: i.explanation_vi })))} />
         ) : (
-          <RuledInput value={text} onChange={setText} onSubmit={submit} label={vi.ex.writeHere} rows={2} autoFocus />
+          <RuledInput value={text} onChange={setText} onSubmit={submit} label={vi.ex.writeHere} rows={10} autoFocus />
         )}
         <div className="mt-5 flex items-center gap-6">
           {!out && <Button variant="primary" onClick={submit} disabled={!text.trim() || busy}>{vi.errorItem.submit}</Button>}

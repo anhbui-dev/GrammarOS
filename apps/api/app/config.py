@@ -1,5 +1,6 @@
 from pathlib import Path
 
+from pydantic import field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -20,6 +21,15 @@ class Settings(BaseSettings):
     registration_open: bool = True  # set false on a public deployment once your account exists
     web_origin: str = "http://localhost:3000"
     content_dir: Path = ROOT / "content"
+
+    @field_validator("database_url")
+    @classmethod
+    def _psycopg(cls, v: str) -> str:
+        # hosts like Render hand out postgres:// or postgresql:// URLs; only the psycopg 3 driver is installed
+        for prefix in ("postgres://", "postgresql://"):
+            if v.startswith(prefix):
+                return "postgresql+psycopg://" + v[len(prefix):]
+        return v
 
 
 settings = Settings()
