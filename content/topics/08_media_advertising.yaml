@@ -1,0 +1,387 @@
+id: topic_media_advertising
+title: Media and Advertising
+title_vi: Truyền thông và quảng cáo
+order: 8
+review_status: published
+content_version: 1
+last_verified_at: 2026-12-06
+reviewer_note: "AI soạn và duyệt ngày 2026-12-06 sau khi đọc thật các nguồn ghi ở sources (ASA/CAP, WHO, Reuters Institute, RSF, LDOCE). Ofcom (trang public service broadcasting) và Council of Europe trả 403, bbc.com không tải được, UNESCO trả 404, nên không dùng. Đã xác nhận từ nguồn: ASA/CAP coi trẻ em là người dưới 16 tuổi, cấm quảng cáo kêu gọi trực tiếp trẻ em mua sản phẩm hoặc thuyết phục cha mẹ mua cho chúng (rule 5.4.2), cấm nội dung có thể gây hại cho trẻ, và không cho quảng cáo đồ ăn nhiều chất béo, đường, muối (HFSS) trên kênh có hơn một phần tư khán giả dưới 16 tuổi; trên mạng, tuổi do người dùng tự khai thường không đủ để chứng minh quảng cáo không nhắm vào trẻ. WHO (Healthy diet) khuyến nghị chính phủ dùng công cụ bắt buộc để bảo vệ trẻ khỏi tác hại của quảng cáo thực phẩm. ASA (Influencers' guide) nói khán giả muốn minh bạch hơn về quan hệ thương mại của người có ảnh hưởng, và công khai quảng cáo giúp người tiêu dùng chọn lựa có hiểu biết. Reuters Institute Digital News Report 2025: dùng TV, báo in, trang tin truyền thống tiếp tục giảm, mạng xã hội và video tăng, người trẻ dựa vào mạng xã hội nhiều nhất; lo ngại về thông tin sai lệch vẫn cao, người có ảnh hưởng (influencers) và chính trị gia bị coi là nguồn đe dọa lớn nhất, Facebook và TikTok bị coi là nơi lan truyền chính; tỷ lệ trả tiền đọc tin trực tuyến đứng yên ở mức thấp (dưới một phần năm ở 20 nước giàu), đa số hài lòng với tin miễn phí; đài công cộng vẫn là nơi người ta tìm đến để kiểm tra điều gì là thật. Reuters Institute (Public Service News and Digital Media, 2016): đài công cộng hưởng lợi từ việc được tách khỏi ảnh hưởng chính trị trực tiếp; Ba Lan ra luật năm 2016 cho chính phủ quyền bổ nhiệm và bãi nhiệm lãnh đạo đài công cộng; ngân sách đài công cộng giảm ở vài nước. RSF đánh giá tự do báo chí theo năm nhóm chỉ số: chính trị, kinh tế, pháp lý, văn hóa xã hội, an ninh (trang không giải thích chi tiết). CHƯA xác nhận từ nguồn (kiến thức chung): trẻ nhỏ khó nhận ra ý đồ thuyết phục của quảng cáo; quảng cáo làm tăng chi tiêu và vay nợ tiêu dùng, nuôi lối sống tiêu dùng; quảng cáo tài trợ cho chương trình truyền hình miễn phí và báo chí; người nổi tiếng là hình mẫu và ảnh hưởng tới hành vi người trẻ; báo trả phí giúp tòa soạn trả lương phóng viên điều tra; tin miễn phí dựa vào quảng cáo dễ chạy theo lượt xem (clickbait). Không có số liệu trong ví dụ. Không khẳng định ảnh hưởng tới band IELTS. Collocation đã tra trong LDOCE: advertising aimed at (mục advertising), television advertising, advertising campaign, tobacco advertising, have an influence on, a bad influence, a positive influence, political influence, consumer spending, consumer choice, consumer society, consumer demand, consumer debt, the latest news, news story, press reports, press coverage, a free press, the freedom of the press, the quality press, based on misinformation, a positive role model, media celebrities, raise money for good causes (câu ví dụ trong mục celebrity), take out a subscription, cancel your subscription, a subscription fee, television advertising revenues (LDOCE Business, dùng dạng advertising revenue). LDOCE không có 'spread misinformation' và 'celebrity endorsement' nên không dùng. Chưa tra trong từ điển: paywall, fake news, fact-check, public service broadcaster (lấy theo cách dùng của Reuters Institute)."
+sources:
+  - id: asa_children_targeting
+    publisher: Advertising Standards Authority / CAP (UK)
+    title: "Children: Targeting"
+    url: https://www.asa.org.uk/advice-online/children-targeting.html
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: asa_influencers_guide
+    publisher: Advertising Standards Authority / CAP (UK)
+    title: Influencers' guide to making clear that ads are ads
+    url: https://www.asa.org.uk/resource/influencers-guide.html
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: who_healthy_diet
+    publisher: World Health Organization
+    title: Healthy diet (fact sheet)
+    url: https://www.who.int/news-room/fact-sheets/detail/healthy-diet
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: reuters_dnr_2025_summary
+    publisher: Reuters Institute for the Study of Journalism
+    title: Digital News Report 2025 - Executive summary
+    url: https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: reuters_psm_2016
+    publisher: Reuters Institute for the Study of Journalism
+    title: Public Service News and Digital Media (2016)
+    url: https://reutersinstitute.politics.ox.ac.uk/digital-news-report/archive/publications/2016/public-service-news-and-digital-media/index.html
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: rsf_index
+    publisher: Reporters Without Borders (RSF)
+    title: World Press Freedom Index
+    url: https://rsf.org/en/index
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_advertising
+    publisher: Longman Dictionary of Contemporary English
+    title: advertising (collocations)
+    url: https://www.ldoceonline.com/dictionary/advertising
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_advertisement
+    publisher: Longman Dictionary of Contemporary English
+    title: advertisement (collocations)
+    url: https://www.ldoceonline.com/dictionary/advertisement
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_consumer
+    publisher: Longman Dictionary of Contemporary English
+    title: consumer (collocations)
+    url: https://www.ldoceonline.com/dictionary/consumer
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_news
+    publisher: Longman Dictionary of Contemporary English
+    title: news (collocations)
+    url: https://www.ldoceonline.com/dictionary/news
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_press
+    publisher: Longman Dictionary of Contemporary English
+    title: press (collocations)
+    url: https://www.ldoceonline.com/dictionary/press
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_misinformation
+    publisher: Longman Dictionary of Contemporary English
+    title: misinformation
+    url: https://www.ldoceonline.com/dictionary/misinformation
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_celebrity
+    publisher: Longman Dictionary of Contemporary English
+    title: celebrity
+    url: https://www.ldoceonline.com/dictionary/celebrity
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_role_model
+    publisher: Longman Dictionary of Contemporary English
+    title: role model
+    url: https://www.ldoceonline.com/dictionary/role-model
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_influence
+    publisher: Longman Dictionary of Contemporary English
+    title: influence (collocations)
+    url: https://www.ldoceonline.com/dictionary/influence
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_subscription
+    publisher: Longman Dictionary of Contemporary English
+    title: subscription (collocations)
+    url: https://www.ldoceonline.com/dictionary/subscription
+    variety: en-GB
+    retrieved_at: 2026-12-06
+core_concepts:
+  - term: misinformation
+    meaning_vi: "Thông tin sai, nhất là khi được tung ra có chủ ý để lừa người khác (LDOCE)."
+  - term: public service broadcaster
+    meaning_vi: "Đài phát thanh, truyền hình công cộng, phục vụ lợi ích chung chứ không chỉ chạy theo lợi nhuận."
+  - term: press freedom
+    meaning_vi: "Tự do báo chí: nhà báo được đưa tin, bình luận mà không bị chính quyền kiểm soát hay đe dọa."
+  - term: paywall
+    meaning_vi: "Rào trả phí: phải trả tiền hoặc đăng ký mới đọc được bài trên trang báo điện tử."
+  - term: consumerism
+    meaning_vi: "Lối sống coi việc mua sắm, sở hữu đồ vật là trung tâm."
+clusters:
+  - id: media_children_advertising
+    claim: "Advertising aimed at young children should be strictly regulated."
+    explanation: "Trẻ nhỏ dễ tin lời quảng cáo và thường đòi cha mẹ mua thứ mình thấy trên màn hình, nhất là đồ ăn vặt và đồ chơi."
+    mechanism: "Adverts encourage children to ask their parents for products, so the pressure to buy moves from the advertiser to the family."
+    consequence: "Families may spend more than they planned, and children may eat more unhealthy snacks."
+    example: "In the UK, adverts must not tell children directly to buy a product or to ask their parents to buy it for them."
+    limitation: "A complete ban is hard to enforce online, because children often use platforms and accounts meant for adults."
+    counterargument: "Some people argue that parents, not governments, should decide what their children watch, and that adverts help pay for children's programmes."
+    essay_types: [opinion, discussion, problem_solution]
+    planning_frame:
+      - "Topic sentence: nêu lập trường (quản lý chặt hay cấm hẳn)."
+      - "Explanation: vì sao trẻ dễ bị quảng cáo tác động."
+      - "Mechanism: trẻ đòi cha mẹ mua (pester power)."
+      - "Example: quy định của Anh về quảng cáo nhắm vào trẻ em."
+      - "Limitation/Counterargument: khó cấm trên mạng; vai trò của cha mẹ."
+      - "Link-back: trả lời câu hỏi của đề."
+    collocations:
+      - phrase: advertising aimed at children
+        meaning_vi: quảng cáo nhắm vào trẻ em
+        pattern: "advertising aimed at + noun"
+        example: "Many parents want stricter rules on advertising aimed at children."
+      - phrase: television advertising
+        meaning_vi: quảng cáo trên truyền hình
+        pattern: "noun + advertising"
+        example: "Television advertising for sugary snacks is restricted during children's programmes in some countries."
+      - phrase: have an influence on
+        meaning_vi: có ảnh hưởng tới
+        pattern: "have an influence on + noun"
+        example: "Adverts can have an influence on what children want to eat."
+      - phrase: a bad influence
+        meaning_vi: ảnh hưởng xấu
+        pattern: "a + adj + influence"
+        example: "Some parents see cartoon characters selling junk food as a bad influence."
+    sentence_patterns:
+      - function: opinion
+        pattern: "I believe that S + should be + V3 ..."
+        example: "I believe that advertising aimed at young children should be strictly controlled."
+      - function: condition
+        pattern: "If S + V ..., S + will/may + V ..."
+        example: "If unhealthy food adverts are removed from children's programmes, children may ask for fewer snacks."
+    grammar_ids: [grammar_passive_001, grammar_conditionals_001]
+    questions:
+      - "Some people think that all advertising aimed at children should be banned. To what extent do you agree or disagree?"
+      - "Speaking Part 3: Do you think children are more easily influenced by adverts than adults? Why?"
+    confidence: high
+  - id: media_advertising_consumer_spending
+    claim: "Advertising encourages people to buy things they do not really need."
+    explanation: "Quảng cáo gắn sản phẩm với hạnh phúc, thành công, khiến người xem thấy thiếu thốn nếu không mua."
+    mechanism: "Adverts link products with happiness or status, so people feel they must buy them to keep up with others."
+    consequence: "Some households fall into debt, and a consumer society creates more waste."
+    example: "A young worker may buy a new phone every year because adverts make last year's model look old-fashioned."
+    limitation: "Advertising also informs people about new products, prices and offers, which helps them compare and save money."
+    counterargument: "Supporters say advertising increases consumer demand, which creates jobs and supports the economy."
+    essay_types: [opinion, adv_disadv, discussion]
+    planning_frame:
+      - "Topic sentence: quảng cáo thúc đẩy mua sắm không cần thiết."
+      - "Mechanism: gắn sản phẩm với hạnh phúc, địa vị."
+      - "Consequence: nợ tiêu dùng, lãng phí."
+      - "Counterargument: quảng cáo cung cấp thông tin, hỗ trợ kinh tế."
+      - "Link-back: nêu lập trường cân bằng."
+    collocations:
+      - phrase: consumer spending
+        meaning_vi: chi tiêu của người tiêu dùng
+        pattern: "consumer + noun"
+        example: "Large advertising campaigns before holidays can boost consumer spending."
+      - phrase: consumer choice
+        meaning_vi: sự lựa chọn của người tiêu dùng
+        pattern: "consumer + noun"
+        example: "Comparing adverts from different brands can improve consumer choice."
+      - phrase: a consumer society
+        meaning_vi: xã hội tiêu dùng
+        pattern: "a + consumer + noun"
+        example: "In a consumer society, people are often judged by what they own."
+      - phrase: advertising campaign
+        meaning_vi: chiến dịch quảng cáo
+        pattern: "a/an + adj + advertising campaign"
+        example: "The company launched a major advertising campaign to sell its new trainers."
+      - phrase: consumer debt
+        meaning_vi: nợ tiêu dùng
+        pattern: "consumer + noun"
+        example: "Easy credit and constant advertising may lead to a rise in consumer debt."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "By + V-ing ..., S + V ..."
+        example: "By linking products with success, adverts make people feel they need to buy more."
+      - function: concession
+        pattern: "While S + V ..., S + V ..."
+        example: "While advertising helps people compare products, it can also encourage them to spend too much."
+    grammar_ids: [grammar_cause_result_001, grammar_countable_001]
+    questions:
+      - "Advertising encourages people to buy things they do not need. Do the advantages of advertising outweigh the disadvantages?"
+      - "Speaking Part 3: How does advertising affect the way people spend money?"
+    confidence: medium
+  - id: media_social_media_news
+    claim: "Getting news mainly from social media makes people more exposed to false information."
+    explanation: "Trên mạng xã hội, ai cũng có thể đăng tin; bài được chia sẻ nhanh dù chưa ai kiểm chứng."
+    mechanism: "Posts are shared quickly before anyone checks them, and influencers or politicians can reach millions without an editor."
+    consequence: "Some people form opinions that are based on misinformation, and trust in all news may fall."
+    example: "During an election, a false story about a candidate can spread across several platforms within hours."
+    limitation: "Social media also lets people follow breaking news quickly and hear voices that traditional newspapers may ignore."
+    counterargument: "Traditional newspapers are not always reliable either, and many of them now share their own reports on social media."
+    essay_types: [adv_disadv, discussion, problem_solution]
+    planning_frame:
+      - "Topic sentence: tin trên mạng xã hội dễ chứa thông tin sai."
+      - "Explanation: không có biên tập viên kiểm chứng."
+      - "Mechanism: chia sẻ nhanh, người có ảnh hưởng lan truyền."
+      - "Example: tin sai trong mùa bầu cử."
+      - "Counterargument: báo truyền thống cũng có lỗi; mạng xã hội nhanh và đa dạng."
+      - "Link-back: đề xuất kiểm tra nguồn tin."
+    collocations:
+      - phrase: the latest news
+        meaning_vi: tin mới nhất
+        pattern: "the latest + news"
+        example: "Many young people read the latest news on their phones instead of in newspapers."
+      - phrase: news story
+        meaning_vi: bản tin, câu chuyện thời sự
+        pattern: "a + news story"
+        example: "A shocking news story can be shared thousands of times before anyone checks it."
+      - phrase: based on misinformation
+        meaning_vi: dựa trên thông tin sai lệch
+        pattern: "be based on misinformation"
+        example: "Some public fears about vaccines are based on misinformation."
+      - phrase: press reports
+        meaning_vi: tin bài trên báo chí
+        pattern: "according to press reports"
+        example: "According to press reports, the photo had been edited before it went viral."
+    sentence_patterns:
+      - function: comparison
+        pattern: "Compared with + noun, S + V ..."
+        example: "Compared with traditional newspapers, social media spreads stories much faster."
+      - function: trend
+        pattern: "S + have/has been + V-ing ..."
+        example: "Fewer people have been buying printed newspapers, while more have been getting news from social media."
+    grammar_ids: [grammar_comparison_001, grammar_pp_continuous_001]
+    questions:
+      - "More and more people get their news from social media rather than from newspapers or television. Is this a positive or negative development?"
+      - "Speaking Part 3: How can people tell whether a news story is true?"
+    confidence: high
+  - id: media_celebrity_role_models
+    claim: "Celebrities have a strong influence on young people's behaviour and values."
+    explanation: "Người trẻ theo dõi ngôi sao hằng ngày trên mạng nên dễ bắt chước cách ăn mặc, chi tiêu và quan điểm của họ."
+    mechanism: "Young fans follow celebrities online every day, so they copy their clothes, spending habits and opinions."
+    consequence: "A celebrity can be a positive role model, but can also make shallow or risky behaviour look normal."
+    example: "A footballer who talks openly about mental health may encourage young fans to ask for help."
+    limitation: "Many young people are influenced more by parents, teachers and friends than by famous people they never meet."
+    counterargument: "Some argue that celebrities did not choose to be role models and should not be judged more strictly than ordinary people."
+    essay_types: [opinion, discussion, two_part]
+    planning_frame:
+      - "Topic sentence: người nổi tiếng ảnh hưởng mạnh tới người trẻ."
+      - "Mechanism: theo dõi hằng ngày, bắt chước."
+      - "Example: cầu thủ nói về sức khỏe tinh thần."
+      - "Limitation: gia đình, thầy cô vẫn ảnh hưởng nhiều hơn."
+      - "Link-back: trả lời câu hỏi của đề."
+    collocations:
+      - phrase: a positive role model
+        meaning_vi: hình mẫu tích cực
+        pattern: "a + positive + role model"
+        example: "An athlete who trains hard and respects others can be a positive role model."
+      - phrase: media celebrities
+        meaning_vi: người nổi tiếng trên truyền thông
+        pattern: "media + celebrities"
+        example: "Teenagers often copy the fashion choices of media celebrities."
+      - phrase: raise money for good causes
+        meaning_vi: quyên tiền cho mục đích tốt đẹp
+        pattern: "raise money for + noun"
+        example: "Many singers use their fame to raise money for good causes."
+      - phrase: a positive influence
+        meaning_vi: ảnh hưởng tích cực
+        pattern: "a + adj + influence"
+        example: "A famous scientist on television can be a positive influence on young viewers."
+    sentence_patterns:
+      - function: example
+        pattern: "S + V ..., such as + noun ..."
+        example: "Celebrities shape many choices of young people, such as what they wear and buy."
+      - function: contrast
+        pattern: "S + V ...; however, S + V ..."
+        example: "Some stars support charities; however, others make risky behaviour look attractive."
+    grammar_ids: [grammar_relative_clauses_001, grammar_hedging_001]
+    questions:
+      - "Some people think celebrities should behave as role models for young people. To what extent do you agree or disagree?"
+      - "Speaking Part 3: Why do young people often copy famous people?"
+    confidence: medium
+  - id: media_press_freedom_government
+    claim: "News media should be independent of government control."
+    explanation: "Báo chí cần được tự do đưa tin để người dân biết chính quyền đang làm gì và có thể chất vấn."
+    mechanism: "Independent journalists can report on the mistakes of people in power without fear of losing their jobs."
+    consequence: "Citizens get more accurate information, and public trust in the news may be higher."
+    example: "When a government can appoint and dismiss the heads of a public broadcaster, the station may avoid criticising ministers."
+    limitation: "Public broadcasters often need state funding, so complete separation from government is difficult."
+    counterargument: "Some argue that governments must limit harmful content, such as hate speech or dangerous misinformation, during emergencies."
+    essay_types: [opinion, discussion, adv_disadv]
+    planning_frame:
+      - "Topic sentence: báo chí cần độc lập với chính quyền."
+      - "Mechanism: nhà báo phản ánh sai phạm mà không sợ bị trả thù."
+      - "Example: chính phủ bổ nhiệm lãnh đạo đài công cộng."
+      - "Counterargument: nhà nước cần hạn chế nội dung gây hại."
+      - "Link-back: nhà nước tài trợ nhưng không kiểm soát nội dung."
+    collocations:
+      - phrase: a free press
+        meaning_vi: nền báo chí tự do
+        pattern: "a + free + press"
+        example: "A free press allows citizens to question their leaders."
+      - phrase: the freedom of the press
+        meaning_vi: quyền tự do báo chí
+        pattern: "the freedom of the press"
+        example: "Many international groups monitor the freedom of the press in different countries."
+      - phrase: press coverage
+        meaning_vi: sự đưa tin của báo chí
+        pattern: "adj + press coverage"
+        example: "The scandal received a lot of press coverage after journalists found the documents."
+      - phrase: political influence
+        meaning_vi: ảnh hưởng chính trị
+        pattern: "adj + influence"
+        example: "Public broadcasters should be protected from direct political influence."
+    sentence_patterns:
+      - function: concession
+        pattern: "Although S + V ..., S + V ..."
+        example: "Although public broadcasters receive state money, they should decide their own news content."
+      - function: purpose
+        pattern: "S + V ... so that S + can + V ..."
+        example: "Broadcasters need independent boards so that journalists can report without political pressure."
+    grammar_ids: [grammar_passive_001, grammar_concession_001]
+    questions:
+      - "Some people think the government should control what is reported in the media. Others believe the media should be completely free. Discuss both views and give your opinion."
+      - "Speaking Part 3: Why is it important for journalists to be independent?"
+    confidence: medium
+  - id: media_paying_for_news
+    claim: "People should be willing to pay for online news."
+    explanation: "Làm báo tốn kém, nhất là điều tra; nếu không ai trả tiền thì tòa soạn phải sống nhờ quảng cáo hoặc đóng cửa."
+    mechanism: "Subscriptions give news organisations a steady income, so they depend less on advertising and clicks."
+    consequence: "Newspapers can afford careful reporting instead of chasing popular but shallow stories."
+    example: "A local newspaper that readers pay for can keep a reporter at council meetings that free sites rarely cover."
+    limitation: "Most people are happy with free news, and paywalls may leave poorer readers with only low-quality sources."
+    counterargument: "Free news funded by advertising or public money keeps important information open to everyone."
+    essay_types: [opinion, adv_disadv, discussion]
+    planning_frame:
+      - "Topic sentence: nên trả tiền cho tin tức trực tuyến."
+      - "Mechanism: thu nhập ổn định, ít phụ thuộc quảng cáo."
+      - "Consequence: tòa soạn đầu tư vào tin chất lượng."
+      - "Limitation: đa số thích tin miễn phí; người nghèo bị bỏ lại."
+      - "Link-back: kết hợp mô hình trả phí và tin miễn phí thiết yếu."
+    collocations:
+      - phrase: take out a subscription
+        meaning_vi: đăng ký mua dài hạn (báo, tạp chí)
+        pattern: "take out a subscription to + noun"
+        example: "My parents decided to take out a subscription to a national newspaper's website."
+      - phrase: a subscription fee
+        meaning_vi: phí đăng ký
+        pattern: "a + subscription fee"
+        example: "Some readers refuse to pay a subscription fee when other sites offer news for free."
+      - phrase: the quality press
+        meaning_vi: báo chí chất lượng cao
+        pattern: "the quality press"
+        example: "Articles in the quality press usually take longer to research and write."
+      - phrase: advertising revenue
+        meaning_vi: doanh thu quảng cáo
+        pattern: "noun + revenue"
+        example: "When advertising revenue falls, many news websites cut their reporting staff."
+    sentence_patterns:
+      - function: solution
+        pattern: "One way to + V ... is to + V ..."
+        example: "One way to support quality journalism is to pay for a news subscription."
+      - function: condition
+        pattern: "Unless S + V ..., S + will + V ..."
+        example: "Unless readers pay for news, many local newspapers will close."
+    grammar_ids: [grammar_gerund_infinitive_001, grammar_conditionals_001]
+    questions:
+      - "Some people think news on the internet should be free for everyone. Others believe readers should pay for it. Discuss both views and give your opinion."
+      - "Speaking Part 3: Would you pay to read news online? Why or why not?"
+    confidence: high

@@ -1,0 +1,330 @@
+id: topic_environment
+title: Environment
+title_vi: Môi trường
+order: 3
+review_status: published
+content_version: 1
+last_verified_at: 2026-12-06
+reviewer_note: "AI duyệt tự động ngày 2026-12-06 theo yêu cầu người học. Đã đọc thật: WHO (không khí ngoài trời; khí hậu và sức khỏe), IUCN (loài và biến đổi khí hậu), Longman (mục pollution, energy, emission, waste, species, habitat, carbon footprint, recycle). Collocation đã tra trên Longman: air pollution, pollution levels, vehicle emissions, cut emissions, carbon dioxide emissions, renewable energy, clean energy, energy consumption, energy efficiency, store energy, household waste, dispose of waste, recycling plant, endangered species, natural habitat, loss of habitat, reduce your carbon footprint. Chưa xác nhận bằng từ điển: single-use plastic, consumer goods. Đã khớp nguồn: nguồn ô nhiễm không khí (giao thông, công nghiệp, năng lượng, đốt rác) và giải pháp (giao thông công cộng, đi bộ, xe đạp, năng lượng tái tạo, phân loại và tái chế rác) theo WHO; tác động của khí hậu lên sức khỏe và chuyển sang năng lượng sạch theo WHO; mất môi trường sống, khai thác quá mức và biến đổi khí hậu đe dọa loài theo IUCN. Chưa xác nhận từ nguồn (kiến thức chung): rác nhựa ra biển và giới hạn của tái chế nhựa, tính gián đoạn của điện mặt trời/gió, tác động của hàng không giá rẻ và tiêu dùng nhanh, vai trò của thuế carbon. Ví dụ không nêu số liệu."
+sources:
+  - id: who_ambient_air_quality
+    publisher: World Health Organization
+    title: Ambient (outdoor) air pollution - fact sheet
+    url: https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health
+    variety: neutral
+    retrieved_at: 2026-12-06
+  - id: who_climate_health
+    publisher: World Health Organization
+    title: Climate change - fact sheet
+    url: https://www.who.int/news-room/fact-sheets/detail/climate-change-and-health
+    variety: neutral
+    retrieved_at: 2026-12-06
+  - id: iucn_species_climate
+    publisher: IUCN
+    title: Species and climate change - issues brief
+    url: https://www.iucn.org/resources/issues-brief/species-and-climate-change
+    variety: neutral
+    retrieved_at: 2026-12-06
+  - id: ldoce_pollution
+    publisher: Longman Dictionary of Contemporary English
+    title: pollution (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/pollution
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_energy
+    publisher: Longman Dictionary of Contemporary English
+    title: energy (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/energy
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_emission
+    publisher: Longman Dictionary of Contemporary English
+    title: emission (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/emission
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_waste
+    publisher: Longman Dictionary of Contemporary English
+    title: waste (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/waste
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_species
+    publisher: Longman Dictionary of Contemporary English
+    title: species (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/species
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_habitat
+    publisher: Longman Dictionary of Contemporary English
+    title: habitat (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/habitat
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_carbon_footprint
+    publisher: Longman Dictionary of Contemporary English
+    title: carbon footprint (definition and example)
+    url: https://www.ldoceonline.com/dictionary/carbon-footprint
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_recycle
+    publisher: Longman Dictionary of Contemporary English
+    title: recycle (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/recycle
+    variety: en-GB
+    retrieved_at: 2026-12-06
+core_concepts:
+  - term: carbon footprint
+    meaning_vi: "Lượng khí CO2 mà một người hoặc tổ chức tạo ra qua các hoạt động của mình, dùng để đo mức gây hại cho môi trường."
+  - term: renewable energy
+    meaning_vi: "Năng lượng từ nguồn không cạn kiệt như mặt trời, gió, nước."
+  - term: habitat
+    meaning_vi: "Môi trường sống tự nhiên của một loài động vật hoặc thực vật."
+  - term: emissions
+    meaning_vi: "Khí thải (ví dụ CO2, khí từ xe cộ, nhà máy) thải ra không khí."
+clusters:
+  - id: env_climate_government_role
+    claim: "Governments should take the main responsibility for tackling climate change, although individuals also have a role."
+    explanation: "Phần lớn khí thải đến từ năng lượng, giao thông và công nghiệp; chỉ nhà nước mới đủ quyền thay đổi cả hệ thống này."
+    mechanism: "Governments can set laws, taxes and investment that change how a whole country produces energy, while one person can only change their own habits."
+    consequence: "National policies can cut emissions on a much larger scale than individual choices alone."
+    example: "When a city builds a good metro system, thousands of people leave their cars at home without being asked to make a personal sacrifice."
+    limitation: "Laws only work if citizens accept them; unpopular rules such as higher fuel prices often face strong protests."
+    counterargument: "Individual choices still matter, because millions of small changes in energy use and consumption create demand for greener products."
+    essay_types: [opinion, discussion]
+    planning_frame:
+      - "Topic sentence: nhà nước nên chịu trách nhiệm chính."
+      - "Explanation: khí thải chủ yếu đến từ hệ thống năng lượng, giao thông, công nghiệp."
+      - "Mechanism: luật, thuế, đầu tư thay đổi cả hệ thống."
+      - "Example: thành phố xây metro, người dân bớt đi xe riêng."
+      - "Concession + link-back: cá nhân vẫn có vai trò, nhưng nhỏ hơn."
+    collocations:
+      - phrase: cut emissions
+        meaning_vi: cắt giảm khí thải
+        pattern: "cut + noun"
+        example: "Many countries have promised to cut emissions from power stations."
+      - phrase: clean energy
+        meaning_vi: năng lượng sạch
+        pattern: "adj + noun"
+        example: "Governments can offer tax benefits to companies that invest in clean energy."
+      - phrase: energy consumption
+        meaning_vi: mức tiêu thụ năng lượng
+        pattern: "noun + noun"
+        example: "Households can lower their energy consumption by turning off unused devices."
+    sentence_patterns:
+      - function: opinion
+        pattern: "While individuals can + V ..., it is governments that + V ..."
+        example: "While individuals can save energy at home, it is governments that decide how electricity is produced."
+      - function: concession
+        pattern: "Although S + V ..., S + V ..."
+        example: "Although personal habits matter, national policies have a far greater impact on emissions."
+    grammar_ids: [grammar_concession_001, grammar_passive_001, grammar_hedging_001]
+    questions:
+      - "Some people think that the government should be responsible for solving environmental problems, while others believe individuals should take action. Discuss both views and give your opinion."
+      - "Speaking: Do you think ordinary people can do anything to protect the environment?"
+    confidence: medium
+  - id: env_plastic_waste_recycling
+    claim: "Recycling alone cannot solve the problem of plastic waste; people also need to use less plastic."
+    explanation: "Tái chế có ích nhưng không phải mọi loại nhựa đều tái chế được, và nhiều rác không được phân loại đúng."
+    mechanism: "When plastic items are used only once, the amount of waste grows faster than recycling systems can process it."
+    consequence: "Much plastic still ends up in landfill, is burned in the open or escapes into rivers and the sea."
+    example: "A family that buys bottled water every day produces a large bag of plastic each week, even if they put it in the recycling bin."
+    limitation: "Some plastic products, such as medical equipment, are difficult to replace."
+    counterargument: "Better recycling plants and clear sorting rules can recover much more material than today."
+    essay_types: [problem_solution, opinion, two_part]
+    planning_frame:
+      - "Topic sentence: tái chế thôi là chưa đủ."
+      - "Explanation: không phải nhựa nào cũng tái chế được, phân loại kém."
+      - "Mechanism: đồ dùng một lần tạo rác nhanh hơn khả năng xử lý."
+      - "Solution: giảm dùng nhựa một lần, cải thiện hệ thống tái chế."
+      - "Link-back: trả lời đúng câu hỏi của đề."
+    collocations:
+      - phrase: household waste
+        meaning_vi: rác thải sinh hoạt
+        pattern: "adj/noun + noun"
+        example: "Food packaging makes up a large part of household waste."
+      - phrase: dispose of waste
+        meaning_vi: xử lý rác thải
+        pattern: "dispose of + noun"
+        example: "Small towns often struggle to dispose of waste safely."
+      - phrase: recycling plant
+        meaning_vi: nhà máy tái chế
+        pattern: "noun + noun"
+        example: "The new recycling plant can turn old bottles into building materials."
+      - phrase: single-use plastic
+        meaning_vi: nhựa dùng một lần
+        pattern: "adj + noun"
+        example: "Some supermarkets have stopped selling single-use plastic bags."
+    sentence_patterns:
+      - function: solution
+        pattern: "One way to + V ... is to + V ..."
+        example: "One way to reduce plastic waste is to charge customers for shopping bags."
+      - function: cause_effect
+        pattern: "S + V ..., which + V ..."
+        example: "Many people throw plastic bottles into general bins, which makes recycling much harder."
+    grammar_ids: [grammar_passive_001, grammar_relative_clauses_001, grammar_countable_001]
+    questions:
+      - "The amount of plastic waste is increasing. What are the causes of this, and what can be done to solve the problem?"
+      - "Speaking: Do people in your country recycle much?"
+    confidence: medium
+  - id: env_city_air_pollution
+    claim: "Air pollution in cities is a serious threat to public health."
+    explanation: "Không khí bẩn ở đô thị gây bệnh tim, phổi và đặc biệt nguy hiểm cho trẻ em."
+    mechanism: "Traffic, factories and the burning of fuel and waste release fine particles that people breathe in every day."
+    consequence: "More people may suffer from heart and lung diseases, which also puts pressure on hospitals."
+    example: "On days when pollution levels are high, many parents keep their children indoors."
+    limitation: "Pollution control can be expensive for poorer cities, and some industries resist stricter rules."
+    counterargument: "Cities that invest in public transport, walking and cycling can improve air quality while also reducing traffic jams."
+    essay_types: [problem_solution, two_part, opinion]
+    planning_frame:
+      - "Topic sentence: ô nhiễm không khí đe dọa sức khỏe."
+      - "Mechanism: xe cộ, nhà máy, đốt nhiên liệu và rác thải ra bụi mịn."
+      - "Consequence: bệnh tim, phổi; áp lực lên bệnh viện."
+      - "Solution: giao thông công cộng, đi bộ, xe đạp, xe sạch hơn."
+      - "Link-back: nối lại với câu hỏi."
+    collocations:
+      - phrase: air pollution
+        meaning_vi: ô nhiễm không khí
+        pattern: "noun + noun"
+        example: "Air pollution is one of the biggest health risks in large cities."
+      - phrase: pollution levels
+        meaning_vi: mức độ ô nhiễm
+        pattern: "noun + noun"
+        example: "Pollution levels usually rise during rush hour."
+      - phrase: vehicle emissions
+        meaning_vi: khí thải từ xe cộ
+        pattern: "noun + noun"
+        example: "Stricter standards can reduce vehicle emissions in city centres."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "S + V ..., leading to + noun ..."
+        example: "Heavy traffic releases harmful gases, leading to more breathing problems among children."
+      - function: condition
+        pattern: "If S + V (present), S + will + V ..."
+        example: "If more people use buses, pollution levels will fall."
+    grammar_ids: [grammar_cause_result_001, grammar_conditionals_001]
+    questions:
+      - "In many cities, air pollution is getting worse. What are the causes, and what measures can be taken to reduce it?"
+      - "Speaking: Is the air clean in the city where you live?"
+    confidence: medium
+  - id: env_renewable_energy
+    claim: "Governments should invest more in renewable energy such as solar and wind power."
+    explanation: "Năng lượng tái tạo không đốt nhiên liệu nên giảm cả khí thải gây biến đổi khí hậu lẫn ô nhiễm không khí."
+    mechanism: "Electricity from the sun and wind replaces power from burning coal, oil and gas."
+    consequence: "Countries can cut emissions and depend less on imported fuel whose price can rise suddenly."
+    example: "A village with solar panels on its roofs may no longer need a diesel generator."
+    limitation: "Solar and wind power depend on the weather, so countries also need ways to store energy."
+    counterargument: "Building new power systems is costly at first, and some workers in traditional energy industries may lose their jobs."
+    essay_types: [opinion, adv_disadv, discussion]
+    planning_frame:
+      - "Topic sentence: nên đầu tư vào năng lượng tái tạo."
+      - "Mechanism: thay thế điện từ than, dầu, khí."
+      - "Consequence: giảm khí thải, bớt phụ thuộc nhiên liệu nhập khẩu."
+      - "Limitation: phụ thuộc thời tiết, chi phí ban đầu cao."
+      - "Link-back: lợi ích dài hạn vẫn lớn hơn."
+    collocations:
+      - phrase: renewable energy
+        meaning_vi: năng lượng tái tạo
+        pattern: "adj + noun"
+        example: "Switching to renewable energy can reduce a country's dependence on coal."
+      - phrase: energy efficiency
+        meaning_vi: hiệu suất sử dụng năng lượng
+        pattern: "noun + noun"
+        example: "Better insulation improves the energy efficiency of old buildings."
+      - phrase: store energy
+        meaning_vi: lưu trữ năng lượng
+        pattern: "store + noun"
+        example: "Large batteries are used to store energy for cloudy days."
+    sentence_patterns:
+      - function: comparison
+        pattern: "S + V ... more + adj + than ..."
+        example: "In the long term, solar power may be cheaper than coal."
+      - function: contrast
+        pattern: "S + V ...; however, S + V ..."
+        example: "Wind farms produce clean power; however, they cannot work when there is no wind."
+    grammar_ids: [grammar_comparison_001, grammar_hedging_001, grammar_concession_001]
+    questions:
+      - "Some people believe that governments should invest in renewable energy rather than fossil fuels. To what extent do you agree or disagree?"
+      - "Speaking: What kinds of energy are used in your country?"
+    confidence: medium
+  - id: env_endangered_species
+    claim: "Protecting endangered species is worth the money and effort."
+    explanation: "Mỗi loài là một mắt xích trong hệ sinh thái; mất một loài có thể làm cả chuỗi bị ảnh hưởng."
+    mechanism: "When forests are cleared and animals are overhunted, species lose both their homes and their numbers fall."
+    consequence: "Ecosystems that provide food, clean water and protection from storms may become weaker."
+    example: "When mangrove forests along a coast are cut down, both fish populations and the protection they give against storms are lost."
+    limitation: "Conservation projects compete for money with urgent human needs such as healthcare and housing."
+    counterargument: "Some people argue that extinction is a natural process and that resources should go to people first."
+    essay_types: [opinion, discussion, two_part]
+    planning_frame:
+      - "Topic sentence: bảo vệ loài nguy cấp là đáng."
+      - "Explanation: vai trò của mỗi loài trong hệ sinh thái."
+      - "Mechanism: phá rừng, săn bắt quá mức, biến đổi khí hậu."
+      - "Example: rừng ngập mặn."
+      - "Counterargument + rebuttal: tiền cho con người trước."
+    collocations:
+      - phrase: endangered species
+        meaning_vi: loài có nguy cơ tuyệt chủng
+        pattern: "adj + noun"
+        example: "The national park is home to several endangered species."
+      - phrase: natural habitat
+        meaning_vi: môi trường sống tự nhiên
+        pattern: "adj + noun"
+        example: "Tourists can watch elephants in their natural habitat."
+      - phrase: loss of habitat
+        meaning_vi: mất môi trường sống
+        pattern: "noun + of + noun"
+        example: "Loss of habitat is a major reason why many birds are disappearing."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "As a result of + noun, S + V ..."
+        example: "As a result of deforestation, many animals have nowhere to live."
+      - function: opinion
+        pattern: "It is worth + V-ing ... because ..."
+        example: "It is worth protecting wild animals because they keep ecosystems healthy."
+    grammar_ids: [grammar_cause_result_001, grammar_gerund_infinitive_001, grammar_pp_ps_001]
+    questions:
+      - "Some people think that spending money on protecting endangered animals is a waste of resources. To what extent do you agree or disagree?"
+      - "Speaking: Are there any animals in your country that are in danger?"
+    confidence: medium
+  - id: env_air_travel_consumerism
+    claim: "Cheap flights and a culture of constant buying are increasing pressure on the environment."
+    explanation: "Đi máy bay và mua sắm liên tục đều tiêu tốn nhiều năng lượng và tài nguyên, nhưng giá rẻ khiến người ta ít nghĩ tới chi phí môi trường."
+    mechanism: "Low prices encourage people to fly more often and replace clothes and gadgets before they are worn out."
+    consequence: "Carbon dioxide emissions and the amount of waste both grow."
+    example: "Someone who takes several weekend flights a year or buys new clothes every month has a much larger footprint than someone who travels by train and repairs old items."
+    limitation: "Air travel supports tourism jobs, and many families depend on cheap flights to visit relatives abroad."
+    counterargument: "Taxes on flights or products may hurt poorer people more than rich people, so they may be seen as unfair."
+    essay_types: [adv_disadv, problem_solution, opinion]
+    planning_frame:
+      - "Topic sentence: bay giá rẻ và tiêu dùng liên tục gây áp lực môi trường."
+      - "Mechanism: giá rẻ khiến bay nhiều hơn, mua nhiều hơn."
+      - "Consequence: nhiều khí thải và rác hơn."
+      - "Limitation: lợi ích du lịch, gia đình ở xa."
+      - "Solution/opinion: tiêu dùng có trách nhiệm, chính sách công bằng."
+    collocations:
+      - phrase: reduce your carbon footprint
+        meaning_vi: giảm lượng khí carbon mình tạo ra
+        pattern: "reduce + possessive + noun"
+        example: "Taking the train instead of flying is one way to reduce your carbon footprint."
+      - phrase: carbon dioxide emissions
+        meaning_vi: khí thải CO2
+        pattern: "noun + noun"
+        example: "Long-distance flights produce large carbon dioxide emissions per passenger."
+      - phrase: consumer goods
+        meaning_vi: hàng tiêu dùng
+        pattern: "noun + noun"
+        example: "Cheap consumer goods are often thrown away after a short time."
+    sentence_patterns:
+      - function: condition
+        pattern: "If S + V (past), S + would + V ..."
+        example: "If flights were more expensive, people would travel by train more often."
+      - function: contrast
+        pattern: "While S + V ..., S + V ..."
+        example: "While cheap flights help families stay in contact, they also increase emissions."
+    grammar_ids: [grammar_conditionals_001, grammar_comparison_001]
+    questions:
+      - "The number of people travelling by air is increasing. Do the advantages of this outweigh the disadvantages?"
+      - "Some people say that buying more and more goods harms the environment. What can individuals and governments do about this?"
+      - "Speaking: Do you think people buy too many things nowadays?"
+    confidence: medium

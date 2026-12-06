@@ -1,0 +1,39 @@
+[project]
+name = "grammaros-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.20.1",
+    "argon2-cffi>=25.1.0",
+    "fastapi>=0.165.2",
+    "fsrs>=6.3.4",
+    "itsdangerous>=2.2.0",
+    "openai>=3.65.0",
+    "psycopg[binary]>=3.3.9",
+    "pydantic-settings>=2.16.4",
+    "python-multipart>=0.0.34",
+    "pyyaml>=6.0.4",
+    "sqlalchemy>=2",
+    "uvicorn[standard]>=0.55.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.ruff]
+line-length = 125
+
+[tool.pytest.ini_options]
+markers = ["eval: runs the AI gold set against the real providers (slow, uses quota; not run by default)"]
+addopts = "-m 'not eval'"
+pythonpath = ["."]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = ["B008"]  # FastAPI Depends() in defaults is the documented pattern

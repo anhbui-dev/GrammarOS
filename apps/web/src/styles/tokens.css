@@ -1,0 +1,28 @@
+/* Design tokens, PRD 28.3. Components use only these (through Tailwind names). */
+:root {
+  --paper: light-dark(#fafbfc, #141b2b);
+  --paper-sunken: light-dark(#eef3f8, #1b2438);
+  --rule: light-dark(#d5e3f2, #2c3853);
+  --margin: light-dark(#f2b5b0, #6b3a3a);
+  --ink: light-dark(#1d2b4a, #e6eaf2);
+  --ink-muted: light-dark(#5b6780, #9aa6bd);
+  --red-pen: light-dark(#c23b30, #ff8176);
+  --green-pen: light-dark(#2c7751, #6cc79a);
+  --pencil: light-dark(#85650f, #e2b94f);
+  --highlighter: light-dark(color-mix(in srgb, #ffe680 55%, transparent), color-mix(in srgb, #ffe680 28%, transparent));
+  --focus: light-dark(#2f5fd0, #8fb0ff);
+  --pop-shadow: 0 4px 16px color-mix(in srgb, var(--ink) 12%, transparent);
+  /* Task 1 chart series, fixed order; validated for colour-blind separation (dataviz validator) */
+  --chart-1: light-dark(#257de0, #338ced);
+  --chart-2: light-dark(#f47230, #e76624);
+  --chart-3: light-dark(#00b894, #00a888);
+  --chart-4: light-dark(#f2a600, #d28e05);
+  --line: 28px; /* ruled-line unit for writing areas */
+  color-scheme: light dark; /* follows the system unless the learner picks one (Cài đặt → Giao diện) */
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}

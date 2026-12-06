@@ -1,0 +1,415 @@
+id: topic_crime
+title: Crime and Punishment
+title_vi: Tội phạm và hình phạt
+order: 6
+review_status: published
+content_version: 1
+last_verified_at: 2026-12-06
+reviewer_note: "AI soạn và duyệt ngày 2026-12-06 sau khi đọc thật các nguồn ghi ở sources (WHO, NIJ, OJP, GOV.UK, NCSC, LDOCE). Các trang UNODC trả 404, INTERPOL, FBI, ICO và Europol trả 403 hoặc không có nội dung, nên không dùng. Đã xác nhận từ nguồn: NIJ (Five Things About Deterrence) nói khả năng bị bắt (certainty) răn đe mạnh hơn nhiều so với mức độ nặng của hình phạt, án tù dài ít tác dụng răn đe và có thể làm tăng tái phạm vì tù nhân học thêm cách phạm tội của nhau, cảnh sát răn đe khi họ hiện diện và khiến việc bị bắt có vẻ chắc chắn (hot spots policing), và chưa có bằng chứng án tử hình có tác dụng răn đe; GOV.UK mô tả án cộng đồng (community sentence) là thay cho án tù, có thể gồm lao động không lương như xóa graffiti, áp dụng khi tòa cho rằng người phạm tội ít có khả năng tái phạm hơn so với khi đi tù hoặc khi là lần phạm tội đầu; WHO (Youth violence) nêu yếu tố nguy cơ: thành tích học tập kém, bỏ bê việc học, cha mẹ ít giám sát, kỷ luật thất thường, thu nhập gia đình thấp, thất nghiệp, quan hệ với nhóm bạn xấu hoặc băng nhóm, rượu và ma túy, nghèo đói và bất bình đẳng thu nhập; biện pháp phòng ngừa: kỹ năng sống, chương trình mầm non, hỗ trợ cha mẹ, cảnh sát cộng đồng, giảm nghèo tập trung và mở rộng giáo dục, việc làm, an sinh; OJP (tóm tắt phân tích tổng hợp 40 năm về CCTV) nói CCTV gắn với mức giảm tội phạm 'significant and modest', rõ nhất ở bãi đỗ xe và khu dân cư, chủ yếu với tội phạm xe cộ và tài sản, hiệu quả hơn khi có người theo dõi trực tiếp và khi đi kèm biện pháp khác; GOV.UK (Surveillance Camera Code of Practice) yêu cầu camera phải có mục đích chính đáng, cần thiết, tương xứng, tính tới ảnh hưởng tới quyền riêng tư và minh bạch để giữ lòng tin của công chúng; NCSC mô tả phishing (email, tin nhắn chứa link độc để lấy mật khẩu hoặc tiền), khuyên phòng vệ nhiều lớp, xác minh yêu cầu chuyển tiền qua kênh thứ hai, dùng xác thực nhiều yếu tố, đào tạo người dùng không nên là biện pháp chính và không đổ lỗi cho người bị lừa; Stop! Think Fraud (GOV.UK) nói 'nobody is immune from fraud', kẻ lừa đảo tạo gắn kết cảm xúc rồi mới đòi tiền, khuyên 'stop, think and check'. CHƯA xác nhận từ nguồn: tính xuyên biên giới của tội phạm mạng và khó khăn khi cảnh sát truy bắt kẻ ở nước khác (trang UNODC/INTERPOL không đọc được), người cao tuổi dễ bị lừa hơn, ảnh hưởng của mạng xã hội và game bạo lực tới thanh thiếu niên, chi phí nuôi tù cao hơn án cộng đồng (chỉ thấy trong kết quả tìm kiếm của UNODC, không đọc được trang), nỗi lo của nạn nhân rằng án cộng đồng quá nhẹ, và việc camera làm tội phạm chuyển sang nơi khác (displacement) là kiến thức chung. Không khẳng định ảnh hưởng tới band IELTS. Collocation đã tra trong LDOCE: go to prison, the prison population, community service (do community service), a non-custodial sentence (LDOCE ghi trong mục sentence), turn to crime, juvenile crime, petty crime, peer pressure, act as a deterrent, serve a sentence, a long sentence, a life sentence, surveillance cameras, police presence, an invasion of privacy, right to privacy, cybercrime, identity theft, credit card fraud, crime prevention, the crime rate, tackle poverty, grow up in poverty. LDOCE chỉ liệt kê 'fall victim to' dưới dạng link, không có ví dụ, nên không dùng. Chưa tra trong từ điển: online fraud, rehabilitate offenders (LDOCE chỉ định nghĩa rehabilitate là giúp ai sống bình thường lại sau án tù), reoffend (LDOCE online không có mục từ; từ này lấy theo NIJ và GOV.UK). Không có số liệu trong ví dụ."
+sources:
+  - id: nij_deterrence
+    publisher: National Institute of Justice (U.S. Department of Justice)
+    title: Five Things About Deterrence
+    url: https://nij.ojp.gov/topics/articles/five-things-about-deterrence
+    variety: en-US
+    retrieved_at: 2026-12-06
+  - id: who_youth_violence
+    publisher: World Health Organization
+    title: Youth violence (fact sheet)
+    url: https://www.who.int/news-room/fact-sheets/detail/youth-violence
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: govuk_community_sentences
+    publisher: GOV.UK
+    title: Community sentences
+    url: https://www.gov.uk/community-sentences
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ojp_cctv_meta_analysis
+    publisher: Office of Justice Programs (U.S. Department of Justice)
+    title: CCTV Surveillance for Crime Prevention - A 40-Year Systematic Review with Meta-Analysis (abstract)
+    url: https://www.ojp.gov/library/publications/cctv-surveillance-crime-prevention-40-year-systematic-review-meta-analysis
+    variety: en-US
+    retrieved_at: 2026-12-06
+  - id: govuk_surveillance_camera_code
+    publisher: GOV.UK (Home Office)
+    title: Amended Surveillance Camera Code of Practice (accessible version)
+    url: https://www.gov.uk/government/publications/update-to-surveillance-camera-code/amended-surveillance-camera-code-of-practice-accessible-version
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ncsc_phishing
+    publisher: National Cyber Security Centre (UK)
+    title: Phishing attacks - defending your organisation
+    url: https://www.ncsc.gov.uk/guidance/phishing
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: govuk_stop_think_fraud
+    publisher: GOV.UK (Home Office)
+    title: Stop! Think Fraud
+    url: https://stopthinkfraud.campaign.gov.uk/
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_crime
+    publisher: Longman Dictionary of Contemporary English
+    title: crime (collocations)
+    url: https://www.ldoceonline.com/dictionary/crime
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_prison
+    publisher: Longman Dictionary of Contemporary English
+    title: prison (collocations)
+    url: https://www.ldoceonline.com/dictionary/prison
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_sentence
+    publisher: Longman Dictionary of Contemporary English
+    title: sentence (collocations)
+    url: https://www.ldoceonline.com/dictionary/sentence
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_deterrent
+    publisher: Longman Dictionary of Contemporary English
+    title: deterrent
+    url: https://www.ldoceonline.com/dictionary/deterrent
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_community_service
+    publisher: Longman Dictionary of Contemporary English
+    title: community service
+    url: https://www.ldoceonline.com/dictionary/community-service
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_rehabilitate
+    publisher: Longman Dictionary of Contemporary English
+    title: rehabilitate
+    url: https://www.ldoceonline.com/dictionary/rehabilitate
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_peer_pressure
+    publisher: Longman Dictionary of Contemporary English
+    title: peer pressure
+    url: https://www.ldoceonline.com/dictionary/peer-pressure
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_surveillance
+    publisher: Longman Dictionary of Contemporary English
+    title: surveillance
+    url: https://www.ldoceonline.com/dictionary/surveillance
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_presence
+    publisher: Longman Dictionary of Contemporary English
+    title: presence
+    url: https://www.ldoceonline.com/dictionary/presence
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_privacy
+    publisher: Longman Dictionary of Contemporary English
+    title: privacy (collocations)
+    url: https://www.ldoceonline.com/dictionary/privacy
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_cybercrime
+    publisher: Longman Dictionary of Contemporary English
+    title: cybercrime
+    url: https://www.ldoceonline.com/dictionary/cybercrime
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_identity_theft
+    publisher: Longman Dictionary of Contemporary English
+    title: identity theft
+    url: https://www.ldoceonline.com/dictionary/identity-theft
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_fraud
+    publisher: Longman Dictionary of Contemporary English
+    title: fraud (collocations)
+    url: https://www.ldoceonline.com/dictionary/fraud
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_poverty
+    publisher: Longman Dictionary of Contemporary English
+    title: poverty (collocations)
+    url: https://www.ldoceonline.com/dictionary/poverty
+    variety: en-GB
+    retrieved_at: 2026-12-06
+core_concepts:
+  - term: rehabilitation
+    meaning_vi: "Cải tạo: giúp người phạm tội sống lương thiện, có ích trở lại sau khi chịu án."
+  - term: deterrence
+    meaning_vi: "Răn đe: làm người khác sợ hậu quả nên không dám phạm tội."
+  - term: community sentence
+    meaning_vi: "Án phạt cộng đồng: hình phạt thay cho tù, ví dụ lao động không lương phục vụ cộng đồng."
+  - term: reoffending
+    meaning_vi: "Tái phạm: phạm tội lại sau khi đã bị xử phạt."
+  - term: cybercrime
+    meaning_vi: "Tội phạm mạng: hành vi phạm pháp thực hiện bằng máy tính hoặc internet."
+clusters:
+  - id: crime_prison_vs_community_service
+    claim: "For minor, non-violent offences, community service is often a better punishment than prison."
+    explanation: "Nhà tù tách người phạm tội khỏi gia đình, công việc và có thể khiến họ quen với môi trường tội phạm; án cộng đồng vẫn phạt nhưng giữ họ trong xã hội."
+    mechanism: "Instead of spending time with other criminals, offenders repair the harm they caused by doing unpaid work, while keeping their jobs and family ties."
+    consequence: "They are more likely to return to normal life and less likely to reoffend, and the prison population becomes smaller."
+    example: "A teenager caught spraying graffiti could be ordered to clean walls in his neighbourhood rather than being sent to prison."
+    limitation: "This option is only suitable for less serious crimes; violent offenders still need to be kept away from the public."
+    counterargument: "Victims may feel that community service is too soft and that it does not reflect how much they have suffered."
+    essay_types: [opinion, discussion, adv_disadv]
+    planning_frame:
+      - "Topic sentence: nêu lập trường về án cộng đồng cho tội nhẹ."
+      - "Explanation: nhà tù có thể khiến người phạm tội học thêm thói xấu."
+      - "Mechanism: lao động không lương, giữ việc làm và gia đình."
+      - "Example: thiếu niên vẽ bậy phải đi lau tường, không cần số liệu."
+      - "Concession: thừa nhận tội nghiêm trọng vẫn cần án tù và cảm nhận của nạn nhân."
+      - "Link-back: trả lời câu hỏi của đề."
+    collocations:
+      - phrase: community service
+        meaning_vi: lao động công ích (hình phạt)
+        pattern: "do + noun"
+        example: "The judge ordered him to do community service instead of sending him to prison."
+      - phrase: go to prison
+        meaning_vi: đi tù
+        pattern: "go to + noun"
+        example: "Young people who go to prison for small crimes often lose their jobs and friends."
+      - phrase: the prison population
+        meaning_vi: số người đang bị giam giữ
+        pattern: "the + noun + noun"
+        example: "Many governments want to reduce the prison population without putting the public at risk."
+      - phrase: a non-custodial sentence
+        meaning_vi: án phạt không phải ngồi tù
+        pattern: "a + adj + noun"
+        example: "A first-time shoplifter may receive a non-custodial sentence."
+    sentence_patterns:
+      - function: comparison
+        pattern: "For + noun, S + is + more + adj + than ..."
+        example: "For minor offences, community service is more useful than a short prison term."
+      - function: concession
+        pattern: "While S + V ..., S + V ..."
+        example: "While violent criminals must be locked up, petty offenders can be punished in other ways."
+    grammar_ids: [grammar_comparison_001, grammar_concession_001]
+    questions:
+      - "Some people think that criminals who commit minor crimes should do community service rather than go to prison. To what extent do you agree or disagree?"
+      - "Some believe that the main aim of prison should be to punish offenders, while others think it should be to rehabilitate them. Discuss both views and give your opinion."
+      - "Speaking: What kinds of punishment do you think are suitable for young people who break the law?"
+    confidence: medium
+  - id: crime_youth_crime_causes
+    claim: "Youth crime is often rooted in problems at home, at school and in the local community."
+    explanation: "Thanh thiếu niên thiếu sự quan tâm của cha mẹ, học kém hoặc chơi với nhóm bạn xấu dễ sa vào phạm pháp hơn."
+    mechanism: "When parents rarely supervise their children and school feels pointless, teenagers look for belonging in groups or gangs, where breaking the law can seem normal."
+    consequence: "Some young people start with petty crime and later move on to more serious offences."
+    example: "A boy who often skips school and spends evenings with older friends in a gang may begin by stealing from shops."
+    limitation: "Most teenagers from difficult families never commit a crime, so these factors increase the risk but do not decide a person's future."
+    counterargument: "Others argue that young people must still take responsibility for their own choices, so explaining the causes should not mean excusing the crime."
+    essay_types: [problem_solution, two_part, discussion]
+    planning_frame:
+      - "Topic sentence: nêu nguyên nhân chính của tội phạm vị thành niên."
+      - "Explanation: gia đình ít giám sát, học kém, nhóm bạn xấu."
+      - "Consequence: từ tội nhỏ chuyển sang tội nghiêm trọng hơn."
+      - "Solution: vai trò của cha mẹ, nhà trường và cộng đồng."
+      - "Link-back: trả lời cả hai phần của đề."
+    collocations:
+      - phrase: turn to crime
+        meaning_vi: sa vào con đường phạm tội
+        pattern: "turn to + noun"
+        example: "Teenagers who are bored and have no support may turn to crime."
+      - phrase: juvenile crime
+        meaning_vi: tội phạm vị thành niên
+        pattern: "adj + noun"
+        example: "Parents and schools both play a role in reducing juvenile crime."
+      - phrase: petty crime
+        meaning_vi: tội vặt, tội nhẹ
+        pattern: "adj + noun"
+        example: "Many serious offenders became involved in petty crime at a young age."
+      - phrase: peer pressure
+        meaning_vi: áp lực từ bạn bè đồng trang lứa
+        pattern: "noun + noun"
+        example: "Some teenagers steal or take drugs because of peer pressure."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "One major cause of + noun + is + noun ..."
+        example: "One major cause of youth crime is a lack of parental supervision."
+      - function: condition
+        pattern: "If S + V (present), S + is/are + more likely to + V ..."
+        example: "If teenagers drop out of school, they are more likely to join gangs."
+    grammar_ids: [grammar_cause_result_001, grammar_conditionals_001]
+    questions:
+      - "In many countries, the number of crimes committed by teenagers is increasing. What are the causes of this, and what can be done to solve the problem?"
+      - "Some people think parents should be punished when their children break the law. Do you agree or disagree?"
+      - "Speaking: Why do you think some young people get into trouble with the police?"
+    confidence: medium
+  - id: crime_longer_sentences_deterrence
+    claim: "Longer prison sentences are not the most effective way to deter crime."
+    explanation: "Nhiều người phạm tội không cân nhắc mức án trước khi hành động; điều họ lo hơn là có bị bắt hay không."
+    mechanism: "The chance of being caught matters more to potential criminals than the length of the punishment, and long periods in prison can teach offenders new criminal skills."
+    consequence: "Simply making sentences longer may cost a lot of public money without reducing crime much."
+    example: "A thief who thinks the police will never find him is not stopped by a harsher law, but a street with regular police patrols may make him think again."
+    limitation: "For the most dangerous criminals, long sentences still protect the public by keeping them off the streets."
+    counterargument: "Supporters of tough punishment argue that long sentences show society's disapproval and give victims a sense of justice."
+    essay_types: [opinion, discussion]
+    planning_frame:
+      - "Topic sentence: nêu lập trường về án dài và tác dụng răn đe."
+      - "Explanation: khả năng bị bắt quan trọng hơn độ nặng của án."
+      - "Mechanism: người phạm tội ít biết mức án; tù lâu có thể học thêm cách phạm tội."
+      - "Concession: án dài vẫn cần cho tội phạm nguy hiểm, và ý nghĩa công lý với nạn nhân."
+      - "Link-back: kết luận theo lập trường."
+    collocations:
+      - phrase: act as a deterrent
+        meaning_vi: có tác dụng răn đe
+        pattern: "act as + a + noun"
+        example: "Some people believe that heavy fines act as a deterrent to dangerous drivers."
+      - phrase: serve a sentence
+        meaning_vi: chấp hành án
+        pattern: "serve + a + noun"
+        example: "Prisoners who serve a sentence without education or training often find it hard to get a job later."
+      - phrase: a long sentence
+        meaning_vi: án dài
+        pattern: "a + adj + noun"
+        example: "A long sentence may keep a dangerous criminal away from the public."
+      - phrase: a life sentence
+        meaning_vi: án chung thân
+        pattern: "a + noun + noun"
+        example: "In many countries, murder can lead to a life sentence."
+    sentence_patterns:
+      - function: opinion
+        pattern: "Although S + V ..., I would argue that S + V ..."
+        example: "Although harsh punishment satisfies the public, I would argue that it does little to prevent crime."
+      - function: contrast
+        pattern: "It is not ... but ... that + V ..."
+        example: "It is not the length of the sentence but the risk of being caught that stops most criminals."
+    grammar_ids: [grammar_hedging_001, grammar_concession_001]
+    questions:
+      - "Some people believe that the best way to reduce crime is to give longer prison sentences. Others think there are better alternative ways. Discuss both views and give your opinion."
+      - "Some people think that the death penalty is necessary to prevent serious crime. To what extent do you agree or disagree?"
+      - "Speaking: Do you think punishments in your country are too strict or too lenient?"
+    confidence: medium
+  - id: crime_police_surveillance_privacy
+    claim: "More police on the streets and surveillance cameras can reduce some crimes, but they come at a cost to privacy."
+    explanation: "Khi kẻ gian thấy cảnh sát hoặc camera, họ nghĩ mình dễ bị bắt nên ngại ra tay; nhưng việc bị theo dõi liên tục làm nhiều người khó chịu."
+    mechanism: "Visible police and cameras increase the risk of being caught, which discourages crimes such as car theft and burglary in places like car parks and housing areas."
+    consequence: "People may feel safer, but citizens are also watched every day, and their personal data could be misused if the rules are weak."
+    example: "After cameras are installed in a car park and someone watches the screens, thieves may decide to target other places instead."
+    limitation: "Cameras seem to work better against property crime than against violent crime, and they work best together with other measures rather than on their own."
+    counterargument: "Supporters say that innocent people have nothing to fear, while critics argue that cameras should be used only where there is a clear need and the public is informed."
+    essay_types: [adv_disadv, discussion, opinion]
+    planning_frame:
+      - "Topic sentence: nêu lợi ích và cái giá của giám sát."
+      - "Advantage: tăng nguy cơ bị bắt, hiệu quả ở bãi xe, khu dân cư."
+      - "Disadvantage: quyền riêng tư, nguy cơ lạm dụng dữ liệu."
+      - "Balance: chỉ dùng khi cần thiết, minh bạch, kết hợp biện pháp khác."
+      - "Link-back: trả lời câu hỏi của đề."
+    collocations:
+      - phrase: surveillance cameras
+        meaning_vi: camera giám sát
+        pattern: "noun + noun"
+        example: "Many shops have installed surveillance cameras to prevent theft."
+      - phrase: police presence
+        meaning_vi: sự hiện diện của cảnh sát
+        pattern: "noun + noun"
+        example: "A strong police presence in busy areas can make residents feel safer."
+      - phrase: an invasion of privacy
+        meaning_vi: sự xâm phạm quyền riêng tư
+        pattern: "an + noun + of + noun"
+        example: "Some people see cameras on every street corner as an invasion of privacy."
+      - phrase: right to privacy
+        meaning_vi: quyền riêng tư
+        pattern: "noun + to + noun"
+        example: "Governments must balance public safety with citizens' right to privacy."
+    sentence_patterns:
+      - function: contrast
+        pattern: "On the one hand, S + V ...; on the other hand, S + V ..."
+        example: "On the one hand, cameras help the police; on the other hand, they record the lives of innocent people."
+      - function: condition
+        pattern: "As long as S + V ..., S + V ..."
+        example: "As long as the public is informed, cameras in car parks are a reasonable measure."
+    grammar_ids: [grammar_linking_001, grammar_passive_001]
+    questions:
+      - "In many cities, surveillance cameras are now used in public places to prevent crime. Do the advantages of this outweigh the disadvantages?"
+      - "Some people think that increasing the number of police on the streets is the best way to reduce crime. To what extent do you agree or disagree?"
+      - "Speaking: Are there many security cameras where you live? How do you feel about them?"
+    confidence: medium
+  - id: crime_cybercrime_online_fraud
+    claim: "Cybercrime and online fraud are growing threats that require both technical protection and public awareness."
+    explanation: "Kẻ lừa đảo gửi email, tin nhắn giả mạo ngân hàng, nhà mạng hoặc tạo quan hệ tình cảm qua mạng để lấy mật khẩu và tiền."
+    mechanism: "Criminals send messages with links to fake websites or build trust with victims online, then persuade them to share passwords or transfer money."
+    consequence: "Victims can lose their savings and their personal details may be used for identity theft, while companies lose money and customers' trust."
+    example: "A student receives a text that seems to come from her bank, clicks the link, types her password and later finds money missing from her account."
+    limitation: "Teaching people to spot fake messages helps, but it cannot be the only defence because criminals keep making their messages more convincing."
+    counterargument: "Some argue that individuals should be responsible for their own safety online, but experts warn that anyone can be tricked, so banks and technology companies should also take action, for example by using multi-factor authentication."
+    essay_types: [problem_solution, two_part, opinion]
+    planning_frame:
+      - "Topic sentence: nêu vấn đề tội phạm mạng và lừa đảo trực tuyến."
+      - "Explanation: cách kẻ gian lừa (tin nhắn giả, trang web giả, tạo lòng tin)."
+      - "Consequence: mất tiền, bị đánh cắp danh tính."
+      - "Solution: cá nhân 'dừng lại, suy nghĩ, kiểm tra'; ngân hàng, công ty công nghệ phòng vệ nhiều lớp."
+      - "Link-back: trả lời câu hỏi của đề."
+    collocations:
+      - phrase: cybercrime
+        meaning_vi: tội phạm mạng
+        pattern: "noun"
+        example: "Cybercrime is difficult to stop because criminals can hide their identity online."
+      - phrase: identity theft
+        meaning_vi: đánh cắp danh tính
+        pattern: "noun + noun"
+        example: "Sharing personal information on social media can increase the risk of identity theft."
+      - phrase: credit card fraud
+        meaning_vi: gian lận thẻ tín dụng
+        pattern: "noun + noun + noun"
+        example: "Banks use new technology to detect credit card fraud more quickly."
+    sentence_patterns:
+      - function: solution
+        pattern: "The most effective way to + V ... is to + V ..."
+        example: "The most effective way to stop phishing is to combine technical protection with clear reporting systems."
+      - function: purpose
+        pattern: "S + should + V ... so that S + V ..."
+        example: "Banks should check unusual payments so that customers do not lose their savings."
+    grammar_ids: [grammar_relative_clauses_001, grammar_gerund_infinitive_001]
+    questions:
+      - "Online fraud and other cybercrimes are becoming more common. What are the reasons for this, and what can be done to protect people?"
+      - "Some people believe that individuals are responsible for protecting themselves from online crime, while others think governments and companies should do more. Discuss both views and give your opinion."
+      - "Speaking: Have you or someone you know ever received a suspicious message online? What did you do?"
+    confidence: medium
+  - id: crime_education_poverty_prevention
+    claim: "Investing in education and reducing poverty is a more effective long-term way to prevent crime than punishment alone."
+    explanation: "Nghèo đói, thất nghiệp và học vấn thấp làm tăng nguy cơ phạm tội; giải quyết gốc rễ thì ít người phải vào tù hơn."
+    mechanism: "Good schools, early childhood programmes, support for parents and job opportunities give young people a stable future, so crime becomes less attractive."
+    consequence: "Fewer young people join gangs or turn to crime, and communities become safer over time."
+    example: "A youth centre in a poor neighbourhood that offers free classes, sports and job training gives teenagers somewhere to go after school instead of the street."
+    limitation: "These programmes take many years to show results, and they do not stop people who are already committing serious crimes."
+    counterargument: "Some people argue that poverty does not cause crime because most poor people obey the law, so police and courts are still needed to deal with offenders."
+    essay_types: [opinion, discussion, problem_solution]
+    planning_frame:
+      - "Topic sentence: nêu lập trường về phòng ngừa tội phạm từ gốc."
+      - "Explanation: nghèo đói, học vấn thấp, thất nghiệp làm tăng nguy cơ."
+      - "Mechanism: giáo dục, hỗ trợ cha mẹ, việc làm."
+      - "Example: trung tâm thanh thiếu niên ở khu nghèo, không cần số liệu."
+      - "Concession: vẫn cần cảnh sát và tòa án; kết quả cần thời gian."
+      - "Link-back: kết luận theo lập trường."
+    collocations:
+      - phrase: crime prevention
+        meaning_vi: phòng ngừa tội phạm
+        pattern: "noun + noun"
+        example: "Spending on schools can be seen as a form of crime prevention."
+      - phrase: the crime rate
+        meaning_vi: tỉ lệ tội phạm
+        pattern: "the + noun + noun"
+        example: "The crime rate often falls when more young people can find work."
+      - phrase: tackle poverty
+        meaning_vi: giải quyết vấn đề nghèo đói
+        pattern: "tackle + noun"
+        example: "Governments that tackle poverty may also reduce crime in the long run."
+      - phrase: grow up in poverty
+        meaning_vi: lớn lên trong nghèo khó
+        pattern: "grow up + in + noun"
+        example: "Children who grow up in poverty often have fewer chances to finish school."
+    sentence_patterns:
+      - function: opinion
+        pattern: "In my view, prevention is better than punishment because ..."
+        example: "In my view, prevention is better than punishment because it stops crime before there are any victims."
+      - function: cause_effect
+        pattern: "By + V-ing ..., S + can + V ..."
+        example: "By offering free training, cities can give young people an alternative to gangs."
+    grammar_ids: [grammar_gerund_infinitive_001, grammar_cause_result_001]
+    questions:
+      - "Some people think that the best way to reduce crime is to give young people a better education. Others think there are better ways. Discuss both views and give your opinion."
+      - "Poverty is often considered the main cause of crime. To what extent do you agree or disagree?"
+      - "Speaking: What do you think the government in your country could do to make neighbourhoods safer?"
+    confidence: medium

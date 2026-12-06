@@ -1,0 +1,391 @@
+id: topic_cities_transport
+title: Cities and Transport
+title_vi: Đô thị và giao thông
+order: 7
+review_status: published
+content_version: 1
+last_verified_at: 2026-12-06
+reviewer_note: "AI duyệt tự động ngày 2026-12-06 theo yêu cầu người học. Đã đọc thật: World Bank trang tổng quan Urban Development; WHO fact sheet Physical activity; WHO/Europe tổng quan báo cáo Urban green spaces and health (2016); tờ thông tin của Transportstyrelsen (Cơ quan Giao thông Thụy Điển) về việc tăng thuế tắc nghẽn ở Stockholm từ 1/1/2016 (đọc bản PDF); Longman các mục traffic, congestion, transport, car, commute, cycle (danh từ và động từ), urban, migration, housing, rent, space. Collocation đã tra trên Longman: urban areas, urban development, urban growth, internal migration, traffic congestion, reduce traffic congestion (trong câu ví dụ), traffic flow, the volume of traffic, a traffic jam, stuck in traffic, rush-hour traffic, transport links, public transport, private transport, transport costs, a means of transport, own a car, a long commute, a daily commute, commute to work, cycle to work (mẫu cycle to + nơi chốn), cycle lane, cycle hire, affordable housing, poor housing, the housing market, affordable rents, pay the rent, living space, green space, parks and open spaces, the loss of green space, urban planning. Collocation chưa tra được trong từ điển: congestion charge (Longman chỉ có congestion charging; dùng 'congestion charging' trong bài), rural-urban migration, car-free, pedestrian zone (không dùng). Đã khớp nguồn: hơn một nửa dân số thế giới sống ở đô thị; đô thị tạo ra phần lớn sản lượng kinh tế và việc làm; tắc nghẽn, ô nhiễm và đô thị lan rộng làm giảm lợi ích của sự tập trung; nhiều người thiếu nhà ở vừa túi tiền và khoảng một phần tư dân đô thị sống trong khu ổ chuột/khu tự phát; chính quyền địa phương thường hạn chế năng lực lập kế hoạch và tài chính; chính sách gồm nhà ở vừa túi tiền, giao thông bền vững, cải tạo khu dân cư (World Bank). Thuế tắc nghẽn ở Stockholm được tăng mạnh nhất giờ cao điểm nhằm đẩy xe sang giờ khác và sang giao thông công cộng, đồng thời góp phần phát triển hạ tầng (Transportstyrelsen; tờ này là tài liệu của chính cơ quan thu thuế, nên lời 'it works' là tuyên bố của họ). Đi bộ, đạp xe là cách vận động; WHO kêu gọi chính sách bảo đảm khả năng đi bộ, đạp xe và cần phối hợp với quy hoạch đô thị (WHO). Không gian xanh đô thị giúp giảm căng thẳng, hỗ trợ vận động, giảm tiếp xúc với nóng, tiếng ồn, ô nhiễm và tăng gắn kết xã hội (WHO/Europe). Chưa xác nhận từ nguồn (kiến thức chung): nguyên nhân di cư nông thôn ra thành thị (việc làm, thu nhập, dịch vụ), lập luận 'làm thêm đường sẽ kéo thêm xe', ưu nhược điểm xe riêng so với xe buýt, tác động của nhà ở đắt đỏ tới người trẻ, mâu thuẫn giữa đất xây nhà và công viên, rủi ro an toàn khi đạp xe trong dòng xe máy ở Việt Nam. Ví dụ không nêu số liệu và không khẳng định ảnh hưởng tới band điểm."
+sources:
+  - id: wb_urban_development
+    publisher: World Bank
+    title: Urban Development (overview)
+    url: https://www.worldbank.org/en/topic/urbandevelopment/overview
+    variety: neutral
+    retrieved_at: 2026-12-06
+  - id: who_physical_activity
+    publisher: World Health Organization
+    title: Physical activity (fact sheet)
+    url: https://www.who.int/news-room/fact-sheets/detail/physical-activity
+    variety: neutral
+    retrieved_at: 2026-12-06
+  - id: who_euro_urban_green
+    publisher: WHO Regional Office for Europe
+    title: "Urban green spaces and health: a review of evidence (2016)"
+    url: https://www.who.int/europe/publications/i/item/WHO-EURO-2016-3352-43111-60341
+    variety: neutral
+    retrieved_at: 2026-12-06
+  - id: transportstyrelsen_stockholm_tax
+    publisher: Transportstyrelsen (Swedish Transport Agency)
+    title: "On 1 January 2016, congestion taxes in Stockholm will be raised and congestion tax will be levied on Essingeleden"
+    url: https://transportstyrelsen.se/globalassets/global/vag/trangselskatt/congestion-tax-a4.pdf
+    variety: neutral
+    retrieved_at: 2026-12-06
+  - id: ldoce_traffic
+    publisher: Longman Dictionary of Contemporary English
+    title: traffic (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/traffic
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_congestion
+    publisher: Longman Dictionary of Contemporary English
+    title: congestion (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/congestion
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_transport
+    publisher: Longman Dictionary of Contemporary English
+    title: transport (noun, collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/transport_1
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_car
+    publisher: Longman Dictionary of Contemporary English
+    title: car (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/car
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_commute
+    publisher: Longman Dictionary of Contemporary English
+    title: commute (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/commute
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_cycle_noun
+    publisher: Longman Dictionary of Contemporary English
+    title: cycle (noun, collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/cycle_1
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_cycle_verb
+    publisher: Longman Dictionary of Contemporary English
+    title: cycle (verb, patterns and examples)
+    url: https://www.ldoceonline.com/dictionary/cycle_2
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_urban
+    publisher: Longman Dictionary of Contemporary English
+    title: urban (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/urban
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_migration
+    publisher: Longman Dictionary of Contemporary English
+    title: migration (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/migration
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_housing
+    publisher: Longman Dictionary of Contemporary English
+    title: housing (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/housing
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_rent
+    publisher: Longman Dictionary of Contemporary English
+    title: rent (noun, collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/rent_1
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_space
+    publisher: Longman Dictionary of Contemporary English
+    title: space (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/space
+    variety: en-GB
+    retrieved_at: 2026-12-06
+core_concepts:
+  - term: urbanisation
+    meaning_vi: "Quá trình ngày càng nhiều người sống ở đô thị, thành phố mở rộng về dân số và diện tích."
+  - term: traffic congestion
+    meaning_vi: "Tình trạng đường quá đông xe, xe đi chậm hoặc đứng yên."
+  - term: congestion charging
+    meaning_vi: "Thu phí xe đi vào khu vực đông đúc (thường vào giờ cao điểm) để giảm số xe."
+  - term: affordable housing
+    meaning_vi: "Nhà ở có giá mua hoặc giá thuê mà người thu nhập trung bình, thấp có thể trả được."
+  - term: green space
+    meaning_vi: "Công viên, vườn hoa, bãi cỏ, hàng cây trong thành phố."
+  - term: walkable city
+    meaning_vi: "Thành phố mà người dân có thể đi bộ an toàn, thuận tiện tới trường, chợ, chỗ làm."
+clusters:
+  - id: city_urbanisation_migration
+    claim: "Rural-urban migration brings economic opportunities but puts heavy pressure on cities."
+    explanation: "Người trẻ rời quê lên thành phố để tìm việc, thu nhập và dịch vụ tốt hơn; thành phố có thêm lao động nhưng hạ tầng thì không theo kịp."
+    mechanism: "Cities concentrate jobs, businesses and services, so they attract workers from the countryside; when the population grows faster than housing, roads and schools, these services become overloaded."
+    consequence: "Migrants may earn more and send money home, but cities can suffer from congestion, overcrowded housing and informal settlements, while villages lose their young workers."
+    example: "A young man from a farming village moves to Ho Chi Minh City to work in a factory and shares a small rented room with three friends."
+    limitation: "Pressure on cities is not inevitable: where local governments plan ahead and invest in housing and transport, growth can be managed."
+    counterargument: "Some argue that governments should create jobs in rural areas and smaller towns so that people do not feel forced to move to big cities."
+    essay_types: [problem_solution, adv_disadv, two_part]
+    planning_frame:
+      - "Topic sentence: di cư ra thành phố có lợi về kinh tế nhưng gây áp lực."
+      - "Explanation/mechanism: thành phố tập trung việc làm; dân tăng nhanh hơn hạ tầng."
+      - "Example: thanh niên nông thôn lên thành phố làm công nhân, ở trọ chật."
+      - "Solution/link-back: phát triển việc làm ở nông thôn và đô thị vừa, quy hoạch trước."
+    collocations:
+      - phrase: urban areas
+        meaning_vi: khu vực đô thị
+        pattern: "adj + noun (plural)"
+        example: "Jobs and hospitals are concentrated in urban areas, so many young people leave their villages."
+      - phrase: internal migration
+        meaning_vi: di cư trong nước (từ vùng này sang vùng khác)
+        pattern: "adj + noun"
+        example: "Internal migration from the countryside has made the city grow very quickly."
+      - phrase: urban growth
+        meaning_vi: sự tăng trưởng, mở rộng của đô thị
+        pattern: "adj + noun"
+        example: "Rapid urban growth often happens faster than the building of new schools and roads."
+      - phrase: urban development
+        meaning_vi: phát triển đô thị
+        pattern: "adj + noun"
+        example: "The government should spend more on urban development in smaller towns, not only in the capital."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "As a result of + noun phrase, S + V ..."
+        example: "As a result of rural-urban migration, many villages are left with mainly elderly people and children."
+      - function: trend
+        pattern: "An increasing number of + plural noun + V ..."
+        example: "An increasing number of young people are moving from the countryside to big cities."
+    grammar_ids: [grammar_cause_result_001, grammar_present_tenses_001]
+    questions:
+      - "In many countries, more and more people are moving from rural areas to cities. What problems does this cause, and what can be done to solve them?"
+      - "Speaking Part 3: Why do young people in your country move to big cities?"
+    confidence: medium
+  - id: city_congestion_solutions
+    claim: "Investing in public transport and charging drivers is a better solution to congestion than simply building more roads."
+    explanation: "Đường mới có thể bớt kẹt lúc đầu, nhưng nếu đi xe vẫn tiện và rẻ thì xe sẽ tăng lại; muốn giảm kẹt phải cho người dân lựa chọn khác và làm cho việc lái xe giờ cao điểm đắt hơn."
+    mechanism: "A fast, frequent bus or metro network gives drivers a real alternative, and a charge for entering busy areas at peak times encourages people to travel at other times or switch to public transport."
+    consequence: "Fewer cars enter the city centre during the rush hour, so traffic flows more smoothly, and the money collected can be used to improve transport infrastructure."
+    example: "In Stockholm, the congestion tax is highest at rush hour; the authorities explain that its purpose is to steer traffic towards other times of the day and towards public transport."
+    limitation: "A charge is unfair and unpopular if there is no good public transport, because people who must drive simply pay more."
+    counterargument: "Supporters of new roads argue that growing cities need more road space for buses, lorries and emergency vehicles, not only for private cars."
+    essay_types: [problem_solution, discussion, opinion]
+    planning_frame:
+      - "Topic sentence: đầu tư giao thông công cộng và thu phí hiệu quả hơn làm thêm đường."
+      - "Mechanism: có lựa chọn thay thế; phí giờ cao điểm đẩy xe sang giờ khác."
+      - "Example: Stockholm thu thuế tắc nghẽn cao nhất vào giờ cao điểm."
+      - "Limitation: phải có xe buýt, metro tốt trước rồi mới thu phí."
+      - "Counterargument: thành phố vẫn cần một số đường mới cho xe buýt, xe tải."
+    collocations:
+      - phrase: reduce traffic congestion
+        meaning_vi: giảm ùn tắc giao thông
+        pattern: "reduce + noun + noun"
+        example: "The city council is looking for ways to reduce traffic congestion in the centre."
+      - phrase: congestion charging
+        meaning_vi: thu phí chống ùn tắc (phí vào khu vực đông xe)
+        pattern: "noun + noun"
+        example: "Congestion charging only works well if people have a cheap and reliable alternative to driving."
+      - phrase: rush-hour traffic
+        meaning_vi: giao thông giờ cao điểm
+        pattern: "noun + noun"
+        example: "Many office workers leave home early to avoid the rush-hour traffic."
+      - phrase: traffic flow
+        meaning_vi: dòng lưu thông của xe cộ
+        pattern: "noun + noun"
+        example: "A new flyover may improve traffic flow for a few years, but the extra space often fills up again."
+    sentence_patterns:
+      - function: solution
+        pattern: "One effective way to + V ... is to + V ..."
+        example: "One effective way to reduce congestion is to invest in a fast and frequent bus network."
+      - function: condition
+        pattern: "If S + V (present), S + will + V ..."
+        example: "If driving into the city centre costs more at peak times, many people will switch to public transport."
+    grammar_ids: [grammar_conditionals_001, grammar_gerund_infinitive_001]
+    questions:
+      - "Traffic congestion is becoming a huge problem in many cities. Some people think the solution is to build more roads, while others believe the government should invest in public transport. Discuss both views and give your own opinion."
+      - "Some cities charge drivers a fee to enter the city centre at busy times. Is this a good way to reduce traffic?"
+      - "Speaking Part 3: How could traffic in your city be improved?"
+    confidence: medium
+  - id: city_cars_vs_public_transport
+    claim: "Public transport is a better choice than private cars for most daily journeys in big cities."
+    explanation: "Một chiếc xe buýt chở được rất nhiều người trên một phần nhỏ mặt đường, nên khi nhiều người đi xe công cộng, đường bớt kẹt và chi phí đi lại của mỗi người thấp hơn."
+    mechanism: "Buses and trains move many passengers using little road space, while each private car usually carries only one or two people."
+    consequence: "When more people use public transport, roads become less crowded, families spend less on fuel and parking, and fewer people are injured in accidents."
+    example: "An office worker who takes the metro can read or rest on her daily commute instead of sitting in a traffic jam."
+    limitation: "In cities where buses are slow, crowded or do not reach the suburbs, a car or motorbike is still the only practical choice for many people."
+    counterargument: "A private car offers comfort, privacy and flexibility, which matter for families with small children, elderly people or people who work late at night."
+    essay_types: [adv_disadv, opinion, discussion]
+    planning_frame:
+      - "Topic sentence: giao thông công cộng hợp lý hơn xe riêng cho đi lại hằng ngày."
+      - "Mechanism: xe buýt, tàu chở nhiều người trên ít mặt đường."
+      - "Example: nhân viên văn phòng đi metro thay vì kẹt xe."
+      - "Counterargument: xe riêng tiện, linh hoạt cho gia đình có trẻ nhỏ."
+      - "Link-back: chính phủ phải làm cho xe công cộng nhanh, rẻ, phủ rộng."
+    collocations:
+      - phrase: public transport
+        meaning_vi: giao thông công cộng
+        pattern: "adj + noun"
+        example: "If public transport were cheaper and more reliable, fewer people would drive to work."
+      - phrase: own a car
+        meaning_vi: sở hữu ô tô
+        pattern: "own + a + noun"
+        example: "As incomes rise, more families in Vietnam want to own a car."
+      - phrase: a daily commute
+        meaning_vi: quãng đường đi làm hằng ngày
+        pattern: "a + adj + noun"
+        example: "For many workers, a daily commute by motorbike means breathing in exhaust fumes for an hour."
+      - phrase: transport costs
+        meaning_vi: chi phí đi lại
+        pattern: "noun + noun"
+        example: "Taking the bus can cut a family's transport costs considerably."
+      - phrase: a means of transport
+        meaning_vi: một phương tiện đi lại
+        pattern: "a means of + noun"
+        example: "For students, a bicycle is still a means of transport that almost everyone can afford."
+    sentence_patterns:
+      - function: comparison
+        pattern: "S + V + far more + adj + than ..."
+        example: "A bus is far more efficient than a private car in terms of road space."
+      - function: condition
+        pattern: "If S + V (past), S + would + V ..."
+        example: "If buses ran more often, more people would leave their cars at home."
+    grammar_ids: [grammar_comparison_001, grammar_conditionals_001]
+    questions:
+      - "In many cities, the use of private cars is increasing. Do the advantages of this outweigh the disadvantages?"
+      - "Some people think governments should spend money on public transport rather than on building roads for cars. To what extent do you agree or disagree?"
+      - "Speaking Part 2: Describe a journey you often make by public transport."
+    confidence: medium
+  - id: city_housing_costs
+    claim: "High housing costs in big cities make life difficult for young people and low-income families."
+    explanation: "Đô thị càng đông người thì nhu cầu nhà càng lớn trong khi đất có hạn, nên giá thuê và giá mua tăng nhanh hơn thu nhập."
+    mechanism: "When many people compete for a limited number of homes in the centre, rents and house prices rise, and poorer residents are pushed into small, crowded rooms or distant suburbs."
+    consequence: "Young adults delay buying a home or starting a family, and some families live in poor housing with little living space, which can harm their health and their children's studies."
+    example: "Many graduates in Hanoi spend a large part of their salary on rent and share a tiny room with friends."
+    limitation: "Housing is not equally expensive everywhere; in smaller towns, people can still find homes at affordable rents."
+    counterargument: "Some economists argue that high prices show a city is successful and attractive, and that the market will build more homes if planning rules allow it."
+    essay_types: [problem_solution, two_part, opinion]
+    planning_frame:
+      - "Topic sentence: giá nhà cao gây khó khăn cho người trẻ và người thu nhập thấp."
+      - "Mechanism: nhiều người tranh nhau ít nhà, giá thuê tăng."
+      - "Consequence: hoãn mua nhà, sống chật chội."
+      - "Solution: nhà ở xã hội, giao thông tốt để người dân sống ở ngoại ô."
+    collocations:
+      - phrase: affordable housing
+        meaning_vi: nhà ở vừa túi tiền
+        pattern: "adj + noun"
+        example: "The city needs more affordable housing for nurses, teachers and factory workers."
+      - phrase: pay the rent
+        meaning_vi: trả tiền thuê nhà
+        pattern: "pay + the + noun"
+        example: "Some young workers take a second job just to pay the rent."
+      - phrase: poor housing
+        meaning_vi: nhà ở kém chất lượng
+        pattern: "adj + noun"
+        example: "Children who grow up in poor housing may have nowhere quiet to study."
+      - phrase: living space
+        meaning_vi: không gian sống
+        pattern: "noun + noun"
+        example: "As the city becomes more crowded, each family has less living space."
+      - phrase: the housing market
+        meaning_vi: thị trường nhà ở
+        pattern: "the + noun + noun"
+        example: "When investors buy flats only to resell them, prices in the housing market rise even further."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "S + V ..., which means that S + V ..."
+        example: "Rents in the city centre are very high, which means that many workers have to live far from their jobs."
+      - function: solution
+        pattern: "Governments could + V ... by + V-ing ..."
+        example: "Governments could make housing cheaper by building social housing near metro lines."
+    grammar_ids: [grammar_relative_clauses_001, grammar_cause_result_001]
+    questions:
+      - "In many big cities, house prices and rents are rising faster than incomes. What are the causes of this problem, and what measures could be taken to solve it?"
+      - "Speaking Part 3: Is it better to rent or to buy a home in a big city?"
+    confidence: medium
+  - id: city_green_spaces_planning
+    claim: "City planners should protect and create green spaces even when land is expensive."
+    explanation: "Công viên và hàng cây giúp người dân thư giãn, vận động, làm mát thành phố và là nơi hàng xóm gặp nhau; WHO/Europe nêu các lợi ích này đối với sức khỏe."
+    mechanism: "Parks give residents a place to walk, exercise and relax, and trees provide shade and reduce exposure to heat and noise."
+    consequence: "Residents may feel less stressed and be more active, and neighbourhoods can become more friendly and pleasant to live in."
+    example: "In the early morning, a small park in a crowded district is full of elderly people doing exercises and children playing badminton."
+    limitation: "A park only helps if people can reach it easily; a large park on the edge of the city does little for families in the centre."
+    counterargument: "Some argue that, in a city where many people lack homes, scarce land should be used for housing, schools and hospitals before parks."
+    essay_types: [opinion, discussion, problem_solution]
+    planning_frame:
+      - "Topic sentence: quy hoạch phải giữ và tạo thêm không gian xanh."
+      - "Mechanism: chỗ vận động, thư giãn; cây che nắng, giảm nóng, giảm ồn."
+      - "Example: công viên nhỏ đông người tập thể dục buổi sáng."
+      - "Counterargument: đất hiếm nên ưu tiên nhà ở, trường học."
+      - "Link-back: kết hợp được, ví dụ công viên nhỏ xen trong khu dân cư."
+    collocations:
+      - phrase: green space
+        meaning_vi: không gian xanh
+        pattern: "adj + noun"
+        example: "Every new housing project should include some green space for residents."
+      - phrase: the loss of green space
+        meaning_vi: sự mất đi không gian xanh
+        pattern: "the loss of + noun"
+        example: "Local people protested against the loss of green space when the park was turned into a car park."
+      - phrase: parks and open spaces
+        meaning_vi: công viên và khoảng không gian mở
+        pattern: "noun and adj + noun"
+        example: "Parks and open spaces give city children a safe place to play."
+      - phrase: urban planning
+        meaning_vi: quy hoạch đô thị
+        pattern: "adj + noun"
+        example: "Good urban planning puts homes, schools and parks within walking distance of each other."
+    sentence_patterns:
+      - function: opinion
+        pattern: "It is essential that S + (should) + V ..."
+        example: "It is essential that new districts should include parks as well as apartment blocks."
+      - function: concession
+        pattern: "Although S + V ..., S + V ..."
+        example: "Although land in the city centre is expensive, a small park can greatly improve residents' quality of life."
+    grammar_ids: [grammar_concession_001, grammar_hedging_001]
+    questions:
+      - "Some people think that land in cities should be used for housing, while others believe it is more important to keep parks and green spaces. Discuss both views and give your own opinion."
+      - "Speaking Part 3: Why are parks important in a city?"
+    confidence: high
+  - id: city_cycling_walkable
+    claim: "Cities should be designed so that people can safely walk and cycle for short journeys."
+    explanation: "Đi bộ, đạp xe vừa là cách đi lại vừa là cách vận động; WHO khuyến nghị có chính sách bảo đảm người dân đi bộ, đạp xe được, và nhấn mạnh vai trò của quy hoạch đô thị."
+    mechanism: "When there are safe cycle lanes and wide pavements, people choose to walk or cycle for short trips, so they build exercise into their daily routine without needing extra time."
+    consequence: "Residents become more physically active, and there are fewer cars on short urban journeys, which reduces traffic and noise."
+    example: "A student who can cycle to school along a protected cycle lane gets exercise every day and does not depend on her parents for a lift."
+    limitation: "Walking and cycling are less practical in very hot or rainy weather, for long distances, and for elderly or disabled people."
+    counterargument: "Critics say that taking road space away from cars for cycle lanes may make congestion worse, especially in cities where most people ride motorbikes."
+    essay_types: [opinion, adv_disadv, problem_solution]
+    planning_frame:
+      - "Topic sentence: thành phố nên thiết kế cho đi bộ và đạp xe."
+      - "Mechanism: làn xe đạp an toàn, vỉa hè rộng nên người dân chọn đi bộ, đạp xe."
+      - "Example: học sinh đạp xe đến trường trên làn riêng."
+      - "Limitation: thời tiết nóng, mưa, quãng đường xa, người già."
+      - "Link-back: kết hợp với giao thông công cộng cho chặng dài."
+    collocations:
+      - phrase: cycle to work
+        meaning_vi: đạp xe đi làm
+        pattern: "cycle to + noun"
+        example: "More people would cycle to work if their offices had showers and safe bike parking."
+      - phrase: cycle lane
+        meaning_vi: làn đường dành cho xe đạp
+        pattern: "noun + noun"
+        example: "Cars and motorbikes should not be allowed to park in a cycle lane."
+      - phrase: cycle hire
+        meaning_vi: dịch vụ cho thuê xe đạp
+        pattern: "noun + noun"
+        example: "A public cycle hire scheme lets tourists and residents ride short distances cheaply."
+      - phrase: a long commute
+        meaning_vi: quãng đường đi làm dài
+        pattern: "a + adj + noun"
+        example: "Cycling is not realistic for someone with a long commute from the suburbs."
+    sentence_patterns:
+      - function: purpose
+        pattern: "S + should + V ... so that S + can + V ..."
+        example: "The city should build wider pavements so that people can walk to the market safely."
+      - function: example
+        pattern: "For instance, S + V ..."
+        example: "For instance, a city can turn a busy shopping street into a street only for pedestrians and bicycles."
+    grammar_ids: [grammar_gerund_infinitive_001, grammar_linking_001]
+    questions:
+      - "Some people believe that governments should encourage people to cycle or walk instead of using cars. To what extent do you agree or disagree?"
+      - "Speaking Part 3: Is it safe to cycle in your city? What could be done to make it safer?"
+    confidence: medium

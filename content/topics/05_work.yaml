@@ -1,0 +1,363 @@
+id: topic_work
+title: Work and Employment
+title_vi: Công việc và việc làm
+order: 5
+review_status: published
+content_version: 1
+last_verified_at: 2026-12-06
+reviewer_note: "AI duyệt tự động ngày 2026-12-06 theo yêu cầu người học. Đã đọc thật: WHO/ILO tin về giờ làm việc dài (2021), WHO/ILO tin về làm việc từ xa (2022), ILO tin về khoảng cách lương theo giới; Longman các mục job, work, balance, salary, career, skill, security, degree, overtime, commute, pay. Collocation đã tra trên Longman: job satisfaction, job security, a steady job, a dead-end job, change jobs (chỉ có trong câu ví dụ), work from home (dùng như cụm động từ trong ví dụ), commute to an office, a long commute, work overtime, unpaid overtime, strike a balance between, earn a good salary, a high salary, pursue a career, change career, career prospects, career progression, equal pay, low pay, a university degree, practical skills, acquire new skills. Collocation lấy từ nguồn WHO/ILO (không tra từ điển): the right to disconnect, work-life balance, unpaid care work, pay transparency, equal pay for work of equal value. Đã khớp nguồn: định nghĩa giờ làm dài (từ 55 giờ/tuần) và nguy cơ đột quỵ, bệnh tim; khuyến nghị cấm làm thêm giờ bắt buộc và đặt trần giờ làm (WHO/ILO); lợi ích (cân bằng công việc và cuộc sống, giờ linh hoạt, bớt đi lại, giảm ô nhiễm) và rủi ro (cô lập, kiệt sức, ngồi lâu) của làm việc từ xa, quyền ngắt kết nối (WHO/ILO); nguyên nhân khoảng cách lương theo giới (phân hóa nghề nghiệp, gánh nặng chăm sóc không lương, phân biệt đối xử, đánh giá thấp công việc của phụ nữ) và giải pháp (minh bạch lương, đánh giá công việc trung lập giới, đầu tư hệ thống chăm sóc) theo ILO. Chưa xác nhận từ nguồn (kiến thức chung): lập luận về mức độ hài lòng với công việc so với lương cao, lợi ích và rủi ro của việc đổi việc thường xuyên, bằng đại học so với kỹ năng nghề. Ví dụ không nêu số liệu."
+sources:
+  - id: who_ilo_long_hours
+    publisher: World Health Organization
+    title: "Long working hours increasing deaths from heart disease and stroke: WHO, ILO"
+    url: https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo
+    variety: neutral
+    retrieved_at: 2026-12-06
+  - id: who_ilo_telework
+    publisher: World Health Organization
+    title: Crucial changes needed to protect workers' health while teleworking
+    url: https://www.who.int/news/item/02-02-2022-crucial-changes-needed-to-protect-workers-health-while-teleworking
+    variety: neutral
+    retrieved_at: 2026-12-06
+  - id: ilo_gender_pay_gap
+    publisher: International Labour Organization
+    title: Gender pay gap narrows just two percentage points in a decade
+    url: https://www.ilo.org/resource/news/gender-pay-gap-narrows-just-two-percentage-points-decade
+    variety: neutral
+    retrieved_at: 2026-12-06
+  - id: ldoce_job
+    publisher: Longman Dictionary of Contemporary English
+    title: job (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/job
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_work_noun
+    publisher: Longman Dictionary of Contemporary English
+    title: work (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/work_1
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_balance
+    publisher: Longman Dictionary of Contemporary English
+    title: balance (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/balance_1
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_salary
+    publisher: Longman Dictionary of Contemporary English
+    title: salary (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/salary
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_career
+    publisher: Longman Dictionary of Contemporary English
+    title: career (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/career
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_skill
+    publisher: Longman Dictionary of Contemporary English
+    title: skill (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/skill
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_security
+    publisher: Longman Dictionary of Contemporary English
+    title: security (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/security
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_degree
+    publisher: Longman Dictionary of Contemporary English
+    title: degree (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/degree
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_overtime
+    publisher: Longman Dictionary of Contemporary English
+    title: overtime (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/overtime
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_commute
+    publisher: Longman Dictionary of Contemporary English
+    title: commute (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/commute
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_pay
+    publisher: Longman Dictionary of Contemporary English
+    title: pay (noun, collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/pay_2
+    variety: en-GB
+    retrieved_at: 2026-12-06
+core_concepts:
+  - term: work-life balance
+    meaning_vi: "Sự cân bằng giữa thời gian, sức lực dành cho công việc và cho gia đình, nghỉ ngơi."
+  - term: job security
+    meaning_vi: "Mức độ yên tâm rằng mình không sắp bị mất việc."
+  - term: telework / remote working
+    meaning_vi: "Làm việc ngoài văn phòng, thường ở nhà, nhờ máy tính và Internet."
+  - term: gender pay gap
+    meaning_vi: "Khoảng chênh lệch thu nhập trung bình giữa nam và nữ đi làm."
+clusters:
+  - id: work_remote_working
+    claim: "Working from home can benefit both employees and the environment."
+    explanation: "Không phải đi lại mỗi ngày giúp người lao động tiết kiệm thời gian, chủ động giờ giấc, và đường phố bớt xe."
+    mechanism: "Employees no longer spend hours travelling, so they gain time for family, rest and exercise, and fewer cars are on the road at rush hour."
+    consequence: "Workers may feel less stressed, and cities may suffer less traffic congestion and air pollution."
+    example: "A parent who works from home can take the children to school in the morning instead of sitting in traffic."
+    limitation: "Without clear boundaries, home and work can blur, and people may end up working longer hours and feeling isolated."
+    counterargument: "Some jobs, such as nursing or construction, cannot be done remotely, and new staff often learn faster by working beside experienced colleagues."
+    essay_types: [adv_disadv, discussion, opinion]
+    planning_frame:
+      - "Topic sentence: làm việc tại nhà có lợi cho người lao động."
+      - "Explanation: bỏ thời gian đi lại, giờ giấc linh hoạt."
+      - "Mechanism: thời gian dư dùng cho gia đình, nghỉ ngơi; ít xe hơn."
+      - "Example: phụ huynh đưa con đi học thay vì kẹt xe."
+      - "Limitation/link-back: ranh giới công việc bị xóa nhòa, nên cần quy định rõ."
+    collocations:
+      - phrase: work from home
+        meaning_vi: làm việc tại nhà
+        pattern: "work from + noun"
+        example: "Since the pandemic, many office staff have been allowed to work from home two days a week."
+      - phrase: a long commute
+        meaning_vi: quãng đường đi làm dài, mất thời gian
+        pattern: "a + adj + noun"
+        example: "A long commute can leave workers tired before the day has even started."
+      - phrase: commute to an office
+        meaning_vi: đi lại đến văn phòng
+        pattern: "commute to + noun"
+        example: "Remote workers save money because they do not have to commute to an office every day."
+      - phrase: the right to disconnect
+        meaning_vi: quyền ngắt kết nối (không phải trả lời công việc ngoài giờ)
+        pattern: "the right to + V"
+        example: "Some governments have given employees the right to disconnect after working hours."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "Because S + no longer + V ..., S + V ..."
+        example: "Because employees no longer travel to the office, they have more time for their families."
+      - function: concession
+        pattern: "While S + V ..., S + V ..."
+        example: "While working from home saves time, it can make some employees feel isolated."
+    grammar_ids: [grammar_concession_001, grammar_cause_result_001]
+    questions:
+      - "More and more people are working from home. Do the advantages of this trend outweigh the disadvantages?"
+      - "Speaking Part 3: Do you think working from home will become more common in the future? Why?"
+    confidence: high
+  - id: work_satisfaction_vs_salary
+    claim: "Job satisfaction matters more than a high salary in the long term."
+    explanation: "Lương cao giúp sống thoải mái, nhưng người ta dành phần lớn thời gian trong ngày cho công việc, nên chán việc thì khó bền."
+    mechanism: "People who find their work meaningful stay motivated, so they tend to work harder and stay longer in the same field."
+    consequence: "They are more likely to build a successful career and less likely to burn out."
+    example: "A graduate who chooses a lower-paid job in teaching because she enjoys it may still be happy and committed years later."
+    limitation: "For people with low incomes or heavy family responsibilities, a good salary is a basic need, not a luxury."
+    counterargument: "A high salary can bring security and freedom, allowing people to pursue their interests outside work."
+    essay_types: [opinion, discussion]
+    planning_frame:
+      - "Topic sentence: nêu lập trường (sự hài lòng hay lương cao quan trọng hơn)."
+      - "Explanation: thời gian dành cho công việc rất lớn."
+      - "Mechanism: thấy ý nghĩa thì giữ được động lực."
+      - "Example: người chọn nghề lương thấp vì yêu nghề."
+      - "Counterargument: với người thu nhập thấp, lương là nhu cầu cơ bản."
+    collocations:
+      - phrase: job satisfaction
+        meaning_vi: sự hài lòng với công việc
+        pattern: "noun + noun"
+        example: "Friendly colleagues and a fair manager can greatly increase job satisfaction."
+      - phrase: earn a good salary
+        meaning_vi: kiếm được mức lương tốt
+        pattern: "earn + a + adj + noun"
+        example: "Software engineers usually earn a good salary, even early in their careers."
+      - phrase: a dead-end job
+        meaning_vi: công việc không có tương lai (lương thấp, không thăng tiến)
+        pattern: "a + adj + noun"
+        example: "He left a dead-end job in a factory to retrain as an electrician."
+      - phrase: pursue a career
+        meaning_vi: theo đuổi một nghề nghiệp
+        pattern: "pursue + a + noun (+ in/as ...)"
+        example: "She turned down a bank job to pursue a career in nursing."
+    sentence_patterns:
+      - function: comparison
+        pattern: "S + V + more/less + adj/noun + than ..."
+        example: "For many young people, interesting work is more important than a high salary."
+      - function: concession
+        pattern: "Although S + V ..., S + V ..."
+        example: "Although a high salary brings financial security, it cannot make a boring job enjoyable."
+    grammar_ids: [grammar_comparison_001, grammar_concession_001]
+    questions:
+      - "Some people think job satisfaction is more important than a high salary. Others believe that earning a lot of money is the most important factor. Discuss both views and give your own opinion."
+      - "Speaking Part 3: What makes a job satisfying?"
+    confidence: medium
+  - id: work_long_hours_balance
+    claim: "Long working hours harm workers' health and family life."
+    explanation: "Làm việc quá nhiều giờ lấy mất thời gian ngủ, vận động và ở bên gia đình; WHO và ILO xếp giờ làm dài là một rủi ro sức khỏe nghề nghiệp lớn."
+    mechanism: "Regular overtime leaves little time for sleep, exercise and rest, which increases stress and the risk of heart disease and stroke."
+    consequence: "Employees may become ill or exhausted, and productivity can fall rather than rise."
+    example: "An office worker who stays late every evening may rarely eat dinner with his children and often feel too tired to exercise."
+    limitation: "Short periods of extra work, for example before an important deadline, are not necessarily harmful."
+    counterargument: "Some employees choose to work overtime because they need the extra income or want quicker promotion."
+    essay_types: [problem_solution, opinion, two_part]
+    planning_frame:
+      - "Topic sentence: giờ làm dài gây hại cho sức khỏe và gia đình."
+      - "Explanation: ít thời gian ngủ, vận động, nghỉ ngơi."
+      - "Mechanism: căng thẳng kéo dài làm tăng nguy cơ bệnh tim, đột quỵ."
+      - "Example: nhân viên văn phòng ở lại muộn mỗi tối."
+      - "Solution/link-back: luật giới hạn giờ làm, cấm làm thêm bắt buộc."
+    collocations:
+      - phrase: work overtime
+        meaning_vi: làm thêm giờ
+        pattern: "work + overtime"
+        example: "Many factory workers work overtime to support their families."
+      - phrase: unpaid overtime
+        meaning_vi: giờ làm thêm không được trả lương
+        pattern: "adj + noun"
+        example: "Young employees often do unpaid overtime because they are afraid of losing their jobs."
+      - phrase: strike a balance between
+        meaning_vi: tìm được sự cân bằng giữa
+        pattern: "strike a balance between A and B"
+        example: "It is not easy to strike a balance between a demanding job and family life."
+      - phrase: work-life balance
+        meaning_vi: sự cân bằng giữa công việc và cuộc sống
+        pattern: "noun"
+        example: "Flexible working hours can help employees achieve a better work-life balance."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "S + V ..., which + V ..."
+        example: "Many employees work late every evening, which leaves them little time to rest."
+      - function: solution
+        pattern: "Governments should + V ... to + V ..."
+        example: "Governments should limit working hours to protect employees' health."
+    grammar_ids: [grammar_relative_clauses_001, grammar_cause_result_001]
+    questions:
+      - "In many countries, people are working longer hours than before. Why is this happening, and what effects does it have on individuals and society?"
+      - "Speaking Part 3: Is it important to have a good balance between work and free time?"
+    confidence: high
+  - id: work_job_security_changing_jobs
+    claim: "Changing jobs regularly can help people develop new skills and advance their careers."
+    explanation: "Mỗi công việc mới đem lại môi trường, đồng nghiệp và thử thách mới, giúp người lao động học thêm và có thể thương lượng lương tốt hơn."
+    mechanism: "Workers who move between companies learn different methods and build a wider network of contacts."
+    consequence: "They may improve their career prospects and find work that suits them better."
+    example: "A young marketing assistant who works for a start-up and then a large firm learns both flexibility and formal procedures."
+    limitation: "Frequent job changes may make employers doubt a candidate's loyalty and reduce long-term benefits such as pensions."
+    counterargument: "A steady job with one employer offers job security, which is valuable for people with families or loans."
+    essay_types: [discussion, adv_disadv, opinion]
+    planning_frame:
+      - "Topic sentence: đổi việc thường xuyên giúp phát triển kỹ năng."
+      - "Explanation: môi trường và thử thách mới."
+      - "Mechanism: học nhiều cách làm, mở rộng quan hệ."
+      - "Example: nhân viên marketing chuyển từ start-up sang công ty lớn."
+      - "Counterargument: công việc ổn định đem lại sự an tâm."
+    collocations:
+      - phrase: job security
+        meaning_vi: sự ổn định, an toàn của việc làm
+        pattern: "noun + noun"
+        example: "Government jobs are popular in Vietnam because they offer job security."
+      - phrase: a steady job
+        meaning_vi: một công việc ổn định, lâu dài
+        pattern: "a + adj + noun"
+        example: "My parents always advised me to find a steady job and stay there."
+      - phrase: career prospects
+        meaning_vi: triển vọng nghề nghiệp
+        pattern: "noun + noun"
+        example: "Learning a second language can improve your career prospects."
+      - phrase: change jobs
+        meaning_vi: đổi việc
+        pattern: "change + plural noun"
+        example: "Young people today change jobs more often than their parents did."
+    sentence_patterns:
+      - function: contrast
+        pattern: "On the one hand, S + V ...; on the other hand, S + V ..."
+        example: "On the one hand, changing jobs brings new experience; on the other hand, it may reduce job security."
+      - function: condition
+        pattern: "If S + V (present), S + will/may + V ..."
+        example: "If workers stay in one company for too long, they may stop learning new skills."
+    grammar_ids: [grammar_conditionals_001, grammar_linking_001]
+    questions:
+      - "Some people prefer to stay in the same job for their whole working life, while others change jobs frequently. Discuss both views and give your own opinion."
+      - "Speaking Part 3: Why do some young people change jobs so often?"
+    confidence: medium
+  - id: work_gender_equal_pay
+    claim: "Governments and employers should take action to close the gender pay gap."
+    explanation: "Phụ nữ đi làm vẫn có thu nhập trung bình thấp hơn nam giới; ILO cho rằng nguyên nhân là cấu trúc, không chỉ do từng cá nhân."
+    mechanism: "Women are concentrated in lower-paid occupations, carry most unpaid care work, and their work is often undervalued or affected by discrimination."
+    consequence: "Women have lower lifetime earnings and pensions, and the economy loses the full contribution of skilled workers."
+    example: "A mother who works part-time while caring for young children may miss promotions and earn less for the rest of her career."
+    limitation: "Laws on equal pay already exist in many countries, so the problem is often enforcement rather than a lack of rules."
+    counterargument: "Some argue that the gap partly reflects personal choices about jobs and working hours rather than unfair treatment."
+    essay_types: [problem_solution, opinion, discussion]
+    planning_frame:
+      - "Topic sentence: cần hành động để thu hẹp khoảng cách lương theo giới."
+      - "Explanation: nguyên nhân mang tính cấu trúc."
+      - "Mechanism: phân hóa nghề nghiệp, gánh nặng chăm sóc, phân biệt đối xử."
+      - "Example: người mẹ làm bán thời gian bị lỡ cơ hội thăng tiến."
+      - "Solution: minh bạch lương, hỗ trợ chăm sóc trẻ."
+    collocations:
+      - phrase: equal pay for work of equal value
+        meaning_vi: trả lương ngang nhau cho công việc có giá trị ngang nhau
+        pattern: "noun phrase"
+        example: "The principle of equal pay for work of equal value applies even when men and women do different jobs."
+      - phrase: unpaid care work
+        meaning_vi: công việc chăm sóc không được trả lương (con cái, người già)
+        pattern: "adj + noun + noun"
+        example: "Women still do most of the unpaid care work in many households."
+      - phrase: pay transparency
+        meaning_vi: sự minh bạch về lương
+        pattern: "noun + noun"
+        example: "Pay transparency makes it harder for companies to pay women less for the same work."
+      - phrase: career progression
+        meaning_vi: sự thăng tiến trong sự nghiệp
+        pattern: "noun + noun"
+        example: "Affordable childcare can protect mothers' career progression."
+    sentence_patterns:
+      - function: solution
+        pattern: "One way to + V ... is to + V ..."
+        example: "One way to close the gender pay gap is to require large companies to publish salary data."
+      - function: cause_effect
+        pattern: "S + V ..., which means that S + V ..."
+        example: "Women often take career breaks to care for children, which means that they are promoted more slowly."
+    grammar_ids: [grammar_passive_001, grammar_hedging_001]
+    questions:
+      - "In many countries, women still earn less than men. What are the reasons for this, and what can be done to solve the problem?"
+      - "Speaking Part 3: Are there jobs that are more suitable for men or for women?"
+    confidence: high
+  - id: work_degree_vs_skills
+    claim: "Practical vocational skills can be as valuable as a university degree for finding work."
+    explanation: "Nhiều nghề như thợ điện, đầu bếp, lập trình viên cần kỹ năng thực hành hơn là kiến thức lý thuyết, và thị trường vẫn thiếu thợ lành nghề."
+    mechanism: "Apprentices and vocational students learn in real workplaces, so they can do the job from their first day."
+    consequence: "They may enter the labour market earlier, avoid large study debts, and find stable work."
+    example: "A young person who trains as an electrician can start earning while friends are still at university."
+    limitation: "Some professions, such as medicine, law or engineering, legally require a university degree."
+    counterargument: "A degree develops critical thinking and may give access to better-paid management positions later."
+    essay_types: [discussion, opinion, adv_disadv]
+    planning_frame:
+      - "Topic sentence: kỹ năng nghề có giá trị ngang bằng đại học."
+      - "Explanation: nhiều nghề cần thực hành hơn lý thuyết."
+      - "Mechanism: học nghề tại nơi làm việc, làm được ngay."
+      - "Example: người học làm thợ điện có thu nhập sớm."
+      - "Counterargument: một số nghề bắt buộc có bằng đại học."
+    collocations:
+      - phrase: a university degree
+        meaning_vi: bằng đại học
+        pattern: "a + noun + noun"
+        example: "Not every well-paid job requires a university degree."
+      - phrase: practical skills
+        meaning_vi: kỹ năng thực hành
+        pattern: "adj + noun"
+        example: "Apprentices learn practical skills by working beside experienced staff."
+      - phrase: acquire new skills
+        meaning_vi: tiếp thu kỹ năng mới
+        pattern: "acquire + adj + noun"
+        example: "Short courses allow adults to acquire new skills without leaving their jobs."
+    sentence_patterns:
+      - function: comparison
+        pattern: "S + V + as + adj + as ..."
+        example: "For many jobs, practical experience is as useful as academic knowledge."
+      - function: example
+        pattern: "S + V ..., such as + noun ..."
+        example: "Some professions, such as medicine and law, require a university degree."
+    grammar_ids: [grammar_comparison_001, grammar_gerund_infinitive_001]
+    questions:
+      - "Some people believe that a university degree is essential for a successful career, while others think practical skills are more important. Discuss both views and give your own opinion."
+      - "Speaking Part 3: Should schools teach more practical skills?"
+    confidence: medium

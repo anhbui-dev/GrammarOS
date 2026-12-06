@@ -1,0 +1,404 @@
+id: topic_tourism
+title: Tourism and Travel
+title_vi: Du lịch
+order: 11
+review_status: published
+content_version: 1
+last_verified_at: 2026-12-06
+reviewer_note: "AI soạn và duyệt ngày 2026-12-06 sau khi đọc thật các nguồn ghi ở sources (UN Tourism, World Bank, Joint Research Centre của EU, The International Ecotourism Society, Science Museum Group, GOV.UK, LDOCE). Ảnh hưởng của du lịch tới văn hóa địa phương nằm ở topic_globalisation_culture, khí thải hàng không nằm ở topic_environment nên không lặp lại. Đã xác nhận từ nguồn: UN Tourism định nghĩa du lịch bền vững là du lịch tính đủ tác động kinh tế, xã hội, môi trường hiện tại và tương lai; lợi ích kinh tế cần được phân bổ công bằng (việc làm ổn định, thu nhập, giảm nghèo cho cộng đồng sở tại); cần sự tham gia của các bên liên quan và theo dõi tác động. World Bank: du lịch tạo nhiều việc làm, mỗi việc làm trực tiếp kéo theo việc làm trong chuỗi cung ứng; kết nối khách sạn với nhà cung cấp địa phương; phụ nữ và người trẻ chiếm phần lớn lao động; đem thu nhập tới vùng nông thôn, ven biển và có thể tài trợ bảo tồn; nhưng lợi ích 'không tự động' có, thiếu quản lý thì gây áp lực xã hội và sinh thái. JRC (2025, nghiên cứu thăm dò ở Paris, Milan, Rome): nhiều chỗ ở ngắn hạn cho khách đi kèm giá nhà rao bán và cho thuê cao hơn ở Milan và Rome, nhưng không có tác động đáng kể ở Paris; dịch vụ phục vụ khách tăng, dịch vụ cho cư dân giảm ở khu trung tâm; cư dân không nhất thiết thấy chất lượng sống kém đi và không có xu hướng chuyển đi nơi khác. TIES: du lịch sinh thái là du lịch có trách nhiệm tới vùng thiên nhiên, bảo tồn môi trường, duy trì đời sống người dân địa phương, có giáo dục; đem lợi ích tài chính trực tiếp cho bảo tồn và người dân. Science Museum Group (2022): khí CO2 mỗi hành khách của một lần phóng tên lửa cao hơn nhiều so với một chuyến bay đường dài; muội than ở tầng khí quyển cao gây ấm lên mạnh hơn; phóng thường xuyên có thể đe dọa sự phục hồi tầng ozone; tổng phát thải hiện vẫn nhỏ so với hàng không. GOV.UK: Youth Mobility Scheme cho người 18-30 hoặc 18-35 tuổi (tùy quốc tịch) sống và làm việc ở Anh tới 24 tháng, được học. CHƯA xác nhận từ nguồn (kiến thức chung): việc làm du lịch thường theo mùa và lương thấp; lợi nhuận chảy về tập đoàn nước ngoài; thành phố cấp phép, giới hạn cho thuê ngắn hạn (chỉ thấy qua kết quả tìm kiếm, chưa đọc văn bản gốc); 'greenwashing' trong du lịch sinh thái; khách du lịch sinh thái vẫn làm phiền động vật; du lịch trong nước rẻ hơn và hỗ trợ kinh tế trong nước; du lịch vũ trụ thúc đẩy công nghệ; gap year làm chậm việc học. Mọi tình huống ở Việt Nam (Hội An, Sa Pa, Phú Quốc, Đà Lạt) là ví dụ minh họa, không phải dữ kiện từ nguồn. Không có số liệu trong ví dụ. Không khẳng định ảnh hưởng tới band IELTS. Collocation đã tra trong LDOCE: depend on/rely on tourism, the travel and tourism industry (mục tourism); attract tourists, tourists flock to, a tourist attraction, a tourist destination, the tourist season (mục tourist); go on holiday, a package holiday, a holiday destination, the holiday of a lifetime (mục holiday); travel abroad, foreign travel, domestic travel, space travel (mục travel); broaden your horizons, travel broadens the mind (mục broaden); ecotourism (định nghĩa và ví dụ corpus); gap year; boost the economy, the local economy (mục economy); gain experience, valuable experience, life experience (mục experience); pay the rent, a rent increase (mục rent); affordable housing (mục housing, chỉ trong ví dụ, không có hộp collocation); protect wildlife, wildlife habitats, wildlife conservation (mục wildlife); a luxury holiday, afford the luxury of (mục luxury). Chưa tra trong từ điển: overtourism, short-term rentals, sustainable tourism (lấy theo cách dùng của UN Tourism và JRC), working holiday visa, local residents, seasonal jobs."
+sources:
+  - id: untourism_sustainable_development
+    publisher: UN Tourism (World Tourism Organization)
+    title: Sustainable development
+    url: https://www.untourism.int/sustainable-development
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: worldbank_tourism_competitiveness
+    publisher: World Bank
+    title: Tourism and Competitiveness
+    url: https://www.worldbank.org/en/topic/competitiveness/brief/tourism-and-competitiveness
+    variety: en-US
+    retrieved_at: 2026-12-06
+  - id: jrc_tourism_residents_2025
+    publisher: European Commission Joint Research Centre
+    title: "How does tourism affect the life of residents? A study on Paris, Milan and Rome (2025)"
+    url: https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/how-does-tourism-affect-life-residents-study-paris-milan-and-rome-2025-06-27_en
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ties_what_is_ecotourism
+    publisher: The International Ecotourism Society
+    title: What is ecotourism?
+    url: https://ecotourism.org/what-is-ecotourism/
+    variety: en-US
+    retrieved_at: 2026-12-06
+  - id: sciencemuseum_space_tourism_2022
+    publisher: Science Museum Group
+    title: "How sustainable is space tourism? (2022)"
+    url: https://blog.sciencemuseumgroup.org.uk/how-sustainable-is-space-tourism/
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: govuk_youth_mobility
+    publisher: GOV.UK
+    title: Youth Mobility Scheme visa
+    url: https://www.gov.uk/youth-mobility
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_tourism
+    publisher: Longman Dictionary of Contemporary English
+    title: tourism (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/tourism
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_tourist
+    publisher: Longman Dictionary of Contemporary English
+    title: tourist (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/tourist
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_holiday
+    publisher: Longman Dictionary of Contemporary English
+    title: holiday (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/holiday
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_travel
+    publisher: Longman Dictionary of Contemporary English
+    title: travel (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/travel
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_broaden
+    publisher: Longman Dictionary of Contemporary English
+    title: broaden (phrases and examples)
+    url: https://www.ldoceonline.com/dictionary/broaden
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_ecotourism
+    publisher: Longman Dictionary of Contemporary English
+    title: ecotourism (definition and examples)
+    url: https://www.ldoceonline.com/dictionary/ecotourism
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_gap_year
+    publisher: Longman Dictionary of Contemporary English
+    title: gap year (definition and examples)
+    url: https://www.ldoceonline.com/dictionary/gap-year
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_economy
+    publisher: Longman Dictionary of Contemporary English
+    title: economy (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/economy
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_experience
+    publisher: Longman Dictionary of Contemporary English
+    title: experience (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/experience
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_rent
+    publisher: Longman Dictionary of Contemporary English
+    title: rent (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/rent
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_housing
+    publisher: Longman Dictionary of Contemporary English
+    title: housing (examples)
+    url: https://www.ldoceonline.com/dictionary/housing
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_wildlife
+    publisher: Longman Dictionary of Contemporary English
+    title: wildlife (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/wildlife
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_luxury
+    publisher: Longman Dictionary of Contemporary English
+    title: luxury (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/luxury
+    variety: en-GB
+    retrieved_at: 2026-12-06
+core_concepts:
+  - term: sustainable tourism
+    meaning_vi: "Du lịch bền vững: du lịch tính đến đầy đủ tác động kinh tế, xã hội và môi trường, cả hiện tại lẫn tương lai (theo UN Tourism)."
+  - term: overtourism
+    meaning_vi: "Tình trạng quá tải du lịch: lượng khách quá đông so với sức chứa của một nơi, gây áp lực lên cư dân, nhà ở và môi trường."
+  - term: ecotourism
+    meaning_vi: "Du lịch sinh thái: du lịch có trách nhiệm tới vùng thiên nhiên, giúp bảo tồn môi trường và mang lợi ích cho người dân địa phương."
+  - term: gap year
+    meaning_vi: "Năm nghỉ giữa lúc học xong phổ thông và vào đại học, dùng để đi du lịch, kiếm tiền hoặc lấy kinh nghiệm làm việc."
+  - term: working holiday visa
+    meaning_vi: "Thị thực cho người trẻ vừa du lịch vừa được làm việc ở nước khác trong một thời gian giới hạn."
+clusters:
+  - id: tour_local_economy_jobs
+    claim: "Tourism can bring jobs and income to local communities."
+    explanation: "Khách du lịch chi tiền cho chỗ ở, ăn uống, đi lại và mua sắm, nên nhiều người dân địa phương có thêm việc làm và thu nhập, kể cả ở vùng xa thành phố lớn."
+    mechanism: "Visitor spending reaches hotels, restaurants, transport and shops, and these businesses buy food and services from local suppliers."
+    consequence: "Rural and coastal areas may gain new income, and young people may not need to move to big cities to find work."
+    example: "In a fishing village that becomes popular with tourists, families can open small guesthouses and sell seafood to restaurants."
+    limitation: "The benefits are not automatic: without good planning, much of the money may go to large outside companies, and many jobs are seasonal."
+    counterargument: "If a region depends on tourism too heavily, a sudden fall in visitors can leave many families without income."
+    essay_types: [adv_disadv, opinion, discussion]
+    planning_frame:
+      - "Topic sentence: du lịch tạo việc làm và thu nhập cho cộng đồng."
+      - "Explanation: khách chi tiền cho nhiều loại dịch vụ."
+      - "Mechanism: tiền lan sang nhà cung cấp địa phương."
+      - "Example: làng chài mở nhà nghỉ nhỏ."
+      - "Limitation: việc làm theo mùa, lợi nhuận có thể chảy ra ngoài."
+      - "Link-back: quay lại câu hỏi của đề."
+    collocations:
+      - phrase: boost the economy
+        meaning_vi: thúc đẩy nền kinh tế
+        pattern: "boost + the + noun"
+        example: "Many governments promote tourism to boost the economy of poor regions."
+      - phrase: the local economy
+        meaning_vi: kinh tế địa phương
+        pattern: "the + adj + noun"
+        example: "Money spent in small family restaurants stays in the local economy."
+      - phrase: attract tourists
+        meaning_vi: thu hút khách du lịch
+        pattern: "attract + noun"
+        example: "The town built a new riverside park to attract tourists all year round."
+      - phrase: depend on tourism
+        meaning_vi: phụ thuộc vào du lịch
+        pattern: "depend on + noun"
+        example: "Islands that depend on tourism suffer badly when travel is restricted."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "As a result of + noun, S + V ..."
+        example: "As a result of the growth in tourism, many villagers have opened their own businesses."
+      - function: concession
+        pattern: "While S + V ..., S + V ..."
+        example: "While tourism creates many jobs, a large number of them are only available in the high season."
+    grammar_ids: [grammar_cause_result_001, grammar_sva_001]
+    questions:
+      - "Some people think that tourism brings more benefits than problems to local communities. To what extent do you agree or disagree?"
+      - "Speaking Part 3: How does tourism affect the economy of a town or region?"
+    confidence: high
+  - id: tour_overtourism_housing
+    claim: "Overtourism can make life harder for residents of popular cities."
+    explanation: "Khi quá nhiều căn hộ được cho khách thuê ngắn ngày, nhà cho người dân thuê dài hạn ít đi, và các cửa hàng phục vụ khách thay cho dịch vụ thiết yếu của cư dân."
+    mechanism: "Owners can earn more by renting flats to tourists for short stays than to local families, so fewer homes are available for residents."
+    consequence: "Rents in central areas may rise, and shops for residents may be replaced by souvenir shops and cafés for visitors."
+    example: "In a historic city centre, a local bakery may close and reopen as a shop selling souvenirs to visitors."
+    limitation: "The effect is not the same everywhere: an EU study found a clear link with higher housing prices in some cities but not in others."
+    counterargument: "Many residents do not feel their neighbourhood has become worse, and controls such as licences for short-term rentals can reduce the pressure."
+    essay_types: [problem_solution, opinion, two_part]
+    planning_frame:
+      - "Topic sentence: quá tải du lịch gây khó cho cư dân."
+      - "Mechanism: căn hộ chuyển sang cho khách thuê ngắn ngày."
+      - "Consequence: tiền thuê nhà tăng, dịch vụ cho cư dân giảm."
+      - "Limitation: tác động khác nhau giữa các thành phố."
+      - "Solution: cấp phép, giới hạn cho thuê ngắn hạn; link-back."
+    collocations:
+      - phrase: affordable housing
+        meaning_vi: nhà ở giá vừa túi tiền
+        pattern: "adj + noun"
+        example: "Young workers in tourist cities often struggle to find affordable housing."
+      - phrase: a rent increase
+        meaning_vi: việc tăng tiền thuê nhà
+        pattern: "a + noun + noun"
+        example: "Several families had to move out after a rent increase in the old quarter."
+      - phrase: tourists flock to
+        meaning_vi: khách du lịch đổ xô tới
+        pattern: "noun + flock to + place"
+        example: "In summer, tourists flock to the old town, and residents can hardly walk along the streets."
+      - phrase: a tourist attraction
+        meaning_vi: một điểm thu hút khách du lịch
+        pattern: "a + noun + noun"
+        example: "Once a quiet market, the street has become a tourist attraction full of selfie sticks."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "S + V ..., which + V ..."
+        example: "Many landlords now rent their flats to tourists, which reduces the number of homes for local people."
+      - function: solution
+        pattern: "One way to + V ... is to + V ..."
+        example: "One way to protect residents is to require a licence for every short-term rental."
+    grammar_ids: [grammar_relative_clauses_001, grammar_hedging_001]
+    questions:
+      - "In some popular tourist cities, local people are unhappy about the large number of visitors. What problems does this cause, and what can be done to solve them?"
+      - "Speaking Part 3: Should cities limit the number of tourists who can visit?"
+    confidence: medium
+  - id: tour_ecotourism_conservation
+    claim: "Ecotourism can help protect nature while supporting local people."
+    explanation: "Du lịch sinh thái biến việc giữ gìn thiên nhiên thành nguồn thu: rừng, biển, động vật hoang dã còn nguyên thì mới có khách."
+    mechanism: "Entrance fees and tour payments can fund conservation, and local people earn money as guides instead of cutting trees or hunting."
+    consequence: "Communities have a financial reason to protect forests, coral reefs and wildlife."
+    example: "In a national park, former hunters can work as guides who show visitors rare birds and explain why the forest matters."
+    limitation: "Some companies use the word 'eco' only for marketing, and their tours are no different from mass tourism."
+    counterargument: "Even careful visitors disturb animals, and a growing number of tours can damage the places they claim to protect."
+    essay_types: [opinion, adv_disadv, discussion]
+    planning_frame:
+      - "Topic sentence: du lịch sinh thái vừa bảo tồn vừa có thu nhập."
+      - "Mechanism: phí tham quan và việc làm hướng dẫn viên."
+      - "Example: thợ săn cũ thành hướng dẫn viên."
+      - "Limitation: 'eco' chỉ để quảng cáo; khách vẫn làm phiền động vật."
+      - "Link-back: điều kiện để du lịch sinh thái thật sự hiệu quả."
+    collocations:
+      - phrase: protect wildlife
+        meaning_vi: bảo vệ động vật hoang dã
+        pattern: "protect + noun"
+        example: "Part of the ticket price is used to protect wildlife in the reserve."
+      - phrase: wildlife habitats
+        meaning_vi: môi trường sống của động vật hoang dã
+        pattern: "noun + noun"
+        example: "New resorts built along the coast can destroy wildlife habitats."
+      - phrase: wildlife conservation
+        meaning_vi: bảo tồn động vật hoang dã
+        pattern: "noun + noun"
+        example: "Well-managed ecotourism can provide money for wildlife conservation."
+      - phrase: ecotourism
+        meaning_vi: du lịch sinh thái
+        pattern: "noun (không đếm được)"
+        example: "Ecotourism gives villagers a reason to keep the forest standing."
+    sentence_patterns:
+      - function: condition
+        pattern: "As long as S + V ..., S + can + V ..."
+        example: "As long as visitor numbers are controlled, ecotourism can protect fragile areas."
+      - function: purpose
+        pattern: "S + V ... so that S + can + V ..."
+        example: "Some parks limit the number of daily visitors so that animals can feed and breed undisturbed."
+    grammar_ids: [grammar_conditionals_001, grammar_relative_clauses_001]
+    questions:
+      - "Some people believe that tourism to natural areas, such as rainforests and coral reefs, should be encouraged because it helps to protect them. Others think it causes damage. Discuss both views and give your opinion."
+      - "Speaking Part 3: Do you think ecotourism is really good for the environment?"
+    confidence: medium
+  - id: tour_abroad_vs_domestic
+    claim: "Travelling abroad can broaden young people's horizons."
+    explanation: "Ra nước ngoài, người trẻ gặp ngôn ngữ, phong tục và cách sống khác, nên hiểu và chấp nhận người khác dễ hơn."
+    mechanism: "Young travellers have to deal with unfamiliar situations, communicate in another language and solve problems on their own."
+    consequence: "They may become more confident, independent and open to other people's beliefs."
+    example: "A student who backpacks around another country has to read maps, order food and ask for help in a foreign language."
+    limitation: "Foreign travel is expensive, and a short package holiday in a resort may teach visitors very little about local life."
+    counterargument: "Domestic travel is cheaper, supports the home economy and can also show young people regions and ways of life they have never seen."
+    essay_types: [opinion, discussion, adv_disadv]
+    planning_frame:
+      - "Topic sentence: du lịch nước ngoài mở rộng tầm nhìn."
+      - "Mechanism: tự xoay xở, giao tiếp bằng ngoại ngữ."
+      - "Consequence: tự tin, cởi mở hơn."
+      - "Counterargument: du lịch trong nước rẻ hơn, cũng mở mang."
+      - "Link-back: nêu rõ lập trường."
+    collocations:
+      - phrase: broaden your horizons
+        meaning_vi: mở rộng tầm hiểu biết, trải nghiệm
+        pattern: "broaden + possessive + horizons"
+        example: "Spending a semester overseas is a good way to broaden your horizons."
+      - phrase: travel broadens the mind
+        meaning_vi: du lịch giúp mở mang đầu óc
+        pattern: "noun + broadens the mind"
+        example: "People often say that travel broadens the mind, but only if travellers talk to local people."
+      - phrase: travel abroad
+        meaning_vi: đi du lịch nước ngoài
+        pattern: "travel + adv"
+        example: "Cheaper flights mean that more students can travel abroad during the holidays."
+      - phrase: domestic travel
+        meaning_vi: du lịch trong nước
+        pattern: "adj + noun"
+        example: "Domestic travel keeps money inside the country and is less tiring for families."
+      - phrase: a package holiday
+        meaning_vi: tour trọn gói
+        pattern: "a + noun + noun"
+        example: "On a package holiday, tourists may stay in the hotel and rarely meet local people."
+    sentence_patterns:
+      - function: comparison
+        pattern: "Compared with + noun, S + V + comparative ..."
+        example: "Compared with domestic trips, travelling abroad is more expensive but often more challenging."
+      - function: opinion
+        pattern: "In my view, S + should + V ..."
+        example: "In my view, young people should travel abroad at least once before they start work."
+    grammar_ids: [grammar_comparison_001, grammar_gerund_infinitive_001]
+    questions:
+      - "Some people think that young people should travel to other countries rather than in their own country. To what extent do you agree or disagree?"
+      - "Speaking Part 3: What can young people learn from travelling to other countries?"
+    confidence: medium
+  - id: tour_space_tourism_luxury
+    claim: "Space tourism is a waste of money and resources."
+    explanation: "Chuyến du lịch vũ trụ rất đắt, chỉ người cực giàu đi được, và mỗi lần phóng thải ra lượng khí và muội than lớn tính trên đầu mỗi khách."
+    mechanism: "Each rocket launch carries only a few passengers, so emissions per passenger are far higher than on a long-haul flight, and soot released high in the atmosphere has a strong warming effect."
+    consequence: "If launches become frequent, they may add to climate change and slow the recovery of the ozone layer."
+    example: "A few minutes in space for one wealthy tourist can cost more than a school in a poor village."
+    limitation: "Today the number of tourist launches is very small, so their total emissions are still tiny compared with global aviation."
+    counterargument: "Supporters argue that private space flights may speed up new technology and make space travel cheaper in the future."
+    essay_types: [opinion, discussion]
+    planning_frame:
+      - "Topic sentence: du lịch vũ trụ lãng phí."
+      - "Explanation: chỉ phục vụ người rất giàu."
+      - "Mechanism: phát thải trên mỗi khách rất cao, muội than ở tầng cao."
+      - "Limitation: hiện số chuyến còn rất ít."
+      - "Counterargument: thúc đẩy công nghệ; link-back."
+    collocations:
+      - phrase: space travel
+        meaning_vi: du hành vũ trụ
+        pattern: "noun + noun"
+        example: "Some companies hope to make space travel a normal holiday option."
+      - phrase: a luxury holiday
+        meaning_vi: kỳ nghỉ xa xỉ
+        pattern: "a + noun + noun"
+        example: "A trip into space is the most extreme form of a luxury holiday."
+      - phrase: the holiday of a lifetime
+        meaning_vi: chuyến đi để đời
+        pattern: "the + noun + of a lifetime"
+        example: "For a billionaire, a flight to space may be the holiday of a lifetime, but its cost to the planet is high."
+      - phrase: afford the luxury of
+        meaning_vi: đủ khả năng hưởng thứ xa xỉ
+        pattern: "afford the luxury of + noun/V-ing"
+        example: "Only a tiny number of people can afford the luxury of seeing the Earth from space."
+    sentence_patterns:
+      - function: contrast
+        pattern: "S + V ...; however, S + V ..."
+        example: "Space tourism offers a unique experience; however, it benefits only a very small group of people."
+      - function: concession
+        pattern: "Although S + V ..., S + V ..."
+        example: "Although tourist rockets are still rare, their emissions per passenger are extremely high."
+    grammar_ids: [grammar_hedging_001, grammar_concession_001]
+    questions:
+      - "Some people think that space tourism is a waste of money and should not be allowed. To what extent do you agree or disagree?"
+      - "Speaking Part 3: Would you like to travel into space if it were cheaper? Why or why not?"
+    confidence: medium
+  - id: tour_gap_year_working_holiday
+    claim: "A gap year or working holiday abroad can give young people valuable experience."
+    explanation: "Vừa đi vừa làm ở nước ngoài, người trẻ tự kiếm tiền, tự lo cuộc sống và học kỹ năng mà lớp học khó dạy."
+    mechanism: "Many countries offer working holiday visas that allow young adults to live, work and sometimes study abroad for a limited time."
+    consequence: "Young people may return with work skills, better language ability and a clearer idea of what they want to study."
+    example: "A school leaver who works on a farm or in a café abroad learns to manage money and deal with customers."
+    limitation: "A year away from study can make it harder to return to academic work, and travel costs can be high."
+    counterargument: "Without a clear plan, a gap year may become a long holiday rather than a year of learning."
+    essay_types: [adv_disadv, opinion, discussion]
+    planning_frame:
+      - "Topic sentence: gap year/working holiday mang lại kinh nghiệm quý."
+      - "Mechanism: thị thực working holiday cho phép sống, làm việc ở nước ngoài."
+      - "Example: làm ở trang trại hoặc quán cà phê."
+      - "Limitation: khó quay lại học, tốn kém."
+      - "Link-back: cần kế hoạch rõ ràng."
+    collocations:
+      - phrase: gap year
+        meaning_vi: năm nghỉ trước khi vào đại học
+        pattern: "a/the + gap year"
+        example: "She spent her gap year working in a hotel in Australia."
+      - phrase: gain experience
+        meaning_vi: tích lũy kinh nghiệm
+        pattern: "gain + noun"
+        example: "Working abroad allows students to gain experience before they choose a career."
+      - phrase: valuable experience
+        meaning_vi: kinh nghiệm quý giá
+        pattern: "adj + noun"
+        example: "Serving customers in a foreign language is valuable experience for any job."
+      - phrase: life experience
+        meaning_vi: trải nghiệm sống
+        pattern: "noun + noun"
+        example: "Travellers who have to solve their own problems gain life experience that books cannot give."
+    sentence_patterns:
+      - function: purpose
+        pattern: "S + V ... in order to + V ..."
+        example: "Some students take a year off in order to earn money for university."
+      - function: example
+        pattern: "For instance, S + V ..."
+        example: "For instance, a young person on a working holiday may pick fruit and later work in a city café."
+    grammar_ids: [grammar_gerund_infinitive_001, grammar_modals_ability_001]
+    questions:
+      - "Some students take a year off between finishing school and going to university to travel or work. Do the advantages of this outweigh the disadvantages?"
+      - "Speaking Part 3: What can young people learn from working in another country?"
+    confidence: medium

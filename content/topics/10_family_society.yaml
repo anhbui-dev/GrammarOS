@@ -1,0 +1,365 @@
+id: topic_family_society
+title: Family and Society
+title_vi: Gia đình và xã hội
+order: 10
+review_status: published
+content_version: 1
+last_verified_at: 2026-12-06
+reviewer_note: "AI soạn và duyệt ngày 2026-12-06 sau khi đọc thật các nguồn ghi ở sources (Pew Research Center, ONS, NHS, UNICEF, WHO, LDOCE). Chi phí y tế của dân số già đã nằm ở topic_health nên không lặp lại. Đã xác nhận từ nguồn: Pew (2024) cho biết ở Mỹ tỷ lệ người 18-24 tuổi sống với cha mẹ cao hơn đầu thập niên 1990; phần lớn cha mẹ nói việc sống chung có tác động tốt tới quan hệ; người trẻ đánh giá tốt tác động tài chính nhưng kém hơn với cảm giác tự lập và đời sống xã hội; đa số người trẻ sống chung có đóng góp tài chính cho gia đình theo một cách nào đó; người trẻ hiện nay đạt các mốc như kết hôn, có con, tự lập tài chính muộn hơn. Pew (2022): lý do hàng đầu để sống nhiều thế hệ là tài chính; chăm sóc người lớn tuổi và trông trẻ cũng là lý do; số người thấy sống chung là đáng giá nhiều hơn số người thấy căng thẳng, dù có người thấy căng thẳng phần lớn thời gian. ONS (Families and households 2023): người sống một mình tăng chủ yếu ở nhóm từ 65 tuổi; nam thanh niên 20-34 tuổi sống với cha mẹ nhiều hơn nữ; gia đình đơn thân và cặp sống chung không kết hôn tăng. NHS: viện dưỡng lão phù hợp khi người già không thể sống một mình dù có người giúp, hoặc cần chăm sóc y tế ngày đêm; nhiều người không cần vào viện dưỡng lão và có lựa chọn rẻ hơn, giúp họ tự lập hơn (chăm sóc tại nhà, cải tạo nhà); nursing home đắt hơn residential home. UNICEF: kêu gọi nghỉ phép có lương cho cả cha và mẹ, dịch vụ trông trẻ chất lượng với giá phải chăng, trợ cấp trẻ em; nhiều cha mẹ buộc phải làm việc nhiều giờ nên ít thời gian cho con nhỏ. WHO: trừng phạt thân thể gây hại sức khỏe thể chất và tinh thần của trẻ, làm tăng vấn đề hành vi theo thời gian, không có kết quả tích cực; khuyến nghị hỗ trợ cha mẹ học cách nuôi dạy không bạo lực. CHƯA xác nhận từ nguồn (kiến thức chung): ở Việt Nam và châu Á truyền thống con cái chăm cha mẹ già được coi trọng; gia đình hạt nhân phổ biến hơn do đô thị hóa và di cư đi làm; ông bà trông cháu giúp cha mẹ đi làm; khoảng cách thế hệ do công nghệ và giá trị khác nhau; nhân viên viện dưỡng lão được đào tạo chuyên môn; cho trẻ tự làm việc nhà giúp trẻ tự lập. Không có số liệu trong ví dụ. Không khẳng định ảnh hưởng tới band IELTS. Collocation đã tra trong LDOCE: extended family, nuclear family, close-knit family, family life, family member, family home, bring up a family (mục family); residential care, home care, round-the-clock care, after-school care, take care of, provide care (mục care); nursing home; childcare facilities, affordable childcare (corpus: affordable childcare facilities), pay for childcare; strict discipline, maintain discipline, a lack of discipline (mục discipline); financial independence, sense of independence, gain financial independence (mục independence); generation gap, the younger generation, the older generation, from one generation to the next (mục generation). Mục parent và elderly trong LDOCE không có working parents, elderly parents, strict parents nên chỉ dùng như từ thường, không ghi là collocation đã tra. Chưa tra trong từ điển: paid parental leave (lấy theo cách dùng của UNICEF), household chores, multigenerational household (lấy theo Pew)."
+sources:
+  - id: pew_young_adults_parents_2024
+    publisher: Pew Research Center
+    title: "Parents, Young Adult Children and the Transition to Adulthood (2024)"
+    url: https://www.pewresearch.org/social-trends/2024/01/25/parents-young-adult-children-and-the-transition-to-adulthood/
+    variety: en-US
+    retrieved_at: 2026-12-06
+  - id: pew_multigenerational_2022
+    publisher: Pew Research Center
+    title: "Financial Issues Top the List of Reasons U.S. Adults Live in Multigenerational Homes (2022)"
+    url: https://www.pewresearch.org/social-trends/2022/03/24/financial-issues-top-the-list-of-reasons-u-s-adults-live-in-multigenerational-homes/
+    variety: en-US
+    retrieved_at: 2026-12-06
+  - id: ons_families_households_2023
+    publisher: Office for National Statistics (UK)
+    title: "Families and households in the UK: 2023"
+    url: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/families/bulletins/familiesandhouseholds/2023
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: nhs_care_homes
+    publisher: NHS (UK)
+    title: Care homes
+    url: https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/care-homes/
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: unicef_family_friendly_policies
+    publisher: UNICEF
+    title: Family-friendly policies
+    url: https://www.unicef.org/early-childhood-development/family-friendly-policies
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: who_corporal_punishment
+    publisher: World Health Organization
+    title: Corporal punishment and health (fact sheet)
+    url: https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_family
+    publisher: Longman Dictionary of Contemporary English
+    title: family (collocations)
+    url: https://www.ldoceonline.com/dictionary/family
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_care_1
+    publisher: Longman Dictionary of Contemporary English
+    title: care (collocations)
+    url: https://www.ldoceonline.com/dictionary/care_1
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_nursing_home
+    publisher: Longman Dictionary of Contemporary English
+    title: nursing home
+    url: https://www.ldoceonline.com/dictionary/nursing-home
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_childcare
+    publisher: Longman Dictionary of Contemporary English
+    title: childcare
+    url: https://www.ldoceonline.com/dictionary/childcare
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_discipline_1
+    publisher: Longman Dictionary of Contemporary English
+    title: discipline (collocations)
+    url: https://www.ldoceonline.com/dictionary/discipline_1
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_independence
+    publisher: Longman Dictionary of Contemporary English
+    title: independence (collocations)
+    url: https://www.ldoceonline.com/dictionary/independence
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_generation
+    publisher: Longman Dictionary of Contemporary English
+    title: generation (collocations)
+    url: https://www.ldoceonline.com/dictionary/generation
+    variety: en-GB
+    retrieved_at: 2026-12-06
+core_concepts:
+  - term: nuclear family
+    meaning_vi: "Gia đình hạt nhân: chỉ gồm cha, mẹ và con cái."
+  - term: extended family
+    meaning_vi: "Gia đình mở rộng: gồm cả ông bà, cô dì, chú bác và họ hàng khác."
+  - term: multigenerational household
+    meaning_vi: "Hộ gia đình nhiều thế hệ cùng sống chung một nhà."
+  - term: generation gap
+    meaning_vi: "Khoảng cách thế hệ: khác biệt về suy nghĩ, giá trị giữa người trẻ và người lớn tuổi."
+clusters:
+  - id: family_elderly_care
+    claim: "Adult children should take care of their elderly parents at home rather than send them to a care home."
+    explanation: "Ở nhiều nước châu Á, chăm cha mẹ già là bổn phận của con cái; người già thường muốn sống gần con cháu trong ngôi nhà quen thuộc."
+    mechanism: "Living with family keeps older people in a familiar place with people they love, so they feel less lonely and more independent."
+    consequence: "Older people may stay happier and more active, and the family keeps strong bonds between generations."
+    example: "In the UK, the NHS notes that many older people do not need to move into a care home, because home care or changes to the house can help them live more independently."
+    limitation: "Some older people need specialist medical attention day and night, which most families cannot provide at home."
+    counterargument: "Others argue that residential care is safer for very ill people, and that it allows adult children to keep their jobs without exhausting themselves."
+    essay_types: [opinion, discussion, adv_disadv]
+    planning_frame:
+      - "Topic sentence: nêu lập trường (chăm tại nhà hay viện dưỡng lão)."
+      - "Explanation: giá trị gia đình và mong muốn của người già."
+      - "Mechanism: môi trường quen thuộc, bớt cô đơn."
+      - "Limitation: người bệnh nặng cần chăm sóc chuyên môn suốt ngày đêm."
+      - "Link-back: kết luận tùy theo tình trạng sức khỏe."
+    collocations:
+      - phrase: take care of
+        meaning_vi: chăm sóc
+        pattern: "take care of + somebody"
+        example: "Many adult children feel they should take care of their parents when they get old."
+      - phrase: residential care
+        meaning_vi: chăm sóc nội trú (ở viện dưỡng lão)
+        pattern: "adj + care"
+        example: "Families often have to sell property to pay for residential care."
+      - phrase: home care
+        meaning_vi: chăm sóc tại nhà
+        pattern: "noun + care"
+        example: "Home care allows older people to stay in their own house with regular help."
+      - phrase: round-the-clock care
+        meaning_vi: chăm sóc suốt ngày đêm
+        pattern: "adj + care"
+        example: "Patients with serious illnesses may need round-the-clock care that a family cannot give."
+      - phrase: nursing home
+        meaning_vi: viện dưỡng lão có chăm sóc y tế
+        pattern: "noun + noun"
+        example: "After a long illness, her grandfather moved into a nursing home."
+    sentence_patterns:
+      - function: opinion
+        pattern: "In my view, S + should + V ... rather than + V ..."
+        example: "In my view, adult children should care for their parents at home rather than send them away."
+      - function: concession
+        pattern: "Although S + V ..., S + V ..."
+        example: "Although home care is more personal, some patients need specialist treatment that only a nursing home can provide."
+    grammar_ids: [grammar_modals_obligation_001, grammar_concession_001]
+    questions:
+      - "Some people think that it is the duty of children to look after their elderly parents, while others believe care homes are a better option. Discuss both views and give your opinion."
+      - "Speaking Part 3: In your country, who usually takes care of old people?"
+    confidence: high
+  - id: family_nuclear_extended
+    claim: "The traditional extended family is being replaced by the smaller nuclear family in many societies."
+    explanation: "Người trẻ chuyển ra thành phố làm việc, nhà ở chật và đắt, nên ít gia đình còn ba thế hệ cùng sống chung."
+    mechanism: "When young couples move away for work, grandparents stay in their home town, so daily support from relatives becomes harder."
+    consequence: "Parents may lose free help with childcare, and older people may live alone more often."
+    example: "In the UK, official statistics show that the rise in people living alone comes mainly from people aged 65 and over."
+    limitation: "Extended families have not disappeared: many people still choose to live with several generations to save money or to care for relatives."
+    counterargument: "Some argue that a nuclear family gives couples more privacy and freedom to raise children in their own way."
+    essay_types: [adv_disadv, discussion, two_part]
+    planning_frame:
+      - "Topic sentence: gia đình hạt nhân đang thay thế gia đình mở rộng."
+      - "Explanation: đô thị hóa, di cư đi làm, giá nhà."
+      - "Consequence: mất sự hỗ trợ của họ hàng; người già sống một mình."
+      - "Counterargument: gia đình hạt nhân riêng tư, tự do hơn."
+      - "Link-back: trả lời đây là xu hướng tích cực hay tiêu cực."
+    collocations:
+      - phrase: extended family
+        meaning_vi: gia đình mở rộng
+        pattern: "adj + family"
+        example: "In the past, children grew up surrounded by their extended family."
+      - phrase: nuclear family
+        meaning_vi: gia đình hạt nhân
+        pattern: "adj + family"
+        example: "The nuclear family is now the most common family type in many cities."
+      - phrase: close-knit family
+        meaning_vi: gia đình gắn bó
+        pattern: "adj + family"
+        example: "She comes from a close-knit family that meets every weekend."
+      - phrase: family life
+        meaning_vi: đời sống gia đình
+        pattern: "family + noun"
+        example: "Long working hours can damage family life."
+    sentence_patterns:
+      - function: trend
+        pattern: "There has been a shift from + N to + N ..."
+        example: "There has been a shift from extended families to smaller nuclear families."
+      - function: cause_effect
+        pattern: "S + V ..., which means that S + V ..."
+        example: "Many young couples move to cities for work, which means that grandparents often live alone."
+    grammar_ids: [grammar_pp_continuous_001, grammar_relative_clauses_001]
+    questions:
+      - "In many countries, the extended family is being replaced by the nuclear family. Is this a positive or negative development?"
+      - "Speaking Part 3: How have families in your country changed in recent years?"
+    confidence: medium
+  - id: family_parenting_discipline
+    claim: "Children benefit more from clear rules and support than from strict punishment."
+    explanation: "Nhiều phụ huynh Việt Nam tin rằng đòn roi giúp con ngoan, nhưng trừng phạt nặng khiến trẻ sợ hãi chứ không giúp trẻ hiểu vì sao phải thay đổi."
+    mechanism: "When parents explain rules and praise good behaviour, children learn to control themselves instead of simply avoiding punishment."
+    consequence: "Children may become more confident and more independent, and the parent-child relationship stays close."
+    example: "The WHO states that physical punishment harms children's physical and mental health and increases behaviour problems over time."
+    limitation: "Rules only work if parents apply them consistently, which is difficult for busy or tired parents."
+    counterargument: "Some people believe that modern parents are too soft and that a lack of discipline leads to rude or lazy children."
+    essay_types: [opinion, discussion, problem_solution]
+    planning_frame:
+      - "Topic sentence: quy tắc rõ ràng và hỗ trợ tốt hơn trừng phạt nặng."
+      - "Mechanism: trẻ học tự kiểm soát thay vì sợ bị phạt."
+      - "Example: WHO về tác hại của trừng phạt thân thể."
+      - "Counterargument: cha mẹ quá dễ dãi, trẻ thiếu kỷ luật."
+      - "Link-back: kỷ luật cần thiết nhưng không phải bằng bạo lực."
+    collocations:
+      - phrase: strict discipline
+        meaning_vi: kỷ luật nghiêm khắc
+        pattern: "adj + discipline"
+        example: "Strict discipline may make children obey, but it does not always teach them why rules matter."
+      - phrase: maintain discipline
+        meaning_vi: giữ kỷ luật
+        pattern: "verb + discipline"
+        example: "Parents can maintain discipline without shouting or hitting."
+      - phrase: a lack of discipline
+        meaning_vi: sự thiếu kỷ luật
+        pattern: "a lack of + noun"
+        example: "Some teachers blame a lack of discipline at home for bad behaviour in class."
+      - phrase: bring up a family
+        meaning_vi: nuôi dạy con cái
+        pattern: "bring up + a/an + noun"
+        example: "It is not easy to bring up a family while both parents work full-time."
+    sentence_patterns:
+      - function: comparison
+        pattern: "S + V ... more effectively than + N ..."
+        example: "Praise often changes children's behaviour more effectively than punishment."
+      - function: cause_effect
+        pattern: "S + V ..., so S + V ..."
+        example: "Parents explain the rules, so children understand why they should follow them."
+    grammar_ids: [grammar_comparison_001, grammar_gerund_infinitive_001]
+    questions:
+      - "Some people think that parents today are too lenient with their children. To what extent do you agree or disagree?"
+      - "Speaking Part 3: Do you think parents should punish children when they behave badly?"
+    confidence: high
+  - id: family_young_adults_at_home
+    claim: "Young adults today are staying in their parents' home for longer than in the past."
+    explanation: "Giá nhà, tiền thuê nhà cao và thời gian học dài khiến người trẻ khó tự ra ở riêng; ở Việt Nam sống với cha mẹ đến khi lập gia đình cũng là chuyện bình thường."
+    mechanism: "Living at home saves rent, so young people can study longer or save money before they buy a house."
+    consequence: "They may reach milestones such as marriage and financial independence later, and they may feel less independent."
+    example: "A Pew Research Center survey in the US found that most parents say living with their young adult child has a positive effect on their relationship, but young adults are less positive about its effect on their independence."
+    limitation: "Living at home can delay learning basic adult skills, such as paying bills or managing a household."
+    counterargument: "Others argue that young people who live at home often contribute to household costs and help their parents, so the arrangement benefits both sides."
+    essay_types: [adv_disadv, discussion, two_part]
+    planning_frame:
+      - "Topic sentence: người trẻ sống với cha mẹ lâu hơn."
+      - "Explanation: chi phí nhà ở, học lâu hơn."
+      - "Advantage: tiết kiệm, quan hệ gia đình tốt."
+      - "Disadvantage: chậm tự lập."
+      - "Link-back: lợi ích có lớn hơn bất lợi không."
+    collocations:
+      - phrase: financial independence
+        meaning_vi: sự tự lập về tài chính
+        pattern: "adj + independence"
+        example: "A stable job is the first step towards financial independence."
+      - phrase: gain financial independence
+        meaning_vi: đạt được sự tự lập tài chính
+        pattern: "gain + adj + independence"
+        example: "Many graduates live with their parents until they gain financial independence."
+      - phrase: sense of independence
+        meaning_vi: cảm giác tự lập
+        pattern: "a sense of + noun"
+        example: "Renting a flat with friends gives young people a strong sense of independence."
+      - phrase: family home
+        meaning_vi: nhà của gia đình
+        pattern: "family + noun"
+        example: "More young adults are staying in the family home until their late twenties."
+    sentence_patterns:
+      - function: trend
+        pattern: "S + is/are + V-ing ... longer than in the past."
+        example: "Young people are staying with their parents longer than in the past."
+      - function: contrast
+        pattern: "On the one hand, S + V ... On the other hand, S + V ..."
+        example: "On the one hand, living at home saves money. On the other hand, it may delay independence."
+    grammar_ids: [grammar_present_tenses_001, grammar_comparison_001]
+    questions:
+      - "In many countries, young adults are living with their parents for longer. Why is this happening? Is it a positive or negative development?"
+      - "Speaking Part 3: At what age do young people in your country usually leave home?"
+    confidence: high
+  - id: family_working_parents_childcare
+    claim: "Governments and employers should do more to help working parents with childcare."
+    explanation: "Khi cả cha và mẹ đều đi làm, chi phí gửi trẻ cao và giờ làm dài khiến nhiều gia đình, nhất là người mẹ, phải chọn giữa công việc và con cái."
+    mechanism: "Affordable childcare and paid leave let both parents keep working without leaving young children alone or without care."
+    consequence: "More parents, especially mothers, can stay in work, and children receive safe care and early education."
+    example: "UNICEF calls for paid leave for all parents and for affordable, quality childcare and early education."
+    limitation: "Public childcare is expensive for the state, and the quality of care may vary between centres."
+    counterargument: "Some people believe that young children are better cared for by their parents or grandparents than by paid staff."
+    essay_types: [problem_solution, opinion, discussion]
+    planning_frame:
+      - "Topic sentence: nhà nước và doanh nghiệp nên hỗ trợ cha mẹ đi làm."
+      - "Problem: chi phí gửi trẻ, giờ làm dài."
+      - "Solution: nhà trẻ giá hợp lý, nghỉ phép có lương."
+      - "Example: khuyến nghị của UNICEF."
+      - "Link-back: trả lời ai nên chịu trách nhiệm."
+    collocations:
+      - phrase: childcare facilities
+        meaning_vi: cơ sở trông giữ trẻ
+        pattern: "childcare + noun"
+        example: "More women would return to work if there were better childcare facilities."
+      - phrase: pay for childcare
+        meaning_vi: trả tiền gửi trẻ
+        pattern: "pay for + noun"
+        example: "Families on low wages find it difficult to pay for childcare."
+      - phrase: after-school care
+        meaning_vi: dịch vụ trông trẻ sau giờ học
+        pattern: "adj + care"
+        example: "Children whose parents both work long hours often need after-school care."
+      - phrase: affordable childcare
+        meaning_vi: dịch vụ trông trẻ giá phải chăng
+        pattern: "adj + noun"
+        example: "Affordable childcare helps both parents stay in work."
+    sentence_patterns:
+      - function: solution
+        pattern: "One solution would be to + V ..."
+        example: "One solution would be to offer paid leave to both mothers and fathers."
+      - function: purpose
+        pattern: "S + V ... so that S + can + V ..."
+        example: "Companies should offer flexible hours so that parents can collect their children from school."
+    grammar_ids: [grammar_modals_obligation_001, grammar_conditionals_001]
+    questions:
+      - "In many families, both parents work full-time. What problems does this cause for children, and what can be done to solve them?"
+      - "Speaking Part 3: Who should be responsible for looking after young children when parents work?"
+    confidence: high
+  - id: family_generation_gap
+    claim: "The generation gap is making communication between young and old people more difficult."
+    explanation: "Người trẻ lớn lên với mạng xã hội và giá trị mới, còn ông bà cha mẹ quen lối sống cũ, nên dễ hiểu lầm nhau."
+    mechanism: "When the two groups use different technology and hold different values, they spend less time on shared activities and talk less."
+    consequence: "Older people may feel left out, and young people may lose the experience and traditions of the older generation."
+    example: "A teenager who spends the evening chatting online may have little to say to a grandparent who does not use a smartphone."
+    limitation: "Disagreement between generations is not new; parents and teenagers have always had different opinions."
+    counterargument: "Others argue that technology can also bring generations together, for example through video calls between grandparents and grandchildren."
+    essay_types: [problem_solution, discussion, two_part]
+    planning_frame:
+      - "Topic sentence: khoảng cách thế hệ gây khó khăn giao tiếp."
+      - "Explanation: công nghệ và giá trị khác nhau."
+      - "Consequence: người già bị cô lập; truyền thống mất dần."
+      - "Solution: hoạt động chung, người trẻ dạy người già dùng công nghệ."
+      - "Link-back: trả lời câu hỏi của đề."
+    collocations:
+      - phrase: generation gap
+        meaning_vi: khoảng cách thế hệ
+        pattern: "noun + noun"
+        example: "The generation gap between parents and teenagers can cause arguments at home."
+      - phrase: the younger generation
+        meaning_vi: thế hệ trẻ
+        pattern: "the + adj + generation"
+        example: "The younger generation often learns new technology faster than their parents."
+      - phrase: the older generation
+        meaning_vi: thế hệ lớn tuổi
+        pattern: "the + adj + generation"
+        example: "Many traditions are kept alive by the older generation."
+      - phrase: from one generation to the next
+        meaning_vi: từ thế hệ này sang thế hệ khác
+        pattern: "pass + noun + from one generation to the next"
+        example: "Family recipes are passed from one generation to the next."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "Because of + N, S + V ..."
+        example: "Because of different values, parents and teenagers often misunderstand each other."
+      - function: solution
+        pattern: "S + could + V ... in order to + V ..."
+        example: "Schools could invite grandparents to share their stories in order to bring generations together."
+    grammar_ids: [grammar_cause_result_001, grammar_passive_001]
+    questions:
+      - "Some people say that the gap between the younger and older generations is getting wider. What are the causes, and what can be done to reduce it?"
+      - "Speaking Part 3: What can young people learn from older people?"
+    confidence: medium

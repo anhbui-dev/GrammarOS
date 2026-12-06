@@ -1,0 +1,149 @@
+# Lộ trình ngữ pháp tổng thể cho người học IELTS khoảng Band 5 → 6.5.
+# Thứ tự ở đây là thứ tự học: content_ops import ghi đè `order` của bài theo vị trí trong file này.
+# Bài chưa có file trong content/grammar hiện là "đang soạn".
+# Nguồn danh sách chủ đề: PRD mục 19.3, đối chiếu phạm vi với mục lục 25 unit của
+# "Cambridge Grammar for IELTS" (Hopkins & Cullen, CUP 2007; front matter tại
+# https://assets.cambridge.org/97805216/04628/frontmatter/9780521604628_frontmatter.pdf, đọc ngày 2026-12-06).
+# Chỉ dùng danh sách chủ đề để không bỏ sót phạm vi; nội dung bài do app tự soạn từ nguồn mở, không chép sách.
+stages:
+  - id: foundations
+    title_vi: "Chặng 1. Nền móng câu"
+    goal_vi: "Viết câu đúng cấu trúc cơ bản: chủ ngữ và động từ khớp nhau, danh từ đúng số, mạo từ và từ hạn định đúng chỗ, đại từ rõ ràng, câu không cụt và không dính."
+    items:
+      - id: grammar_sva_001
+        title: "Subject–verb agreement"
+        why_vi: "Lỗi phổ biến nhất của người Việt vì tiếng Việt không chia động từ."
+      - id: grammar_countable_001
+        title: "Countable and uncountable nouns"
+        why_vi: "Information, advice, equipment… không có số nhiều; sai ở đây kéo theo sai động từ và mạo từ."
+      - id: grammar_articles_001
+        title: "Articles: a/an/the/zero article"
+        why_vi: "Tiếng Việt không có mạo từ, nên đây là lỗi lặp lại nhiều nhất trong bài viết."
+      - id: grammar_determiners_001
+        title: "Determiners: each, every, both, all, either, neither"
+        why_vi: "Each/every đi với số ít, both/all với số nhiều; nhầm là sai luôn cả động từ."
+      - id: grammar_pronouns_referencing_001
+        title: "Pronouns and referencing: it, this, these, they"
+        why_vi: "Dùng đại từ để khỏi lặp từ, nhưng tham chiếu mơ hồ làm người đọc lạc ý."
+      - id: grammar_adjectives_adverbs_001
+        title: "Adjectives and adverbs"
+        why_vi: "Increase significant hay significantly? Sai loại từ là lỗi rất dễ thấy khi mô tả số liệu."
+      - id: grammar_sentence_boundaries_001
+        title: "Sentence boundaries: fragments, run-ons, comma splices"
+        why_vi: "Câu cụt và hai câu nối bằng dấu phẩy làm giảm điểm Grammatical Range and Accuracy."
+  - id: time
+    title_vi: "Chặng 2. Thì và thời gian"
+    goal_vi: "Chọn đúng thì cho hiện tại, quá khứ và tương lai, và giữ thì nhất quán trong cả đoạn, đặc biệt khi mô tả biểu đồ Task 1."
+    items:
+      - id: grammar_present_tenses_001
+        title: "Present simple and present continuous; state verbs"
+        why_vi: "Nền của mọi thì khác; nhầm thói quen với việc đang diễn ra, hoặc dùng I am knowing."
+      - id: grammar_past_tenses_001
+        title: "Past simple, past continuous, used to and would"
+        why_vi: "Kể và mô tả quá khứ, so sánh trước và nay (used to) trong Task 2 và Speaking."
+      - id: grammar_pp_ps_001
+        title: "Present perfect vs past simple"
+        why_vi: "Cặp thì hay nhầm nhất; quyết định cách mô tả xu hướng có mốc thời gian."
+      - id: grammar_pp_continuous_001
+        title: "Present perfect continuous"
+        why_vi: "Nhấn vào quá trình kéo dài đến nay: have been rising, have been working."
+      - id: grammar_past_perfect_001
+        title: "Past perfect simple and continuous"
+        why_vi: "Cho biết việc nào xảy ra trước trong quá khứ, cần khi mô tả mốc By 2010…"
+      - id: grammar_future_forms_001
+        title: "Future forms: will, going to, present continuous"
+        why_vi: "Dự đoán, kế hoạch và quyết định có cách nói khác nhau; Task 1 có số liệu dự báo."
+      - id: grammar_future_perfect_001
+        title: "Future continuous, future perfect and be about to"
+        why_vi: "By 2050, the figure will have doubled: cấu trúc ăn điểm khi mô tả dự báo."
+      - id: grammar_tense_consistency_001
+        title: "Tense consistency and time expressions"
+        why_vi: "Đổi thì giữa chừng làm người đọc mất mốc thời gian."
+  - id: verbs
+    title_vi: "Chặng 3. Động từ và cấu trúc động từ"
+    goal_vi: "Dùng đúng bị động, modal, cấu trúc động từ theo sau và câu tường thuật để diễn đạt chính xác hơn."
+    items:
+      - id: grammar_passive_001
+        title: "Passive voice"
+        why_vi: "Cần cho Task 1 quy trình và cho văn phong học thuật ở Task 2."
+      - id: grammar_passive_reporting_001
+        title: "Reporting with passive verbs; have something done"
+        why_vi: "It is believed that…, X is said to…: cách nêu ý kiến chung rất học thuật."
+      - id: grammar_modals_ability_001
+        title: "Modals 1: ability and possibility"
+        why_vi: "Can, could, be able to và cách nói khả năng xảy ra trong lập luận."
+      - id: grammar_modals_obligation_001
+        title: "Modals 2: obligation, necessity, advice"
+        why_vi: "Must, have to, should, ought to: nền của mọi đề xuất giải pháp trong Task 2."
+      - id: grammar_gerund_infinitive_001
+        title: "Gerunds and infinitives"
+        why_vi: "Suggest doing, allow somebody to do, enable… là lỗi cấu trúc động từ rất hay gặp."
+      - id: grammar_reported_speech_001
+        title: "Reported speech and reporting verbs"
+        why_vi: "Thuật lại ý người khác: lùi thì, câu hỏi gián tiếp, claim/argue/suggest."
+  - id: linking
+    title_vi: "Chặng 4. Nối ý thành câu phức"
+    goal_vi: "Dùng mệnh đề và từ nối để viết câu phức đúng, thể hiện quan hệ nhân quả, nhượng bộ, điều kiện và mạch ý."
+    items:
+      - id: grammar_relative_clauses_001
+        title: "Relative clauses: defining and non-defining"
+        why_vi: "Cách nhanh nhất để có câu phức chính xác; dấu phẩy quyết định nghĩa."
+      - id: grammar_cause_result_001
+        title: "Cause and result: because, since, so, therefore, consequently"
+        why_vi: "Lập luận Task 2 dựa vào quan hệ nhân quả; nhầm liên từ và trạng từ nối là lỗi dấu câu hay gặp."
+      - id: grammar_concession_001
+        title: "Concession: although, even though, despite, in spite of"
+        why_vi: "Người Việt hay viết 'Although… but…' theo kiểu 'tuy… nhưng…'."
+      - id: grammar_conditionals_001
+        title: "Conditionals: first and second"
+        why_vi: "Dùng để nêu hệ quả và đề xuất giải pháp trong Task 2."
+      - id: grammar_conditionals_third_001
+        title: "Third and mixed conditionals; wish"
+        why_vi: "Nói về điều đã không xảy ra và hệ quả của nó; cấu trúc tăng độ đa dạng ngữ pháp."
+      - id: grammar_linking_001
+        title: "Linking devices: however, moreover, in addition, as a result"
+        why_vi: "Dùng từ nối đúng nghĩa và đúng dấu câu, tránh lạm dụng máy móc."
+  - id: academic
+    title_vi: "Chặng 5. Văn phong học thuật cho IELTS"
+    goal_vi: "Viết chính xác và học thuật hơn: đúng giới từ, so sánh số liệu, cụm danh từ, danh từ hóa, sắp xếp thông tin trong câu, nói giảm mức chắc chắn và thể hiện quan điểm."
+    items:
+      - id: grammar_prepositions_001
+        title: "Prepositions and dependent prepositions"
+        why_vi: "Increase in / increase by / depend on… quyết định độ chính xác khi mô tả số liệu."
+      - id: grammar_comparison_001
+        title: "Comparison: comparatives, superlatives and comparing data"
+        why_vi: "Task 1 luôn cần so sánh; sai cấu trúc so sánh làm mất điểm dù số liệu đúng."
+      - id: grammar_noun_phrases_001
+        title: "Noun phrases: post-modifiers and participle clauses"
+        why_vi: "The number of people living in cities: gói nhiều thông tin vào một cụm danh từ gọn."
+      - id: grammar_nominalisation_001
+        title: "Nominalisation in written English"
+        why_vi: "Biến động từ thành danh từ (increase → an increase) để câu học thuật và cô đọng."
+      - id: grammar_organising_text_001
+        title: "Organising information: introductory it and there, cleft sentences"
+        why_vi: "It is important to…, What matters is…: đưa ý chính lên đúng chỗ trong câu."
+      - id: grammar_hedging_001
+        title: "Hedging: may, might, tend to, it is likely that"
+        why_vi: "Giúp lập luận Task 2 bớt tuyệt đối và nghe học thuật hơn."
+      - id: grammar_stance_001
+        title: "Showing your position: stance adverbs, verbs and adjectives"
+        why_vi: "Clearly, arguably, I would argue that…: thể hiện quan điểm rõ ràng, đúng yêu cầu Task 2."
+  - id: advanced
+    title_vi: "Chặng 6. Nâng cao cho Band 7+"
+    goal_vi: "Các cấu trúc C1 giúp câu phức đa dạng và chính xác hơn: mệnh đề phân từ, đảo ngữ, liên từ đối lập và điều kiện, tỉnh lược và thay thế, cấu trúc trang trọng."
+    items:
+      - id: grammar_participle_clauses_001
+        title: "Participle clauses: Having finished…, Built in 1990…"
+        why_vi: "Rút gọn hai mệnh đề thành một câu gọn; sai chủ ngữ (dangling participle) là lỗi rất dễ thấy."
+      - id: grammar_inversion_001
+        title: "Inversion for emphasis: Not only…, Rarely…, Only when…"
+        why_vi: "Nhấn mạnh trang trọng trong Task 2; dùng đúng và vừa phải để tăng độ đa dạng ngữ pháp."
+      - id: grammar_contrast_condition_001
+        title: "Contrast and condition: whereas, while, provided that, unless, as long as"
+        why_vi: "So sánh hai nhóm số liệu trong Task 1 và đặt điều kiện chặt chẽ trong lập luận Task 2."
+      - id: grammar_ellipsis_substitution_001
+        title: "Avoiding repetition: that of, those of, do so, one(s)"
+        why_vi: "The figure for X was higher than that of Y: tránh lặp từ khi so sánh số liệu."
+      - id: grammar_formal_structures_001
+        title: "Formal structures: It is essential that…, it is time…, would rather"
+        why_vi: "Đề xuất trang trọng với subjunctive và các cấu trúc đề nghị cho phần giải pháp Task 2."

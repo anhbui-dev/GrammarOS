@@ -1,0 +1,29 @@
+# Own short paraphrase of the four public IELTS Writing criteria, used as the grounding context for rubric
+# feedback. Check against the official public descriptors before relying on it:
+#   https://ielts.org  and  https://takeielts.britishcouncil.org/en-gb/results/how-is-ielts-assessed
+criteria:
+  - id: TA
+    tasks: [task1]
+    name: Task Achievement
+    name_vi: Hoàn thành yêu cầu đề (Task 1)
+    description: "Covers the requirements of the task. Academic: gives a clear overview of the main trends or stages and selects and compares the key features with accurate data, without listing every number. General: covers every bullet point, states the purpose clearly and keeps a tone that suits the reader."
+  - id: TR
+    tasks: [task2]
+    name: Task Response
+    name_vi: Trả lời đúng câu hỏi (Task 2)
+    description: "Addresses every part of the question. Presents a clear position that stays the same through the essay. Main ideas are relevant, extended and supported with explanation and examples rather than only stated."
+  - id: CC
+    tasks: [task1, task2]
+    name: Coherence and Cohesion
+    name_vi: Mạch lạc và liên kết
+    description: "Information and ideas are organised logically. Each paragraph has a clear central topic. Linking words and reference words are used accurately and naturally, not mechanically or too often."
+  - id: LR
+    tasks: [task1, task2]
+    name: Lexical Resource
+    name_vi: Vốn từ
+    description: "Uses a range of vocabulary that fits the topic precisely, including natural collocations. Spelling and word formation are accurate. Less common words are used only when they fit the meaning."
+  - id: GRA
+    tasks: [task1, task2]
+    name: Grammatical Range and Accuracy
+    name_vi: Đa dạng và chính xác ngữ pháp
+    description: "Uses a mix of simple and complex sentences with good control. Many sentences are free of errors, and punctuation is accurate. Accuracy and clarity matter more than using complex structures."

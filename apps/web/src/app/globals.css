@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+/* Only design tokens exist: Tailwind's default palette, sizes and radii are removed. */
+@theme {
+  --color-*: initial;
+  --font-*: initial;
+  --text-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-sunken: var(--paper-sunken);
+  --color-rule: var(--rule);
+  --color-margin: var(--margin);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-red-pen: var(--red-pen);
+  --color-green-pen: var(--green-pen);
+  --color-pencil: var(--pencil);
+  --color-highlighter: var(--highlighter);
+  --color-focus: var(--focus);
+  --color-transparent: transparent;
+
+  --font-ui: "Be Vietnam Pro", system-ui, sans-serif;
+  --font-en: "Literata", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --text-s: 13px;
+  --text-s--line-height: 1.5;
+  --text-m: 15px;
+  --text-m--line-height: 1.6;
+  --text-l: 17px;
+  --text-l--line-height: 1.7;
+  --text-en: 20px;
+  --text-en--line-height: 28px;
+  --text-h3: 20px;
+  --text-h3--line-height: 1.35;
+  --text-h2: 25px;
+  --text-h2--line-height: 1.3;
+  --text-h1: 32px;
+  --text-h1--line-height: 1.2;
+
+  --radius-input: 2px;
+  --radius-btn: 3px;
+  --radius-pop: 6px;
+  --shadow-pop: var(--pop-shadow);
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Ruled paper: horizontal lines every --line, used by writing areas only */
+.ruled {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent calc(var(--line) - 1px),
+    var(--rule) calc(var(--line) - 1px),
+    var(--rule) var(--line)
+  );
+}
+
+/* Hatched fill for "chưa đủ dữ liệu" in MasteryMeter */
+.hatched {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--rule) 0,
+    var(--rule) 2px,
+    transparent 2px,
+    transparent 6px
+  );
+}
+
+/* Proofreading marks draw in sequence (28.3): left-to-right reveal, 220ms each */
+@keyframes draw-mark {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+.mark-draw {
+  animation: draw-mark 220ms ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mark-draw { animation: none; }
+  * { transition: none !important; }
+}

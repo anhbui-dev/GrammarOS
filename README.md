@@ -1,0 +1,56 @@
+# GrammarOS
+
+Ứng dụng tự học ngữ pháp IELTS cá nhân. Đặc tả: [docs/PRD.md](docs/PRD.md) (v1.2). Bản này là **MVP 1: vòng học cốt lõi**.
+
+## Mở ứng dụng
+
+Bấm đúp `GrammarOS.cmd` (hoặc lối tắt GrammarOS trên Desktop). File này tự bật Docker và database, cập nhật dữ liệu, chạy API + web rồi mở http://localhost:3000. Lần đầu sẽ build web, mất vài phút.
+
+## Chạy lần đầu (Windows, Git Bash hoặc PowerShell)
+
+```bash
+cp .env.example .env                       # rồi điền GROQ_API_KEY (miễn phí, console.groq.com)
+docker compose up -d                       # Postgres ở cổng 5433
+cd apps/api
+uv sync
+uv run alembic upgrade head
+uv run python -m app.content_ops import     # nạp content/grammar/*.md
+uv run uvicorn app.main:app --port 8000
+# cửa sổ khác
+cd apps/web && pnpm install && pnpm dev     # http://localhost:3000/register để tạo tài khoản
+```
+
+## Lệnh thường dùng
+
+| Việc | Lệnh |
+|---|---|
+| Test backend (Postgres thật, DB `grammaros_test`) | `cd apps/api && uv run pytest` |
+| Gold set AI (gọi provider thật, chậm, tốn quota) | `cd apps/api && uv run pytest -m eval -s` |
+| Kiểm tra Definition of Done của nội dung | `cd apps/api && uv run python -m app.content_ops check` |
+| Test frontend | `cd apps/web && pnpm test` |
+| E2E + ảnh chụp 390/1280 sáng/tối (cần server đang chạy, ghi dữ liệu vào DB dev) | `cd apps/web && pnpm e2e` |
+| Migration mới sau khi sửa `models.py` | `uv run alembic revision --autogenerate -m "..."` |
+
+DB test: `docker exec grammaros-db-1 psql -U grammaros -c "CREATE DATABASE grammaros_test"` (một lần).
+
+## AI
+
+`LLMClient` (`apps/api/app/ai.py`) thử lần lượt giống `lexi_ielts`: **Groq** (`GROQ_MODELS`, mặc định `openai/gpt-oss-120b`, rồi `openai/gpt-oss-20b`), sau đó **Gemini qua giao diện web** gemini.google.com, ẩn danh, không cần key (`apps/api/app/gemini_web.py`, `GEMINI_WEB_MODELS`; để trống để tắt). Gemini web không chính thức: Google đổi web là hỏng, khi đó thử cập nhật `GEMINI_WEB_BL`. Không dùng provider trả phí nên không có trần chi phí; mỗi lời gọi vẫn được log vào `ai_call_logs`. Mọi phản hồi qua chuỗi kiểm chứng 23.4 (schema, enum tag, span có thật, `source_ids`/`rule_id` có trong context, `evidence_quote` là chuỗi con của context). Mọi provider đều lỗi thì bài tự viết chuyển sang tự đánh giá.
+
+## Kho ý tưởng (MVP 2) và Viết (MVP 3)
+
+- **Kho ý tưởng** (`/knowledge`): topic → cụm ý (claim, giải thích, cơ chế, hệ quả, ví dụ, giới hạn, phản biện), collocation, mẫu câu theo chức năng diễn đạt, liên kết sang grammar point và đề viết. Tìm theo từ khóa (cả nghĩa tiếng Việt), chức năng diễn đạt, dạng bài. Ý tưởng và collocation đã lưu vào quiz nhớ lại (FSRS riêng, không lẫn vào hàng ôn ngữ pháp). Nội dung ở `content/topics/*.yaml`.
+- **Viết** (`/writing`): Task 1/Task 2 theo Academic/General ở Cài đặt, hoặc Paragraph Builder từ một cụm ý. 5 bước: phân tích đề → tự nghĩ ý (bí thì có câu hỏi gợi mở, rồi mới đến ý trong Kho) → dàn ý theo đoạn → viết (tự lưu) → phản hồi. Phản hồi ngữ pháp chỉ đánh dấu chỗ sai và lý do; gợi ý sửa chỉ mở sau khi người học tự sửa bài. Nhận xét theo 4 tiêu chí IELTS không bao giờ đưa điểm band (validator từ chối). Lỗi chắc chắn được lưu vào Sổ lỗi (`source_type=writing`) và thống kê qua các bài; cấu trúc dùng đúng trong bài viết là điều kiện để grammar point lên trạng thái "Vững". Đề ở `content/writing/prompts.yaml`, tiêu chí ở `content/writing/criteria.yaml`.
+- `uv run python -m app.content_ops check` báo cả DoD của topic (>= 5 cụm ý, đủ chuỗi lập luận, >= 3 collocation có ví dụ...).
+
+## Nội dung
+
+`content/grammar/*.md`: YAML front-matter + các mục `## core_meaning`, `## form`, `## when_to_use`, `## when_not_to_use`, `## contrast`. Hai điểm hiện có là **bản nháp do AI soạn** (`review_status: draft`): cần đối chiếu nguồn cụ thể, ghi `retrieved_at`/`last_verified_at`, viết lại bằng lời của bạn rồi mới chuyển `published` (mục 19). Importer từ chối file `published` chưa đạt DoD.
+
+## Đã làm / chưa làm trong MVP 1
+
+Đã có: bài học theo 4 bước (kiểm tra nhanh trước), 5 dạng bài + bài giải thích khái niệm, chấm T1/T2/T3, hint ladder ảnh hưởng mức ôn, API từ chối trả đáp án khi chưa làm, Error Bank với vòng đời new/fixing/stable và lỗi lặp lại, FSRS (`py-fsrs`) theo skill × facet, hàng đợi ưu tiên 22.3 và chế độ 15/30/60 phút, mastery 5 thành phần + state machine, Reflex Lab trộn không nhãn có bấm giờ, onboarding + placement + bài viết mốc, xuất/nhập/xóa dữ liệu (JSON, CSV), hàng đợi duyệt đáp án và báo lỗi nội dung, đăng ký/đăng nhập bằng email + mật khẩu (dữ liệu tách theo tài khoản).
+
+**Tài khoản:** tài khoản đăng ký đầu tiên là quản trị (duyệt đáp án AI đề xuất và báo cáo nội dung, vì các mục này dùng chung). Khi deploy ra ngoài, tạo tài khoản xong thì đặt `REGISTRATION_OPEN=false`. Đăng nhập sai 10 lần trong 15 phút từ một IP sẽ bị chặn tạm. `pnpm e2e` tự tạo tài khoản `e2e@grammaros.test`; nếu chạy trước khi bạn đăng ký thì tài khoản test sẽ thành quản trị, nên hãy đăng ký trước.
+
+Chưa làm: nhắc ôn tập qua Telegram/email và tóm tắt tuần (25.2), sao lưu `pg_dump` tự động khi deploy, sinh production prompt trực tiếp bằng AI, Knowledge Base (MVP 2), Writing Studio (MVP 3, nên trạng thái `mastered` chưa đạt được vì cần "dùng đúng trong bài viết thật"), Speaking (MVP 4), type sinh từ OpenAPI (đang viết tay trong `apps/web/src/lib/api.ts`).

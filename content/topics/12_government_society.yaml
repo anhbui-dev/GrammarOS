@@ -1,0 +1,369 @@
+id: topic_government_society
+title: Government and Public Spending
+title_vi: Chính phủ và chi tiêu công
+order: 12
+review_status: published
+content_version: 1
+last_verified_at: 2026-12-06
+reviewer_note: "AI soạn và duyệt ngày 2026-12-06 sau khi đọc thật các nguồn ghi ở sources (NASA Spinoff, ESA, Bộ Giao thông Luxembourg, UK Sport, Sport England, World Bank IDA, IMF blog 2017, LDOCE). Không lặp lại tài trợ nghệ thuật (topic_globalisation_culture), chi tiêu y tế và thuế đồ uống có đường (topic_health), miễn học phí đại học (edu_university_cost chỉ được nhắc qua). Đã xác nhận từ nguồn: NASA Spinoff giới thiệu công nghệ của NASA mang lại lợi ích cho đời sống trên Trái Đất dưới dạng sản phẩm thương mại. ESA: vệ tinh hỗ trợ định vị, liên lạc với vùng xa, dự báo thời tiết, theo dõi biến đổi khí hậu, cảnh báo lũ và hạn hán, hỗ trợ nông nghiệp. Luxembourg: từ 1/3/2020 xe buýt, tàu, tàu điện miễn phí trên toàn quốc trừ toa hạng nhất; áp dụng cho cư dân, người lao động qua biên giới và du khách; mục tiêu là làm giao thông công cộng hấp dẫn hơn và khuyến khích người dân chuyển từ ô tô sang. Trang đã đọc không nói nguồn tiền, nên file không khẳng định nguồn tài trợ cụ thể. UK Sport: đầu tư tiền Xổ số Quốc gia và ngân sách nhà nước để nâng thành tích vận động viên tại Olympic, Paralympic; cho rằng thành công tạo nền tảng cho thay đổi tích cực với xã hội. Sport England: phát triển thể thao cơ sở (grassroots sport) và giúp nhiều người vận động hơn; cho rằng việc tiếp cận thể thao còn phụ thuộc quá nhiều vào giới, thu nhập, nơi ở. IDA (World Bank): hỗ trợ nước thu nhập thấp bằng viện trợ không hoàn lại và khoản vay ưu đãi cho nước sạch, trường học, đường sá, điện; mục tiêu giúp nước nhận dần tự chủ tài chính; Việt Nam là một trong các nước từng vay và nay không còn nhận vốn IDA. IMF (2017): tính lũy tiến của thuế thu nhập cá nhân giảm mạnh ở thập niên 1980-1990; một số nền kinh tế phát triển có thể tăng tính lũy tiến mà không hại tăng trưởng nếu không quá mức; người giàu được hưởng nhiều ưu đãi thuế hơn nên hệ thống thực tế kém lũy tiến hơn trên giấy; chi tiêu giáo dục và y tế cải thiện cơ hội đi lên trong xã hội. CHƯA xác nhận từ nguồn (kiến thức chung): lợi ích của khám phá vũ trụ là lâu dài và khó đo; dịch vụ miễn phí có thể bị dùng lãng phí hoặc đông đúc; viện trợ có thể bị tham nhũng làm thất thoát hoặc tạo sự phụ thuộc; người giàu có thể chuyển tài sản ra nước ngoài khi thuế tăng; cách nhìn về trách nhiệm cá nhân và nhà nước. Không có số liệu trong ví dụ. Không khẳng định ảnh hưởng tới band IELTS. Collocation đã tra trong LDOCE: space exploration, space research, space programme (mục space); public spending, cut spending, increase spending (mục spending); public services (mục service); state subsidies (mục subsidy: Without state subsidies...); public funds, well funded (mục fund); professional sport, take up a sport, sports facilities (mục sport); foreign aid, humanitarian aid, depend on aid (mục aid); raise taxes, income tax, tax avoidance, heavily taxed (mục tax); take responsibility for, personal responsibility, shoulder responsibility (mục responsibility). Chưa tra trong từ điển: grassroots sport (lấy theo cách dùng của Sport England), free of charge (không có trong mục service)."
+sources:
+  - id: nasa_spinoff
+    publisher: NASA
+    title: NASA Spinoff
+    url: https://spinoff.nasa.gov/
+    variety: en-US
+    retrieved_at: 2026-12-06
+  - id: esa_satellites_everyday_life
+    publisher: European Space Agency
+    title: Satellites in everyday life
+    url: https://www.esa.int/what-we-do/space-for-europe/satellites-in-everyday-life
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: lux_free_mobility
+    publisher: Ministry of Mobility and Public Works (Luxembourg)
+    title: Free mobility
+    url: https://transports.public.lu/en/se-deplacer/transports-publics/mobilite-gratuite.html
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: uksport_investing
+    publisher: UK Sport
+    title: Investing in sport
+    url: https://www.uksport.gov.uk/our-work/investing-in-sport
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: sportengland_about
+    publisher: Sport England
+    title: About us
+    url: https://www.sportengland.org/about-us
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: wb_what_is_ida
+    publisher: World Bank (IDA)
+    title: What is IDA?
+    url: https://ida.worldbank.org/en/what-is-ida
+    variety: en-US
+    retrieved_at: 2026-12-06
+  - id: imf_blog_inequality_2017
+    publisher: International Monetary Fund
+    title: "Inequality: Fiscal Policy Can Make the Difference (2017)"
+    url: https://www.imf.org/en/Blogs/Articles/2017/10/11/inequality-fiscal-policy-can-make-the-difference
+    variety: en-US
+    retrieved_at: 2026-12-06
+  - id: ldoce_space
+    publisher: Longman Dictionary of Contemporary English
+    title: space (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/space
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_spending
+    publisher: Longman Dictionary of Contemporary English
+    title: spending (collocations)
+    url: https://www.ldoceonline.com/dictionary/spending
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_service
+    publisher: Longman Dictionary of Contemporary English
+    title: service (collocations)
+    url: https://www.ldoceonline.com/dictionary/service
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_subsidy
+    publisher: Longman Dictionary of Contemporary English
+    title: subsidy (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/subsidy
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_fund
+    publisher: Longman Dictionary of Contemporary English
+    title: fund (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/fund
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_sport
+    publisher: Longman Dictionary of Contemporary English
+    title: sport (collocations)
+    url: https://www.ldoceonline.com/dictionary/sport
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_aid
+    publisher: Longman Dictionary of Contemporary English
+    title: aid (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/aid
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_tax
+    publisher: Longman Dictionary of Contemporary English
+    title: tax (collocations)
+    url: https://www.ldoceonline.com/dictionary/tax
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_responsibility
+    publisher: Longman Dictionary of Contemporary English
+    title: responsibility (collocations)
+    url: https://www.ldoceonline.com/dictionary/responsibility
+    variety: en-GB
+    retrieved_at: 2026-12-06
+core_concepts:
+  - term: public spending
+    meaning_vi: "Chi tiêu công: tiền nhà nước chi cho dịch vụ và dự án, chủ yếu lấy từ thuế."
+  - term: user pays
+    meaning_vi: "Nguyên tắc người dùng trả tiền: ai dùng dịch vụ thì người đó chịu chi phí, thay vì mọi người đóng thuế chung."
+  - term: progressive taxation
+    meaning_vi: "Thuế lũy tiến: thu nhập càng cao thì tỷ lệ thuế phải nộp càng cao."
+  - term: foreign aid
+    meaning_vi: "Viện trợ nước ngoài: tiền, hàng hóa hoặc chuyên môn một nước hay tổ chức quốc tế cung cấp cho nước khác."
+  - term: grassroots sport
+    meaning_vi: "Thể thao cơ sở, thể thao cộng đồng: phong trào cho người dân bình thường, không phải vận động viên chuyên nghiệp."
+clusters:
+  - id: gov_space_exploration
+    claim: "Spending on space exploration can be justified because space research also brings practical benefits on Earth."
+    explanation: "Nhiều người cho rằng tiền làm tên lửa nên dùng để giải quyết nghèo đói, nhưng nghiên cứu vũ trụ không hoàn toàn tách khỏi đời sống trên Trái Đất."
+    mechanism: "Technology developed for space missions is later turned into commercial products, and satellites provide data for navigation, weather forecasting and climate monitoring."
+    consequence: "Ordinary people benefit every day, often without knowing that the service depends on space technology."
+    example: "A farmer can use a satellite weather forecast to decide when to harvest, and a driver uses satellite navigation to find the way."
+    limitation: "The benefits are long-term and hard to measure, while problems such as hunger and poor housing need money now."
+    counterargument: "Some argue that a poor country should first spend its limited budget on schools and hospitals, and leave space exploration to richer nations or private companies."
+    essay_types: [opinion, discussion]
+    planning_frame:
+      - "Topic sentence: chi cho vũ trụ có thể hợp lý vì mang lại lợi ích trên Trái Đất."
+      - "Explanation: nghiên cứu vũ trụ không tách khỏi đời sống."
+      - "Mechanism: công nghệ chuyển thành sản phẩm; vệ tinh cho dữ liệu thời tiết, định vị."
+      - "Example: nông dân dùng dự báo thời tiết, tài xế dùng định vị."
+      - "Concession + link-back: thừa nhận lợi ích chậm, nêu mức chi hợp lý."
+    collocations:
+      - phrase: space exploration
+        meaning_vi: khám phá vũ trụ
+        pattern: "noun + noun"
+        example: "Some people believe that space exploration is a waste of public money."
+      - phrase: space research
+        meaning_vi: nghiên cứu vũ trụ
+        pattern: "noun + noun"
+        example: "Space research has led to products that we use in everyday life."
+      - phrase: space programme
+        meaning_vi: chương trình không gian
+        pattern: "noun + noun"
+        example: "A national space programme can inspire young people to study science."
+    sentence_patterns:
+      - function: concession
+        pattern: "Although S + V ..., S + V ..."
+        example: "Although space exploration is expensive, it has produced technology that improves life on Earth."
+      - function: comparison
+        pattern: "S + is less urgent than + noun/V-ing ..."
+        example: "For a poor country, sending people to the Moon is less urgent than providing clean water."
+    grammar_ids: [grammar_concession_001, grammar_comparison_001]
+    questions:
+      - "Some people think governments should spend money on exploring outer space, while others think this money should be spent on solving problems on Earth. Discuss both views and give your opinion."
+      - "Speaking Part 3: Do you think it is worth spending money on space research? Why or why not?"
+    confidence: medium
+  - id: gov_free_public_services
+    claim: "Some public services, such as public transport, should be free because they benefit society as a whole, not only the people who use them."
+    explanation: "Theo nguyên tắc người dùng trả tiền, ai dùng thì trả; nhưng có dịch vụ mang lại lợi ích chung như giảm kẹt xe, ô nhiễm, nên cả xã hội cùng chi trả qua thuế."
+    mechanism: "When a service is free at the point of use, cost no longer stops low-income people from using it, and more people choose it instead of a private alternative."
+    consequence: "Free public transport may persuade some drivers to leave their cars at home, which helps reduce traffic and pollution."
+    example: "Luxembourg made buses, trains and trams free nationwide, saying it wanted public transport to be more attractive than driving."
+    limitation: "Free services must still be paid for with public funds, and if demand rises quickly the service may become overcrowded or lower in quality."
+    counterargument: "Supporters of the user-pays principle argue that people value a service more and waste it less when they pay something for it."
+    essay_types: [opinion, discussion, adv_disadv]
+    planning_frame:
+      - "Topic sentence: một số dịch vụ công nên miễn phí vì lợi ích chung."
+      - "Explanation: người dùng trả tiền và lợi ích chung cho xã hội."
+      - "Mechanism: không còn rào cản chi phí, nhiều người chuyển sang dùng."
+      - "Example: giao thông công cộng miễn phí ở Luxembourg."
+      - "Limitation + link-back: vẫn phải trả bằng tiền thuế; nêu lập trường."
+    collocations:
+      - phrase: public services
+        meaning_vi: dịch vụ công
+        pattern: "adj + noun"
+        example: "Citizens expect good public services in return for the taxes they pay."
+      - phrase: public funds
+        meaning_vi: ngân sách công, tiền công
+        pattern: "adj + noun"
+        example: "Free buses are not really free, because they are paid for with public funds."
+      - phrase: state subsidies
+        meaning_vi: trợ cấp của nhà nước
+        pattern: "noun + noun"
+        example: "Without state subsidies, many rural bus routes could not survive."
+    sentence_patterns:
+      - function: condition
+        pattern: "If S + V (present), S + will/may + V ..."
+        example: "If public transport is free, more people may leave their cars at home."
+      - function: contrast
+        pattern: "S + V ..., whereas S + V ..."
+        example: "Free services help low-income families, whereas user charges reduce waste."
+    grammar_ids: [grammar_conditionals_001, grammar_passive_001]
+    questions:
+      - "Some people think public services such as transport should be free for everyone, while others believe users should pay. Discuss both views and give your opinion."
+      - "Speaking Part 3: Should public transport be free in big cities?"
+    confidence: medium
+  - id: gov_sport_funding
+    claim: "Governments should spend more on grassroots sport for ordinary people than on elite athletes."
+    explanation: "Huy chương Olympic đem lại niềm tự hào, nhưng phần lớn người dân hưởng lợi nhiều hơn khi có sân bãi gần nhà để tự chơi thể thao."
+    mechanism: "Money for local sports facilities and clubs lowers the cost of taking part, so people who are inactive can start exercising."
+    consequence: "A more active population may become healthier, and talented children from poor areas have a chance to be discovered."
+    example: "A free football pitch in a crowded neighbourhood gives teenagers a safe place to play after school."
+    limitation: "Elite success can inspire people to take up a sport, so cutting funding for top athletes may reduce that inspiration."
+    counterargument: "Some argue that international medals raise national pride and that elite sport needs public money because few private sponsors support minor sports."
+    essay_types: [opinion, discussion]
+    planning_frame:
+      - "Topic sentence: ưu tiên thể thao cơ sở hơn vận động viên đỉnh cao."
+      - "Explanation: nhiều người hưởng lợi hơn."
+      - "Mechanism: sân bãi rẻ, gần nhà giúp người ít vận động bắt đầu chơi."
+      - "Example: sân bóng miễn phí trong khu dân cư đông đúc."
+      - "Counterargument + link-back: huy chương truyền cảm hứng; kết luận cân bằng."
+    collocations:
+      - phrase: sports facilities
+        meaning_vi: cơ sở vật chất thể thao
+        pattern: "noun + noun"
+        example: "Many poor neighbourhoods have no sports facilities at all."
+      - phrase: take up a sport
+        meaning_vi: bắt đầu chơi một môn thể thao
+        pattern: "take up + a/an + noun"
+        example: "Watching the Olympics may encourage children to take up a sport."
+      - phrase: professional sport
+        meaning_vi: thể thao chuyên nghiệp
+        pattern: "adj + noun"
+        example: "Professional sport attracts sponsors, so it needs less help from the government."
+      - phrase: grassroots sport
+        meaning_vi: thể thao cơ sở, thể thao cộng đồng
+        pattern: "noun + noun"
+        example: "Investing in grassroots sport helps more people stay active."
+    sentence_patterns:
+      - function: opinion
+        pattern: "In my view, S + should + V ... rather than + V ..."
+        example: "In my view, the government should build local sports facilities rather than fund a few elite athletes."
+      - function: purpose
+        pattern: "S + V ... so that S + can + V ..."
+        example: "Cities should build free courts so that young people can play sport after school."
+    grammar_ids: [grammar_gerund_infinitive_001, grammar_relative_clauses_001]
+    questions:
+      - "Some people think governments should spend money on training top athletes, while others think the money should be used to encourage ordinary people to do sport. Discuss both views and give your opinion."
+      - "Speaking Part 3: Should the government spend money on sports facilities?"
+    confidence: medium
+  - id: gov_foreign_aid
+    claim: "Rich countries should give foreign aid to poorer countries, but the aid should build long-term capacity rather than only meet short-term needs."
+    explanation: "Viện trợ khẩn cấp cứu người khi có thiên tai, nhưng viện trợ phát triển (nước sạch, trường học, đường, điện) mới giúp nước nhận tự đứng vững."
+    mechanism: "Grants and low-interest loans pay for basic infrastructure that poor countries cannot yet afford, which supports jobs and economic growth."
+    consequence: "Over time, some countries become rich enough to finance their own development and no longer need help."
+    example: "Vietnam once borrowed from the World Bank's fund for the poorest countries and no longer receives this support."
+    limitation: "Aid can be lost through corruption or poor management, and some countries may come to depend on aid instead of building their own tax systems."
+    counterargument: "Some argue that governments should first solve poverty in their own country before sending taxpayers' money abroad."
+    essay_types: [opinion, discussion, problem_solution]
+    planning_frame:
+      - "Topic sentence: nước giàu nên viện trợ, nhưng theo hướng lâu dài."
+      - "Explanation: viện trợ khẩn cấp và viện trợ phát triển khác nhau."
+      - "Mechanism: tài trợ hạ tầng, tạo việc làm và tăng trưởng."
+      - "Example: Việt Nam từng vay vốn ưu đãi của World Bank và nay không còn cần."
+      - "Limitation + link-back: tham nhũng, phụ thuộc; cách giám sát viện trợ."
+    collocations:
+      - phrase: foreign aid
+        meaning_vi: viện trợ nước ngoài
+        pattern: "adj + noun"
+        example: "Foreign aid helped the country build new roads and schools."
+      - phrase: humanitarian aid
+        meaning_vi: viện trợ nhân đạo
+        pattern: "adj + noun"
+        example: "After the earthquake, several countries sent humanitarian aid."
+      - phrase: depend on aid
+        meaning_vi: phụ thuộc vào viện trợ
+        pattern: "depend on + noun"
+        example: "The goal is that poor countries will not depend on aid forever."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "S + V ..., which + V ..."
+        example: "Aid can pay for clean water and electricity, which allows local businesses to grow."
+      - function: solution
+        pattern: "One way to + V ... is to + V ..."
+        example: "One way to reduce corruption is to pay aid directly for specific projects."
+    grammar_ids: [grammar_cause_result_001, grammar_articles_001]
+    questions:
+      - "Some people believe that wealthy nations should give financial aid to poorer countries, while others think they should spend this money on problems at home. Discuss both views and give your opinion."
+      - "Financial aid from rich countries does not always reach the people who need it. What are the causes of this problem, and what solutions can you suggest?"
+    confidence: medium
+  - id: gov_taxing_the_rich
+    claim: "Higher taxes on the highest incomes can help governments reduce inequality and fund public services."
+    explanation: "Thuế là công cụ chính sách: thuế lũy tiến lấy nhiều hơn từ người có khả năng đóng hơn để chi cho giáo dục, y tế, hạ tầng phục vụ mọi người."
+    mechanism: "Extra revenue from high earners can be spent on education and health, which gives children from poorer families better opportunities."
+    consequence: "The gap between rich and poor may narrow, and social mobility may improve over the long term."
+    example: "Money from income tax can pay for free school meals or scholarships for students from low-income families."
+    limitation: "Wealthy people often have more access to tax relief and tax avoidance strategies, so higher rates on paper may collect less than expected."
+    counterargument: "Opponents argue that heavy taxes may discourage hard work and investment, or push rich people and companies to move to other countries."
+    essay_types: [opinion, discussion, adv_disadv]
+    planning_frame:
+      - "Topic sentence: thuế cao hơn với thu nhập cao giúp giảm bất bình đẳng."
+      - "Explanation: thuế là công cụ chính sách, không chỉ để thu tiền."
+      - "Mechanism: thu thêm để chi cho giáo dục, y tế."
+      - "Example: thuế thu nhập trả cho học bổng, bữa ăn ở trường."
+      - "Limitation + link-back: né thuế, nguy cơ chảy vốn; mức thuế hợp lý."
+    collocations:
+      - phrase: raise taxes
+        meaning_vi: tăng thuế
+        pattern: "raise + noun"
+        example: "The government may need to raise taxes to pay for better schools."
+      - phrase: income tax
+        meaning_vi: thuế thu nhập
+        pattern: "noun + noun"
+        example: "People who earn more usually pay a higher rate of income tax."
+      - phrase: tax avoidance
+        meaning_vi: lách thuế (hợp pháp nhưng né nghĩa vụ)
+        pattern: "noun + noun"
+        example: "Large companies sometimes reduce their bills through tax avoidance."
+      - phrase: heavily taxed
+        meaning_vi: bị đánh thuế nặng
+        pattern: "adverb + past participle"
+        example: "In many countries, tobacco is heavily taxed to discourage smoking."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "S + V ..., so + S + can + V ..."
+        example: "The rich can afford to pay more, so the state can spend more on education."
+      - function: concession
+        pattern: "It is true that S + V ... However, S + V ..."
+        example: "It is true that high taxes may push some rich people abroad. However, most people stay because of family and work."
+    grammar_ids: [grammar_passive_001, grammar_hedging_001]
+    questions:
+      - "Some people think that people who earn a lot of money should pay higher taxes. To what extent do you agree or disagree?"
+      - "Governments often use taxes to change people's behaviour. Do the advantages of this outweigh the disadvantages?"
+    confidence: medium
+  - id: gov_individual_responsibility
+    claim: "Many social problems need both government action and personal responsibility; neither side can solve them alone."
+    explanation: "Nhiều đề Task 2 hỏi 'nhà nước hay cá nhân chịu trách nhiệm' (sức khỏe, môi trường, tiết kiệm cho tuổi già); câu trả lời mạnh thường chia vai trò rõ ràng cho từng bên."
+    mechanism: "Governments can change the conditions people live in through laws, taxes and public spending, while individuals make the daily choices that those conditions allow."
+    consequence: "When both sides act, policies work better because people actually use the services and follow the rules."
+    example: "A city can build safe cycle lanes, but they only reduce traffic if residents choose to cycle instead of driving."
+    limitation: "Some people lack the money, time or information to make good choices, so asking them to take responsibility alone may be unfair."
+    counterargument: "Others argue that too much state control limits personal freedom and makes people less self-reliant."
+    essay_types: [opinion, discussion, two_part]
+    planning_frame:
+      - "Topic sentence: cần cả nhà nước và cá nhân."
+      - "Explanation: nhà nước tạo điều kiện, cá nhân lựa chọn hằng ngày."
+      - "Mechanism: luật, thuế, chi tiêu công thay đổi môi trường sống."
+      - "Example: làn xe đạp chỉ hiệu quả khi người dân dùng."
+      - "Link-back: chia vai trò rõ, trả lời đúng câu hỏi của đề."
+    collocations:
+      - phrase: take responsibility for
+        meaning_vi: chịu trách nhiệm về
+        pattern: "take responsibility for + noun/V-ing"
+        example: "Adults should take responsibility for their own health."
+      - phrase: personal responsibility
+        meaning_vi: trách nhiệm cá nhân
+        pattern: "adj + noun"
+        example: "Saving for old age is partly a matter of personal responsibility."
+      - phrase: public spending
+        meaning_vi: chi tiêu công
+        pattern: "adj + noun"
+        example: "Public spending on parks and cycle lanes makes healthy choices easier."
+      - phrase: shoulder responsibility
+        meaning_vi: gánh vác trách nhiệm
+        pattern: "shoulder + noun"
+        example: "Governments cannot shoulder responsibility for every problem in society."
+    sentence_patterns:
+      - function: contrast
+        pattern: "While the government should + V ..., individuals should + V ..."
+        example: "While the government should provide safe cycle lanes, individuals should choose to use them."
+      - function: opinion
+        pattern: "I believe that responsibility should be shared between ... and ..."
+        example: "I believe that responsibility should be shared between the state and individuals."
+    grammar_ids: [grammar_modals_obligation_001, grammar_linking_001]
+    questions:
+      - "Some people believe that governments are responsible for solving social problems, while others think individuals should take responsibility for their own lives. Discuss both views and give your opinion."
+      - "Speaking Part 3: Who should be responsible for people's health: the government or individuals?"
+    confidence: medium

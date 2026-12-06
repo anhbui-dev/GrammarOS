@@ -1,0 +1,367 @@
+id: topic_globalisation_culture
+title: Globalisation and Culture
+title_vi: Toàn cầu hóa và văn hóa
+order: 9
+review_status: published
+content_version: 1
+last_verified_at: 2026-12-06
+reviewer_note: "AI duyệt tự động ngày 2026-12-06 theo yêu cầu người học. Đã đọc thật: UNESCO trang Intangible Cultural Heritage (di sản phi vật thể được trao truyền qua các thế hệ, củng cố bản sắc và tôn trọng đa dạng văn hóa, cần bảo vệ cho thế hệ sau; trang này không nói về toàn cầu hóa); UNESCO trang Multilingualism and Linguistic diversity (nhiều ngôn ngữ có nguy cơ mất người dùng trong tương lai gần, chỉ một phần nhỏ ngôn ngữ có mặt trên mạng; trang không nói trực tiếp về dạy học bằng tiếng mẹ đẻ hay việc trao truyền giữa các thế hệ); UNESCO bài 27/5/2026 về hợp tác với TUI Care Foundation (lượng khách tăng gây áp lực lên điểm đến di sản, cộng đồng địa phương, truyền thống văn hóa; du lịch có thể tạo cơ hội kinh tế và góp phần bảo tồn di sản nếu lợi ích đến được cộng đồng). Longman các mục globalization (có ví dụ: toàn cầu hóa có thể dẫn tới mất phong tục và văn hóa địa phương; nước nghèo có thể quá phụ thuộc vào đầu tư nước ngoài; sự lan rộng của tiếng Anh như ngôn ngữ quốc tế được xem là hệ quả của toàn cầu hóa), culture, tradition, heritage, language, tourism, investment, company, fund, art, building. Collocation đã tra trên Longman: local culture, national culture, the dominant culture, preserve local traditions, maintain a tradition, traditions are dying out, a long tradition, cultural heritage, architectural heritage, the national heritage, first language, official language, the language barrier, speak a language, multinational company, attract foreign investment, too dependent on foreign investment, economic globalisation (ví dụ Longman viết economic globalization), historic buildings, listed building, pull down (old buildings), fund the arts, raise funds, funded by the local authority, the performing arts, works of art, mass tourism, depend on tourism, the tourism industry. Chưa tra được trong từ điển: global language, minority language (Longman mục language không có hai cụm này), local workforce, modern development, cultural identity (không dùng làm collocation chính). Chưa xác nhận từ nguồn (kiến thức chung): lợi ích việc làm và chuyển giao kỹ năng của công ty đa quốc gia, tranh luận ngân sách nghệ thuật so với y tế/giáo dục, chi phí bảo trì tòa nhà cổ, lợi ích của tiếng Anh với giao thương, ví dụ về Việt Nam. Ví dụ không nêu số liệu và không khẳng định ảnh hưởng tới band điểm."
+sources:
+  - id: unesco_ich
+    publisher: UNESCO
+    title: Intangible Cultural Heritage
+    url: https://www.unesco.org/en/intangible-cultural-heritage
+    variety: neutral
+    retrieved_at: 2026-12-06
+  - id: unesco_multilingualism
+    publisher: UNESCO
+    title: Multilingualism and Linguistic diversity
+    url: https://www.unesco.org/en/multilingualism-linguistic-diversity
+    variety: neutral
+    retrieved_at: 2026-12-06
+  - id: unesco_tui_sustainable_tourism
+    publisher: UNESCO
+    title: UNESCO and TUI Care Foundation partner to advance sustainable tourism in heritage destinations (27 May 2026)
+    url: https://www.unesco.org/en/articles/unesco-and-tui-care-foundation-partner-advance-sustainable-tourism-heritage-destinations
+    variety: neutral
+    retrieved_at: 2026-12-06
+  - id: ldoce_globalization
+    publisher: Longman Dictionary of Contemporary English
+    title: globalization (definition and examples)
+    url: https://www.ldoceonline.com/dictionary/globalization
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_culture
+    publisher: Longman Dictionary of Contemporary English
+    title: culture (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/culture
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_tradition
+    publisher: Longman Dictionary of Contemporary English
+    title: tradition (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/tradition
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_heritage
+    publisher: Longman Dictionary of Contemporary English
+    title: heritage (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/heritage
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_language
+    publisher: Longman Dictionary of Contemporary English
+    title: language (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/language
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_tourism
+    publisher: Longman Dictionary of Contemporary English
+    title: tourism (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/tourism
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_investment
+    publisher: Longman Dictionary of Contemporary English
+    title: investment (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/investment
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_company
+    publisher: Longman Dictionary of Contemporary English
+    title: company (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/company
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_fund
+    publisher: Longman Dictionary of Contemporary English
+    title: fund (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/fund
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_art
+    publisher: Longman Dictionary of Contemporary English
+    title: art (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/art
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_building
+    publisher: Longman Dictionary of Contemporary English
+    title: building (collocations and examples)
+    url: https://www.ldoceonline.com/dictionary/building
+    variety: en-GB
+    retrieved_at: 2026-12-06
+core_concepts:
+  - term: globalisation
+    meaning_vi: "Quá trình các nền kinh tế, doanh nghiệp và văn hóa trên thế giới kết nối và vận hành như một khối; tiếng Anh Mỹ viết globalization."
+  - term: cultural heritage
+    meaning_vi: "Di sản văn hóa: công trình, phong tục, nghệ thuật, tri thức được truyền lại từ thế hệ trước."
+  - term: intangible cultural heritage
+    meaning_vi: "Di sản văn hóa phi vật thể: lễ hội, nghề thủ công, âm nhạc, tri thức dân gian được trao truyền qua các thế hệ."
+  - term: linguistic diversity
+    meaning_vi: "Sự đa dạng ngôn ngữ: nhiều ngôn ngữ cùng tồn tại và được sử dụng."
+clusters:
+  - id: culture_loss_of_local_traditions
+    claim: "Globalisation can weaken local cultures and traditions."
+    explanation: "Phim ảnh, đồ ăn nhanh, thời trang và mạng xã hội từ vài nước lớn có mặt khắp nơi, nên giới trẻ dễ chọn cái 'toàn cầu' thay vì cái địa phương."
+    mechanism: "Global brands and entertainment reach every country, so young people often adopt foreign habits instead of learning local customs from older generations."
+    consequence: "Traditional festivals, crafts and ways of life may gradually disappear, and different places begin to look and feel the same."
+    example: "In many cities, young people celebrate imported holidays with enthusiasm but know little about the traditional songs of their own region."
+    limitation: "Culture has always changed through contact with other cultures, so not every change is a loss."
+    counterargument: "Globalisation can also help local culture spread, for example when traditional food or music becomes popular abroad through the internet."
+    essay_types: [opinion, discussion, adv_disadv]
+    planning_frame:
+      - "Topic sentence: toàn cầu hóa làm phai nhạt văn hóa địa phương."
+      - "Explanation và mechanism: sản phẩm văn hóa toàn cầu thay thế phong tục truyền từ người lớn tuổi."
+      - "Example: lễ hội nhập khẩu so với bài hát truyền thống của vùng."
+      - "Counterargument: văn hóa luôn thay đổi; toàn cầu hóa cũng giúp văn hóa địa phương lan ra thế giới."
+      - "Link-back: nêu rõ lập trường của mình."
+    collocations:
+      - phrase: local culture
+        meaning_vi: văn hóa địa phương
+        pattern: "adj + noun"
+        example: "Visitors who respect the local culture are usually welcomed."
+      - phrase: preserve local traditions
+        meaning_vi: gìn giữ truyền thống địa phương
+        pattern: "preserve + adj + noun"
+        example: "Many villages organise festivals to preserve local traditions."
+      - phrase: dying out
+        meaning_vi: đang dần mai một, biến mất
+        pattern: "noun + be + dying out"
+        example: "Some traditional crafts are dying out because young people move to the cities."
+      - phrase: the dominant culture
+        meaning_vi: nền văn hóa chiếm ưu thế
+        pattern: "the + adj + noun"
+        example: "Small communities often feel pressure to follow the dominant culture."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "S + V ..., which means that S + V ..."
+        example: "Global brands are available everywhere, which means that many cities now look the same."
+      - function: concession
+        pattern: "While S + V ..., S + V ..."
+        example: "While globalisation threatens some traditions, it also helps local food and music reach new audiences."
+    grammar_ids: [grammar_cause_result_001, grammar_concession_001]
+    questions:
+      - "Some people think that globalisation is causing the loss of local cultures and traditions. To what extent do you agree or disagree?"
+      - "Speaking: Are traditional festivals still important in your country? Why or why not?"
+    confidence: medium
+  - id: culture_english_minority_languages
+    claim: "The spread of English as a global language puts smaller languages at risk."
+    explanation: "Tiếng Anh gắn với việc làm, học tập và Internet, nên gia đình có xu hướng ưu tiên tiếng Anh và ít dùng ngôn ngữ của cộng đồng nhỏ."
+    mechanism: "When parents believe that English leads to better jobs, they speak less of their first language at home, so children never learn it well."
+    consequence: "Some languages may lose their speakers, and the knowledge, stories and songs carried by those languages can be lost with them."
+    example: "A family that moves to a big city may use only the national language and English at home, so the grandchildren cannot talk easily with their grandparents."
+    limitation: "A shared language such as English makes international business, study and travel much easier."
+    counterargument: "People can be bilingual: learning English does not require abandoning a mother tongue, especially if schools also teach in local languages."
+    essay_types: [discussion, opinion, adv_disadv]
+    planning_frame:
+      - "Topic sentence: tiếng Anh lan rộng gây áp lực lên ngôn ngữ nhỏ."
+      - "Mechanism: cha mẹ ưu tiên tiếng Anh, con cái không học tiếng mẹ đẻ."
+      - "Consequence: mất ngôn ngữ kéo theo mất tri thức và câu chuyện của cộng đồng."
+      - "Other view: một ngôn ngữ chung giúp giao thương, học tập; con người có thể song ngữ."
+      - "Conclusion: cân bằng giữa học tiếng Anh và giữ tiếng mẹ đẻ."
+    collocations:
+      - phrase: first language
+        meaning_vi: tiếng mẹ đẻ, ngôn ngữ thứ nhất
+        pattern: "possessive + first language"
+        example: "Children should be able to read and write in their first language."
+      - phrase: official language
+        meaning_vi: ngôn ngữ chính thức
+        pattern: "an + adj + noun"
+        example: "In some countries, English is an official language alongside local languages."
+      - phrase: the language barrier
+        meaning_vi: rào cản ngôn ngữ
+        pattern: "the + noun + noun"
+        example: "A shared language helps international teams overcome the language barrier."
+    sentence_patterns:
+      - function: contrast
+        pattern: "On the one hand, S + V ...; on the other hand, S + V ..."
+        example: "On the one hand, English opens doors to global jobs; on the other hand, it may push smaller languages aside."
+      - function: solution
+        pattern: "One way to + V ... is to + V ..."
+        example: "One way to protect minority languages is to teach young children in their first language."
+    grammar_ids: [grammar_hedging_001, grammar_comparison_001]
+    questions:
+      - "English is becoming the dominant language of the world. Is this a positive or negative development?"
+      - "Speaking: Do you think everyone should learn English? Why?"
+    confidence: medium
+  - id: culture_multinationals_developing_countries
+    claim: "Multinational companies can bring jobs and investment to developing countries."
+    explanation: "Công ty đa quốc gia mở nhà máy, văn phòng ở nước đang phát triển, tạo việc làm và mang theo vốn, công nghệ, cách quản lý."
+    mechanism: "Governments attract foreign investment, and local workers gain new skills by working in modern factories and offices."
+    consequence: "Incomes may rise and local suppliers can grow by selling to these firms."
+    example: "When an electronics firm opens a factory near a small town, local young people may find stable jobs without moving to the capital."
+    limitation: "A country can become too dependent on foreign investment, and profits often go back to the company's home country."
+    counterargument: "Multinationals may compete unfairly with small local businesses and spread the same products and brands everywhere."
+    essay_types: [adv_disadv, discussion, opinion]
+    planning_frame:
+      - "Topic sentence: công ty đa quốc gia mang vốn và việc làm."
+      - "Mechanism: người lao động học kỹ năng mới, nhà cung cấp địa phương phát triển."
+      - "Limitation: phụ thuộc vào đầu tư nước ngoài, lợi nhuận chảy ra ngoài."
+      - "Counterargument: cạnh tranh không cân sức với doanh nghiệp nhỏ."
+      - "Conclusion: lợi ích lớn hơn nếu nhà nước có quy định phù hợp."
+    collocations:
+      - phrase: multinational company
+        meaning_vi: công ty đa quốc gia
+        pattern: "adj + noun"
+        example: "A multinational company can employ thousands of local workers."
+      - phrase: attract foreign investment
+        meaning_vi: thu hút đầu tư nước ngoài
+        pattern: "attract + adj + noun"
+        example: "Many developing countries cut taxes to attract foreign investment."
+      - phrase: too dependent on foreign investment
+        meaning_vi: quá phụ thuộc vào đầu tư nước ngoài
+        pattern: "too + adj + on + noun"
+        example: "An economy that is too dependent on foreign investment may suffer when companies leave."
+      - phrase: economic globalisation
+        meaning_vi: toàn cầu hóa kinh tế
+        pattern: "adj + noun"
+        example: "Economic globalisation has created both winners and losers in poorer countries."
+    sentence_patterns:
+      - function: condition
+        pattern: "As long as S + V ..., S + can + V ..."
+        example: "As long as governments set clear rules, multinational companies can benefit local workers."
+      - function: cause_effect
+        pattern: "Because of + noun phrase, S + V ..."
+        example: "Because of foreign investment, many rural workers no longer need to migrate for work."
+    grammar_ids: [grammar_conditionals_001, grammar_linking_001]
+    questions:
+      - "Multinational companies are increasingly opening factories in developing countries. Do the advantages outweigh the disadvantages?"
+      - "Speaking: Would you prefer to work for a local company or an international company? Why?"
+    confidence: medium
+  - id: culture_historic_buildings_vs_development
+    claim: "Historic buildings should be preserved even when cities need space for development."
+    explanation: "Công trình cổ là ký ức và bản sắc của thành phố; phá đi thì không thể xây lại đúng như cũ."
+    mechanism: "Old buildings show how people lived in the past and give each city its own character, which also attracts visitors."
+    consequence: "Cities that protect their architectural heritage keep a sense of identity and may earn income from cultural tourism."
+    example: "An old market hall can be restored and used as a museum or a café instead of being pulled down for an office block."
+    limitation: "Repairing old buildings is often expensive, and some are unsafe or unsuitable for modern use."
+    counterargument: "Growing cities need housing, roads and offices, so protecting every old building can slow down development."
+    essay_types: [discussion, opinion, two_part]
+    planning_frame:
+      - "Topic sentence: nên bảo tồn công trình lịch sử."
+      - "Mechanism: lưu giữ ký ức, tạo bản sắc, thu hút du khách."
+      - "Example: chợ cũ được cải tạo thành bảo tàng hoặc quán cà phê."
+      - "Other view: chi phí cao; thành phố cần đất cho nhà ở và đường sá."
+      - "Conclusion: bảo tồn có chọn lọc, kết hợp với phát triển."
+    collocations:
+      - phrase: historic buildings
+        meaning_vi: công trình có giá trị lịch sử
+        pattern: "adj + noun"
+        example: "Many historic buildings in the old quarter have been turned into shops."
+      - phrase: architectural heritage
+        meaning_vi: di sản kiến trúc
+        pattern: "adj + noun"
+        example: "The city takes great pride in its architectural heritage."
+      - phrase: listed building
+        meaning_vi: công trình được nhà nước xếp hạng bảo vệ
+        pattern: "adj + noun"
+        example: "The owners cannot change the front of a listed building without permission."
+      - phrase: pull down
+        meaning_vi: phá dỡ (công trình)
+        pattern: "pull down + noun / pull + noun + down"
+        example: "Developers wanted to pull down the old cinema to build apartments."
+    sentence_patterns:
+      - function: opinion
+        pattern: "In my view, S + should + V ... rather than + V-ing ..."
+        example: "In my view, cities should restore old buildings rather than replacing them with offices."
+      - function: comparison
+        pattern: "S + is far more + adj + than + noun ..."
+        example: "A restored historic district is far more attractive to visitors than a row of identical towers."
+    grammar_ids: [grammar_passive_001, grammar_modals_obligation_001]
+    questions:
+      - "Some people think that old buildings should be protected, while others believe they should be replaced with modern ones. Discuss both views and give your opinion."
+      - "Speaking: Is there an old building in your hometown that you like? Describe it."
+    confidence: medium
+  - id: culture_government_funding_arts
+    claim: "Governments should fund the arts and museums."
+    explanation: "Nghệ thuật và bảo tàng khó tự nuôi sống bằng tiền vé, nhưng đem lại giá trị giáo dục và tinh thần cho cả xã hội."
+    mechanism: "Public money keeps ticket prices low, so people with low incomes and school groups can visit museums and performances."
+    consequence: "Art and culture become accessible to everyone, not only to the wealthy, and local artists can continue their work."
+    example: "A city museum funded by the local authority can offer free entry to students on weekdays."
+    limitation: "Public budgets are limited, and many people believe healthcare, education and housing should come first."
+    counterargument: "Private sponsors and ticket sales can support popular art, so the state could spend its money on more urgent needs."
+    essay_types: [opinion, discussion, two_part]
+    planning_frame:
+      - "Topic sentence: nhà nước nên tài trợ nghệ thuật."
+      - "Mechanism: giữ giá vé thấp, mở cửa cho mọi tầng lớp."
+      - "Example: bảo tàng thành phố miễn phí cho học sinh."
+      - "Counterargument: ngân sách hạn chế, y tế và giáo dục cấp bách hơn; tư nhân có thể tài trợ."
+      - "Conclusion: tài trợ ở mức hợp lý, ưu tiên những gì thị trường không nuôi được."
+    collocations:
+      - phrase: fund the arts
+        meaning_vi: tài trợ cho nghệ thuật
+        pattern: "fund + the + noun"
+        example: "Some people argue that the state should fund the arts for the benefit of everyone."
+      - phrase: funded by the local authority
+        meaning_vi: được chính quyền địa phương tài trợ
+        pattern: "be + funded by + noun"
+        example: "The theatre is partly funded by the local authority."
+      - phrase: the performing arts
+        meaning_vi: nghệ thuật biểu diễn (âm nhạc, múa, kịch)
+        pattern: "the + adj + noun"
+        example: "Public money helps young people study the performing arts."
+      - phrase: works of art
+        meaning_vi: tác phẩm nghệ thuật
+        pattern: "noun + of + noun"
+        example: "National museums protect valuable works of art for future generations."
+      - phrase: raise funds
+        meaning_vi: gây quỹ
+        pattern: "raise + noun"
+        example: "Local artists held a concert to raise funds for a new gallery."
+    sentence_patterns:
+      - function: opinion
+        pattern: "It is reasonable for + noun + to + V ..., but S + should + V ..."
+        example: "It is reasonable for governments to support museums, but they should not ignore healthcare."
+      - function: purpose
+        pattern: "S + V ... so that S + can + V ..."
+        example: "The government subsidises tickets so that low-income families can enjoy concerts."
+    grammar_ids: [grammar_modals_obligation_001, grammar_hedging_001]
+    questions:
+      - "Some people think governments should spend money on the arts, while others believe this money should be spent on public services. Discuss both views and give your opinion."
+      - "Speaking: How often do you visit museums or art galleries?"
+    confidence: medium
+  - id: culture_tourism_local_culture
+    claim: "International tourism can both support and damage local culture."
+    explanation: "Du khách mang lại thu nhập để duy trì di sản, nhưng khi quá đông, lễ hội và nghề truyền thống dễ bị biến thành 'sản phẩm' trình diễn."
+    mechanism: "Tourist spending creates jobs and pays for heritage protection, but crowds and commercial pressure change how local people live and celebrate."
+    consequence: "If benefits reach local communities, traditions may be kept alive; if not, culture may become a show for visitors and residents may feel pushed out."
+    example: "In some old towns, family homes have become souvenir shops, and traditional dances are shortened to fit tour schedules."
+    limitation: "Many regions depend on tourism for income, so limiting visitors can hurt local families."
+    counterargument: "Well-managed sustainable tourism, with local communities involved in planning, can protect heritage rather than harm it."
+    essay_types: [adv_disadv, problem_solution, discussion]
+    planning_frame:
+      - "Topic sentence: du lịch quốc tế có hai mặt với văn hóa địa phương."
+      - "Benefit: thu nhập, việc làm, tiền bảo tồn di sản."
+      - "Problem: đông đúc, thương mại hóa, người dân bị đẩy ra ngoài."
+      - "Solution: du lịch bền vững, cộng đồng tham gia quản lý, lợi ích chia cho người dân."
+      - "Link-back: trả lời đúng câu hỏi của đề."
+    collocations:
+      - phrase: mass tourism
+        meaning_vi: du lịch đại trà
+        pattern: "adj + noun"
+        example: "Mass tourism can turn a quiet fishing village into a crowded resort."
+      - phrase: depend on tourism
+        meaning_vi: phụ thuộc vào du lịch
+        pattern: "depend on + noun"
+        example: "Many island communities depend on tourism for most of their income."
+      - phrase: the tourism industry
+        meaning_vi: ngành du lịch
+        pattern: "the + noun + noun"
+        example: "The tourism industry creates jobs for guides, drivers and craftspeople."
+      - phrase: cultural heritage
+        meaning_vi: di sản văn hóa
+        pattern: "adj + noun"
+        example: "Entrance fees can help protect the cultural heritage of a region."
+    sentence_patterns:
+      - function: concession
+        pattern: "Although S + V ..., S + V ..."
+        example: "Although tourism brings income, it can change the way local people celebrate festivals."
+      - function: solution
+        pattern: "S + should + V ... so that + S + V ..."
+        example: "Local authorities should involve residents in planning so that tourism benefits the community."
+    grammar_ids: [grammar_concession_001, grammar_relative_clauses_001]
+    questions:
+      - "International tourism has brought enormous benefits to many places, but it also threatens local cultures. Do the advantages outweigh the disadvantages?"
+      - "Speaking: How does tourism affect the place where you live?"
+    confidence: medium

@@ -1,0 +1,126 @@
+# Writing Studio prompts (PRD 24). Task 1 data is invented for practice and stated in the prompt (24.1).
+prompts:
+  - id: w2_automation
+    task: task2
+    kind: opinion
+    topic_id: topic_technology
+    text: "Some people believe that automation will create more problems than benefits for workers. To what extent do you agree or disagree?"
+  - id: w2_online_courses
+    task: task2
+    kind: adv_disadv
+    topic_id: topic_technology
+    text: "Online courses are becoming more popular than classroom courses. Do the advantages of this outweigh the disadvantages?"
+  - id: w2_screen_time
+    task: task2
+    kind: problem_solution
+    topic_id: topic_technology
+    text: "Children today spend too much time on electronic devices. What problems does this cause, and what can be done about it?"
+  - id: w2_practical_skills
+    task: task2
+    kind: discussion
+    topic_id: topic_education
+    text: "Some people think schools should teach practical skills such as managing money, while others think schools should focus on academic subjects. Discuss both views and give your opinion."
+  - id: w2_free_university
+    task: task2
+    kind: opinion
+    topic_id: topic_education
+    text: "University education should be free for everyone. To what extent do you agree or disagree?"
+  - id: w1_cinema_line
+    task: task1
+    exam: academic
+    kind: line
+    min_words: 150
+    text: |
+      The graph below shows the number of cinema visits per person per year in three countries between 2000 and 2020. (Practice data, invented.)
+      Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+    visual:
+      type: line
+      title: Cinema visits per person per year, 2000–2020
+      y_label: Visits per person
+      categories: ["2000", "2005", "2010", "2015", "2020"]
+      series:
+        - {name: Country A, values: [4.0, 3.6, 3.0, 2.6, 1.2]}
+        - {name: Country B, values: [1.5, 2.0, 2.8, 3.4, 1.8]}
+        - {name: Country C, values: [2.5, 2.5, 2.4, 2.6, 1.0]}
+  - id: w1_commute_bar
+    task: task1
+    exam: academic
+    kind: bar
+    min_words: 150
+    text: |
+      The chart below shows how workers in one city travelled to work in 2005 and 2025. (Practice data, invented.)
+      Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+    visual:
+      type: bar
+      title: Main way of travelling to work, 2005 and 2025
+      y_label: Percentage of workers
+      unit: "%"
+      categories: [Car, Bus, Motorbike, Bicycle, Walking]
+      series:
+        - {name: "2005", values: [22, 18, 45, 8, 7]}
+        - {name: "2025", values: [35, 24, 28, 5, 8]}
+  - id: w1_energy_pie
+    task: task1
+    exam: academic
+    kind: pie
+    min_words: 150
+    text: |
+      The pie charts below show the sources of electricity in one country in 2010 and 2025. (Practice data, invented.)
+      Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+    visual:
+      type: pie
+      title: Sources of electricity, 2010 and 2025
+      unit: "%"
+      pies:
+        - label: "2010"
+          slices: [{name: Coal, value: 48}, {name: Gas, value: 22}, {name: Hydro, value: 25}, {name: Solar and wind, value: 5}]
+        - label: "2025"
+          slices: [{name: Coal, value: 30}, {name: Gas, value: 20}, {name: Hydro, value: 22}, {name: Solar and wind, value: 28}]
+  - id: w1_spending_table
+    task: task1
+    exam: academic
+    kind: table
+    min_words: 150
+    text: |
+      The table below shows the average weekly spending of students in three cities. (Practice data, invented.)
+      Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+    visual:
+      type: table
+      title: Average weekly spending per student (USD)
+      columns: [City, Rent, Food, Transport, Entertainment]
+      rows:
+        - [City X, 120, 60, 15, 25]
+        - [City Y, 80, 55, 20, 30]
+        - [City Z, 150, 70, 10, 20]
+  - id: w1_recycling_process
+    task: task1
+    exam: academic
+    kind: process
+    min_words: 150
+    text: |
+      The diagram below shows how used glass bottles are recycled. (Practice process, invented.)
+      Summarise the information by selecting and reporting the main features.
+    visual:
+      type: process
+      title: Recycling glass bottles
+      steps:
+        - Bottles are collected from homes and bottle banks
+        - Taken to a recycling plant
+        - Sorted by colour
+        - Labels and caps removed, glass washed
+        - Crushed into small pieces
+        - Melted in a furnace
+        - Shaped into new bottles
+        - Filled and sent to shops
+  - id: w1_letter_complaint
+    task: task1
+    exam: general
+    kind: letter
+    min_words: 150
+    text: |
+      You recently bought a laptop online, but it arrived damaged.
+      Write a letter to the company. In your letter:
+      - describe the laptop and when you bought it
+      - explain what is wrong with it
+      - say what you would like the company to do
+      Begin your letter as follows: Dear Sir or Madam,

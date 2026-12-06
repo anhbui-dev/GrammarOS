@@ -1,0 +1,218 @@
+id: topic_technology
+title: Technology
+title_vi: Công nghệ
+order: 2
+review_status: published
+content_version: 1
+last_verified_at: 2026-12-06
+reviewer_note: "AI duyệt tự động ngày 2026-12-06 theo yêu cầu người học: đủ 5 cụm ý, mỗi cụm có chuỗi lập luận, collocation có ví dụ. Collocation là cụm phổ biến nhưng chưa đối chiếu từng mục với từ điển."
+sources:
+  - id: cam_dict
+    publisher: Cambridge Dictionary
+    title: Cambridge Dictionary (tra nghĩa và ví dụ collocation)
+    url: https://dictionary.cambridge.org/
+    variety: en-GB
+    retrieved_at: 2026-12-06
+core_concepts:
+  - term: automation
+    meaning_vi: "Dùng máy móc hoặc phần mềm để làm công việc trước đây do con người làm."
+  - term: digital divide
+    meaning_vi: "Khoảng cách giữa nhóm có và nhóm không có khả năng tiếp cận, sử dụng công nghệ số."
+  - term: screen time
+    meaning_vi: "Thời gian dùng điện thoại, máy tính, TV mỗi ngày."
+clusters:
+  - id: tech_automation_productivity
+    claim: "Automation can improve workplace productivity."
+    explanation: "Máy móc làm phần việc lặp lại nhanh và đều hơn, con người được dành cho việc cần suy nghĩ."
+    mechanism: "Repetitive tasks are handled by machines, allowing employees to focus on complex work."
+    consequence: "Businesses may reduce operating costs and improve efficiency."
+    example: "In many warehouses, robots now move goods between shelves, so staff spend more time on quality checks."
+    limitation: "Some routine jobs may become less secure, especially for low-skilled workers."
+    counterargument: "Job losses can be reduced if companies retrain workers for new roles."
+    essay_types: [adv_disadv, opinion, discussion]
+    planning_frame:
+      - "Topic sentence: nêu lợi ích chính (năng suất)."
+      - "Explanation: vì sao máy làm việc lặp lại tốt hơn."
+      - "Mechanism: nhân viên được chuyển sang việc phức tạp hơn."
+      - "Example: một tình huống cụ thể, không cần số liệu."
+      - "Link-back: quay lại câu hỏi của đề."
+    collocations:
+      - phrase: automate routine tasks
+        meaning_vi: tự động hóa công việc lặp lại
+        pattern: "automate + noun"
+        example: "Many banks now automate routine tasks such as data entry."
+      - phrase: improve operational efficiency
+        meaning_vi: cải thiện hiệu quả vận hành
+        pattern: "improve + adj + noun"
+        example: "New software can improve operational efficiency in small firms."
+      - phrase: displace low-skilled workers
+        meaning_vi: thay thế lao động tay nghề thấp
+        pattern: "displace + noun phrase"
+        example: "Self-service machines may displace low-skilled workers in supermarkets."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "By + V-ing ..., S + can + V ..."
+        example: "By automating repetitive tasks, companies can allocate more resources to innovation."
+      - function: concession
+        pattern: "Although S + V ..., S + V ..."
+        example: "Although automation saves time, it may make some jobs less secure."
+    grammar_ids: [grammar_sva_001]
+    questions:
+      - "Some people believe that automation will create more problems than benefits for workers. To what extent do you agree or disagree?"
+    confidence: medium
+  - id: tech_online_learning_access
+    claim: "Online learning can widen access to education."
+    explanation: "Người ở xa trường học hoặc phải đi làm vẫn học được nếu có Internet."
+    mechanism: "Courses are available at any time and place, so learners do not need to travel or stop working."
+    consequence: "More adults may gain qualifications that improve their job prospects."
+    example: "A nurse working night shifts can follow recorded lectures during the day."
+    limitation: "Learners without a stable internet connection or a quiet place to study gain little."
+    counterargument: "Self-study online requires strong discipline, so completion rates are often low."
+    essay_types: [adv_disadv, discussion, opinion]
+    planning_frame:
+      - "Topic sentence: học trực tuyến mở rộng cơ hội học."
+      - "Explanation: không bị giới hạn thời gian, địa điểm."
+      - "Mechanism: người đi làm vẫn theo học được."
+      - "Example: một người làm ca đêm."
+      - "Link-back: nối lại với lập trường."
+    collocations:
+      - phrase: widen access to education
+        meaning_vi: mở rộng cơ hội tiếp cận giáo dục
+        pattern: "widen access to + noun"
+        example: "Free online courses widen access to education in rural areas."
+      - phrase: gain a qualification
+        meaning_vi: đạt được bằng cấp/chứng chỉ
+        pattern: "gain + a/an + noun"
+        example: "She studied online to gain a qualification in accounting."
+      - phrase: a stable internet connection
+        meaning_vi: kết nối Internet ổn định
+        pattern: "a + adj + noun"
+        example: "Without a stable internet connection, live classes are difficult to follow."
+    sentence_patterns:
+      - function: condition
+        pattern: "As long as S + V ..., S + can + V ..."
+        example: "As long as students have a stable internet connection, they can study from home."
+      - function: example
+        pattern: "For instance, S + V ..."
+        example: "For instance, a nurse working night shifts can watch recorded lectures during the day."
+    grammar_ids: [grammar_sva_001]
+    questions:
+      - "Online courses are becoming more popular than classroom courses. Do the advantages of this outweigh the disadvantages?"
+    confidence: medium
+  - id: tech_screen_time_children
+    claim: "Excessive screen time can harm children's development."
+    explanation: "Thời gian trước màn hình lấy mất thời gian vận động, ngủ và nói chuyện trực tiếp."
+    mechanism: "Hours spent on devices replace physical play and face-to-face conversation."
+    consequence: "Children may become less active and find it harder to concentrate."
+    example: "A child who watches videos before bed often falls asleep later and feels tired at school."
+    limitation: "Educational apps used for a limited time can support learning."
+    counterargument: "Banning devices completely may leave children unprepared for a digital world."
+    essay_types: [problem_solution, opinion, two_part]
+    planning_frame:
+      - "Topic sentence: nêu vấn đề."
+      - "Explanation: thời gian màn hình thay thế hoạt động nào."
+      - "Mechanism: ảnh hưởng tới vận động, giấc ngủ, sự tập trung."
+      - "Example: thói quen xem video trước khi ngủ."
+      - "Link-back: dẫn sang giải pháp hoặc lập trường."
+    collocations:
+      - phrase: limit screen time
+        meaning_vi: giới hạn thời gian dùng thiết bị
+        pattern: "limit + noun"
+        example: "Parents can limit screen time on school nights."
+      - phrase: face-to-face interaction
+        meaning_vi: giao tiếp trực tiếp
+        pattern: "adj + noun"
+        example: "Young children learn language mainly through face-to-face interaction."
+      - phrase: have difficulty concentrating
+        meaning_vi: khó tập trung
+        pattern: "have difficulty + V-ing"
+        example: "Students who sleep badly often have difficulty concentrating in class."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "S + V ..., which + V ..."
+        example: "Many children use phones late at night, which reduces the time they sleep."
+      - function: solution
+        pattern: "One way to + V ... is to + V ..."
+        example: "One way to reduce screen time is to keep devices out of bedrooms."
+    grammar_ids: [grammar_sva_001]
+    questions:
+      - "Children today spend too much time on electronic devices. What problems does this cause, and what can be done about it?"
+    confidence: medium
+  - id: tech_social_media_relationships
+    claim: "Social media helps people stay connected over long distances."
+    explanation: "Mạng xã hội giúp duy trì liên lạc với người thân, bạn bè ở xa với chi phí gần như bằng không."
+    mechanism: "Messages, photos and video calls can be shared instantly and cheaply."
+    consequence: "Families separated by work or study can stay close."
+    example: "A worker abroad can join a family dinner at home through a video call."
+    limitation: "Online contact can replace, rather than add to, meeting friends in person."
+    counterargument: "Heavy users sometimes report feeling more lonely, not less."
+    essay_types: [adv_disadv, opinion, discussion]
+    planning_frame:
+      - "Topic sentence: mạng xã hội giúp giữ liên lạc."
+      - "Explanation: chi phí thấp, tức thời."
+      - "Mechanism: tin nhắn, ảnh, gọi video."
+      - "Example: người làm việc ở nước ngoài."
+      - "Link-back: nối lại với lập trường."
+    collocations:
+      - phrase: keep in touch with
+        meaning_vi: giữ liên lạc với
+        pattern: "keep in touch with + noun"
+        example: "Social media makes it easy to keep in touch with old classmates."
+      - phrase: make a video call
+        meaning_vi: gọi video
+        pattern: "make + a + noun"
+        example: "Many grandparents have learned to make a video call to see their grandchildren."
+      - phrase: feel isolated
+        meaning_vi: cảm thấy bị cô lập
+        pattern: "feel + adj"
+        example: "Some teenagers feel isolated even though they have hundreds of online friends."
+    sentence_patterns:
+      - function: purpose
+        pattern: "S + V ... so that S + can + V ..."
+        example: "Many families use messaging apps so that they can share news every day."
+      - function: contrast
+        pattern: "S + V ...; however, S + V ..."
+        example: "Social media connects people; however, it cannot fully replace meeting in person."
+    grammar_ids: [grammar_pp_ps_001]
+    questions:
+      - "Some people say that social media has made people less sociable. To what extent do you agree or disagree?"
+    confidence: medium
+  - id: tech_personal_data_privacy
+    claim: "The collection of personal data by technology companies threatens privacy."
+    explanation: "Ứng dụng thu thập nhiều thông tin cá nhân hơn người dùng biết, và dữ liệu đó có thể bị lộ hoặc bị lạm dụng."
+    mechanism: "Apps record users' location, searches and purchases, often without their full understanding."
+    consequence: "This information may be sold, leaked or used to influence what people buy."
+    example: "A shopping app may track where users go and show them advertisements based on their movements."
+    limitation: "Some data collection makes services more convenient, such as map apps that predict traffic."
+    counterargument: "Stricter laws can give users more control over how their data is used."
+    essay_types: [problem_solution, opinion, discussion]
+    planning_frame:
+      - "Topic sentence: thu thập dữ liệu đe dọa quyền riêng tư."
+      - "Explanation: người dùng không biết hết điều mình chia sẻ."
+      - "Mechanism: ghi lại vị trí, tìm kiếm, mua sắm."
+      - "Example: ứng dụng mua sắm theo dõi vị trí."
+      - "Link-back: dẫn sang giải pháp hoặc lập trường."
+    collocations:
+      - phrase: collect personal data
+        meaning_vi: thu thập dữ liệu cá nhân
+        pattern: "collect + adj + noun"
+        example: "Many free apps collect personal data in exchange for their services."
+      - phrase: protect people's privacy
+        meaning_vi: bảo vệ quyền riêng tư của mọi người
+        pattern: "protect + possessive + noun"
+        example: "Governments should pass laws to protect people's privacy online."
+      - phrase: a data breach
+        meaning_vi: một vụ rò rỉ dữ liệu
+        pattern: "a + noun + noun"
+        example: "After a data breach, millions of customers had to change their passwords."
+    sentence_patterns:
+      - function: solution
+        pattern: "Governments should + V ... to + V ..."
+        example: "Governments should require companies to explain clearly what data they collect."
+      - function: example
+        pattern: "S + V ..., such as + noun ..."
+        example: "Apps often collect sensitive information, such as users' location."
+    grammar_ids: [grammar_sva_001]
+    questions:
+      - "Technology companies collect large amounts of information about their users. What problems does this cause, and how can they be solved?"
+    confidence: medium

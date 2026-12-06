@@ -1,0 +1,216 @@
+id: topic_education
+title: Education
+title_vi: Giáo dục
+order: 1
+review_status: published
+content_version: 1
+last_verified_at: 2026-12-06
+reviewer_note: "AI duyệt tự động ngày 2026-12-06 theo yêu cầu người học: đủ 5 cụm ý, mỗi cụm có chuỗi lập luận, collocation có ví dụ. Collocation là cụm phổ biến nhưng chưa đối chiếu từng mục với từ điển."
+sources:
+  - id: cam_dict
+    publisher: Cambridge Dictionary
+    title: Cambridge Dictionary (tra nghĩa và ví dụ collocation)
+    url: https://dictionary.cambridge.org/
+    variety: en-GB
+    retrieved_at: 2026-12-06
+core_concepts:
+  - term: rote learning
+    meaning_vi: "Học thuộc lòng bằng cách lặp lại, ít chú ý tới hiểu bản chất."
+  - term: vocational training
+    meaning_vi: "Đào tạo nghề, dạy kỹ năng cho một công việc cụ thể."
+clusters:
+  - id: edu_practical_skills
+    claim: "Schools should teach practical life skills as well as academic subjects."
+    explanation: "Nhiều người tốt nghiệp vẫn lúng túng với việc quản lý tiền hay nấu ăn."
+    mechanism: "Lessons on budgeting or cooking give students experience before they live independently."
+    consequence: "Young adults may make fewer costly mistakes, such as falling into debt."
+    example: "A student who has practised making a monthly budget is less likely to overspend on a credit card."
+    limitation: "The school timetable is limited, so new subjects may reduce time for core subjects."
+    counterargument: "Some argue that families, not schools, should teach these skills."
+    essay_types: [opinion, discussion]
+    planning_frame:
+      - "Topic sentence: nêu lập trường về kỹ năng sống."
+      - "Explanation: thiếu kỹ năng gây khó khăn gì."
+      - "Mechanism: học trước khi sống tự lập."
+      - "Example: lập ngân sách hằng tháng."
+      - "Link-back: trả lời câu hỏi của đề."
+    collocations:
+      - phrase: manage money
+        meaning_vi: quản lý tiền bạc
+        pattern: "manage + noun"
+        example: "Many teenagers do not know how to manage money."
+      - phrase: live independently
+        meaning_vi: sống tự lập
+        pattern: "verb + adverb"
+        example: "Students who live independently must cook and clean for themselves."
+      - phrase: fall into debt
+        meaning_vi: rơi vào nợ nần
+        pattern: "fall into + noun"
+        example: "Without basic financial skills, young people can easily fall into debt."
+    sentence_patterns:
+      - function: opinion
+        pattern: "I believe that S + should + V ..."
+        example: "I believe that schools should teach students how to manage money."
+      - function: contrast
+        pattern: "While S + V ..., S + V ..."
+        example: "While academic subjects are important, practical skills are needed in daily life."
+    grammar_ids: [grammar_sva_001, grammar_pp_ps_001]
+    questions:
+      - "Some people think schools should teach practical skills such as managing money, while others think schools should focus on academic subjects. Discuss both views and give your opinion."
+    confidence: medium
+  - id: edu_university_cost
+    claim: "Free university education can reduce inequality."
+    explanation: "Học phí cao làm sinh viên nghèo không dám vào đại học dù đủ năng lực."
+    mechanism: "When tuition fees are removed, ability rather than family income decides who studies."
+    consequence: "More talented students from poor families may enter well-paid professions."
+    example: "A gifted student whose parents are farmers could study medicine without taking a large loan."
+    limitation: "Taxpayers must fund the cost, and quality may fall if universities are underfunded."
+    counterargument: "Graduates earn more later, so some argue they should contribute to the cost."
+    essay_types: [opinion, discussion, adv_disadv]
+    planning_frame:
+      - "Topic sentence: miễn học phí giảm bất bình đẳng."
+      - "Explanation: học phí là rào cản."
+      - "Mechanism: năng lực, không phải thu nhập, quyết định."
+      - "Example: sinh viên giỏi từ gia đình nông dân."
+      - "Link-back: nối lại với lập trường."
+    collocations:
+      - phrase: tuition fees
+        meaning_vi: học phí
+        pattern: "noun + noun"
+        example: "Tuition fees have risen in many countries."
+      - phrase: reduce inequality
+        meaning_vi: giảm bất bình đẳng
+        pattern: "reduce + noun"
+        example: "Free education is one way to reduce inequality."
+      - phrase: take out a loan
+        meaning_vi: vay tiền
+        pattern: "take out + a/an + noun"
+        example: "Many students take out a loan to pay for their studies."
+    sentence_patterns:
+      - function: condition
+        pattern: "If S + V (present), S + will/may + V ..."
+        example: "If university is free, more students from poor families may apply."
+      - function: concession
+        pattern: "Admittedly, S + V ... However, S + V ..."
+        example: "Admittedly, free education is expensive for the state. However, it benefits society in the long term."
+    grammar_ids: [grammar_sva_001]
+    questions:
+      - "University education should be free for everyone. To what extent do you agree or disagree?"
+    confidence: medium
+  - id: edu_rote_learning
+    claim: "Relying on rote learning limits students' ability to apply knowledge."
+    explanation: "Học thuộc giúp nhớ nhanh nhưng không giúp dùng kiến thức trong tình huống mới."
+    mechanism: "Students repeat facts without understanding how they connect, so they cannot transfer them to new problems."
+    consequence: "Graduates may struggle with tasks that require problem-solving."
+    example: "A student who memorised grammar rules may still make errors when writing freely."
+    limitation: "Some basic knowledge, such as multiplication tables, is useful to memorise."
+    counterargument: "Memorisation can be a first step before deeper understanding."
+    essay_types: [opinion, discussion]
+    planning_frame:
+      - "Topic sentence: học thuộc hạn chế khả năng vận dụng."
+      - "Explanation: nhớ nhưng không hiểu liên hệ."
+      - "Mechanism: không chuyển được sang vấn đề mới."
+      - "Example: thuộc luật ngữ pháp nhưng viết vẫn sai."
+      - "Link-back: trả lời câu hỏi của đề."
+    collocations:
+      - phrase: apply knowledge
+        meaning_vi: vận dụng kiến thức
+        pattern: "apply + noun"
+        example: "Good teachers ask students to apply knowledge to real problems."
+      - phrase: develop problem-solving skills
+        meaning_vi: phát triển kỹ năng giải quyết vấn đề
+        pattern: "develop + adj + noun"
+        example: "Group projects help students develop problem-solving skills."
+      - phrase: memorise facts
+        meaning_vi: học thuộc dữ kiện
+        pattern: "memorise + noun"
+        example: "Exams that reward students who memorise facts encourage rote learning."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "As a result, S + V ..."
+        example: "As a result, students may struggle to use what they have learned."
+      - function: contrast
+        pattern: "S + V ..., whereas S + V ..."
+        example: "Rote learning helps students pass tests, whereas deeper learning helps them solve new problems."
+    grammar_ids: [grammar_pp_ps_001]
+    questions:
+      - "In some countries, students are expected to memorise a lot of information. Is this a positive or negative development?"
+    confidence: medium
+  - id: edu_study_abroad
+    claim: "Studying abroad helps young people become more independent."
+    explanation: "Sống xa gia đình buộc sinh viên tự lo mọi việc, từ tài chính đến giải quyết vấn đề hằng ngày."
+    mechanism: "Without parents nearby, students must manage money, housing and daily problems on their own."
+    consequence: "They often return with stronger problem-solving skills and more confidence."
+    example: "A student who rents a flat in another country has to deal with landlords, bills and paperwork in a foreign language."
+    limitation: "The cost is too high for most families, so the benefit is limited to a small group."
+    counterargument: "Similar independence can be gained by studying in another city in one's own country."
+    essay_types: [adv_disadv, opinion, discussion]
+    planning_frame:
+      - "Topic sentence: du học giúp người trẻ tự lập hơn."
+      - "Explanation: không có gia đình bên cạnh."
+      - "Mechanism: phải tự quản lý tiền, chỗ ở, giấy tờ."
+      - "Example: thuê nhà và xử lý hóa đơn bằng ngoại ngữ."
+      - "Link-back: nối lại với lập trường."
+    collocations:
+      - phrase: study abroad
+        meaning_vi: du học
+        pattern: "study + adverb"
+        example: "More Vietnamese students now choose to study abroad after high school."
+      - phrase: broaden their horizons
+        meaning_vi: mở rộng tầm nhìn, hiểu biết
+        pattern: "broaden + possessive + horizons"
+        example: "Living in another culture can broaden their horizons in ways a classroom cannot."
+      - phrase: experience culture shock
+        meaning_vi: bị sốc văn hóa
+        pattern: "experience + noun"
+        example: "Many international students experience culture shock during their first months."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "Because S + V ..., S + have to + V ..."
+        example: "Because their parents are far away, students have to solve everyday problems themselves."
+      - function: concession
+        pattern: "While S + V ..., S + V ..."
+        example: "While studying abroad is expensive, it offers experiences that are hard to find at home."
+    grammar_ids: [grammar_pp_ps_001]
+    questions:
+      - "More and more students choose to study abroad. Do the advantages of this outweigh the disadvantages?"
+    confidence: medium
+  - id: edu_teacher_role
+    claim: "Teachers remain essential even when technology is widely used in schools."
+    explanation: "Máy tính truyền đạt được kiến thức, nhưng việc tạo động lực và hướng dẫn từng học sinh vẫn cần con người."
+    mechanism: "Teachers notice when a student is confused or losing interest and change their explanation."
+    consequence: "Students receive personal support that keeps them motivated."
+    example: "A teacher may see that a quiet student is struggling and spend a few minutes explaining the task again."
+    limitation: "In large classes, teachers have little time for each student."
+    counterargument: "Adaptive software can adjust the level of exercises to each learner automatically."
+    essay_types: [opinion, discussion, two_part]
+    planning_frame:
+      - "Topic sentence: giáo viên vẫn không thể thay thế."
+      - "Explanation: tạo động lực và hướng dẫn cá nhân."
+      - "Mechanism: nhận ra học sinh đang bối rối và điều chỉnh."
+      - "Example: một học sinh ít nói đang gặp khó."
+      - "Link-back: nối lại câu hỏi của đề."
+    collocations:
+      - phrase: give individual attention
+        meaning_vi: quan tâm riêng tới từng người
+        pattern: "give + adj + noun"
+        example: "In small classes, teachers can give individual attention to every child."
+      - phrase: motivate students
+        meaning_vi: tạo động lực cho học sinh
+        pattern: "motivate + noun"
+        example: "Good teachers know how to motivate students who have lost interest."
+      - phrase: replace teachers
+        meaning_vi: thay thế giáo viên
+        pattern: "replace + noun"
+        example: "Some people believe computers will replace teachers in the future."
+    sentence_patterns:
+      - function: contrast
+        pattern: "S + can + V ..., but S + cannot + V ..."
+        example: "Computers can deliver information, but they cannot inspire a student who has given up."
+      - function: opinion
+        pattern: "In my view, S + V ..."
+        example: "In my view, technology should support teachers rather than replace them."
+    grammar_ids: [grammar_sva_001]
+    questions:
+      - "Some people think that computers will eventually replace teachers in the classroom. To what extent do you agree or disagree?"
+    confidence: medium

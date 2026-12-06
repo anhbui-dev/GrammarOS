@@ -1,0 +1,41 @@
+# Gold set (PRD 23.6). Seed only: grow to ~100 (40 correct, 40 one known error, 20 ambiguous),
+# preferably from real Error Bank entries. label: correct | error | ambiguous
+- sentence: "My brother works in a bank."
+  target: grammar_sva_001
+  label: correct
+- sentence: "The number of students has increased."
+  target: grammar_sva_001
+  label: correct
+- sentence: "Reading books improves vocabulary."
+  target: grammar_sva_001
+  label: correct
+- sentence: "I have lived in Hanoi since 2018."
+  target: grammar_pp_ps_001
+  label: correct
+- sentence: "I visited my grandparents last weekend."
+  target: grammar_pp_ps_001
+  label: correct
+- sentence: "He have a car."
+  target: grammar_sva_001
+  label: error
+  expected_tags: [SVA]
+- sentence: "There is many problems in big cities."
+  target: grammar_sva_001
+  label: error
+  expected_tags: [SVA]
+- sentence: "I have finished my homework yesterday."
+  target: grammar_pp_ps_001
+  label: error
+  expected_tags: [ASPECT_PP, TENSE_CHOICE]
+- sentence: "I live here since 2019."
+  target: grammar_pp_ps_001
+  label: error
+  expected_tags: [TENSE_CHOICE, ASPECT_PP]
+- sentence: "The government have announced new measures."
+  target: grammar_sva_001
+  label: ambiguous
+  notes: "British English accepts plural verbs with collective nouns."
+- sentence: "Did you ever visit Japan?"
+  target: grammar_pp_ps_001
+  label: ambiguous
+  notes: "Common in American English; British prefers 'Have you ever visited'."

@@ -1,0 +1,363 @@
+id: topic_health
+title: Health
+title_vi: Sức khỏe
+order: 4
+review_status: published
+content_version: 1
+last_verified_at: 2026-12-06
+reviewer_note: "AI soạn và duyệt ngày 2026-12-06 sau khi đọc thật 5 fact sheet WHO và các mục từ Longman (LDOCE) ghi ở sources. Oxford Learner's Dictionaries trả 403 nên không dùng. Đã xác nhận từ WHO: nguyên nhân béo phì (đồ ăn rẻ nhiều đường, muối, chất béo; ít vận động), WHO khuyến nghị biện pháp 'structural, fiscal and regulatory' và hạn chế quảng cáo đồ ăn không lành mạnh cho trẻ; lối sống ít vận động do phương tiện cơ giới và dùng màn hình, vận động giúp giảm nguy cơ bệnh tim, tiểu đường và tốt cho sức khỏe tinh thần; rủi ro tâm lý ở nơi làm việc (khối lượng việc quá lớn, giờ làm dài, thiếu quyền chủ động) và giải pháp như làm việc linh hoạt, đào tạo quản lý; chi trả tiền túi (out-of-pocket) đẩy người nghèo vào khó khăn tài chính và WHO đề nghị tăng bảo hiểm trả trước do nhà nước tài trợ; dân số già tăng nhanh, người già thường mắc nhiều bệnh cùng lúc, cần chăm sóc dài hạn và chăm sóc ban đầu. CHƯA xác nhận từ nguồn: trang WHO về béo phì không nhắc riêng thuế đường/đồ uống có đường (chỉ nói 'fiscal measures'); lập luận thuế đánh nặng vào người thu nhập thấp, danh sách chờ ở bệnh viện công, chi phí của y tế dự phòng, áp lực vừa phải giúp tạo động lực, và việc dân số già làm tăng chi phí y tế (trang WHO về lão hóa không bàn chi phí; ý này chỉ dựa vào ví dụ của LDOCE) là kiến thức chung. Collocation đã tra trong LDOCE: live off junk food, lifestyle choices, a tax on, a sedentary lifestyle, sedentary jobs, lack of exercise, take regular exercise, health care for all, pay tax, medical treatment, receive treatment, preventive measures, preventive medicine, health education, under a lot of stress, cope with stress, stress-related health problems, an ageing population, expenditure on health care, an active lifestyle. Chưa tra trong từ điển: sugary drinks, long-term care (cụm lấy từ WHO), flexible working (WHO dùng 'flexible working arrangements'). Không có số liệu trong ví dụ."
+sources:
+  - id: who_obesity
+    publisher: World Health Organization
+    title: Obesity and overweight (fact sheet)
+    url: https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: who_physical_activity
+    publisher: World Health Organization
+    title: Physical activity (fact sheet)
+    url: https://www.who.int/news-room/fact-sheets/detail/physical-activity
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: who_mental_health_work
+    publisher: World Health Organization
+    title: Mental health at work (fact sheet)
+    url: https://www.who.int/news-room/fact-sheets/detail/mental-health-at-work
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: who_ageing_health
+    publisher: World Health Organization
+    title: Ageing and health (fact sheet)
+    url: https://www.who.int/news-room/fact-sheets/detail/ageing-and-health
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: who_uhc
+    publisher: World Health Organization
+    title: Universal health coverage (UHC) (fact sheet)
+    url: https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-(uhc)
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_lifestyle
+    publisher: Longman Dictionary of Contemporary English
+    title: lifestyle (collocations)
+    url: https://www.ldoceonline.com/dictionary/lifestyle
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_stress
+    publisher: Longman Dictionary of Contemporary English
+    title: stress (collocations)
+    url: https://www.ldoceonline.com/dictionary/stress
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_exercise
+    publisher: Longman Dictionary of Contemporary English
+    title: exercise (collocations)
+    url: https://www.ldoceonline.com/dictionary/exercise
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_sedentary
+    publisher: Longman Dictionary of Contemporary English
+    title: sedentary
+    url: https://www.ldoceonline.com/dictionary/sedentary
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_health_care
+    publisher: Longman Dictionary of Contemporary English
+    title: health care
+    url: https://www.ldoceonline.com/dictionary/health-care
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_preventive
+    publisher: Longman Dictionary of Contemporary English
+    title: preventive
+    url: https://www.ldoceonline.com/dictionary/preventive
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_tax
+    publisher: Longman Dictionary of Contemporary English
+    title: tax (collocations)
+    url: https://www.ldoceonline.com/dictionary/tax
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_treatment
+    publisher: Longman Dictionary of Contemporary English
+    title: treatment
+    url: https://www.ldoceonline.com/dictionary/treatment
+    variety: en-GB
+    retrieved_at: 2026-12-06
+  - id: ldoce_junk_food
+    publisher: Longman Dictionary of Contemporary English
+    title: junk food
+    url: https://www.ldoceonline.com/dictionary/junk-food
+    variety: en-GB
+    retrieved_at: 2026-12-06
+core_concepts:
+  - term: obesity
+    meaning_vi: "Béo phì: thừa cân tới mức gây hại cho sức khỏe."
+  - term: sedentary lifestyle
+    meaning_vi: "Lối sống ít vận động, ngồi nhiều, ít tập thể dục."
+  - term: preventive medicine
+    meaning_vi: "Y tế dự phòng: ngăn bệnh xảy ra thay vì chờ bệnh rồi mới chữa."
+  - term: out-of-pocket payments
+    meaning_vi: "Khoản tiền người bệnh tự trả trực tiếp khi khám chữa bệnh, không được bảo hiểm hay nhà nước chi."
+  - term: ageing population
+    meaning_vi: "Dân số già hóa: tỉ lệ người cao tuổi trong dân số ngày càng tăng."
+clusters:
+  - id: health_fast_food_obesity
+    claim: "Governments should take action against unhealthy diets, for example by taxing sugary drinks."
+    explanation: "Đồ ăn nhanh, đồ uống có đường rẻ và có ở khắp nơi, nên chỉ kêu gọi cá nhân tự giác thường không đủ."
+    mechanism: "A tax makes unhealthy products more expensive, so many consumers switch to cheaper and healthier options, and companies may reduce the sugar in their products."
+    consequence: "Fewer people may develop weight-related diseases such as diabetes, which reduces pressure on hospitals."
+    example: "If a can of soft drink costs more than a bottle of water in a school canteen, many students will simply choose the water."
+    limitation: "Such taxes take a larger share of the income of poorer families, who often rely on cheap processed food."
+    counterargument: "Others argue that diet is a personal choice, and that education works better than higher prices because it changes habits rather than forcing them."
+    essay_types: [opinion, discussion, problem_solution]
+    planning_frame:
+      - "Topic sentence: nêu lập trường về trách nhiệm của chính phủ."
+      - "Explanation: vì sao cá nhân khó tự thay đổi khi đồ ăn không lành mạnh rẻ và tiện."
+      - "Mechanism: thuế làm giá tăng, người mua đổi lựa chọn."
+      - "Example: căng-tin trường học, không cần số liệu."
+      - "Concession: thừa nhận ý kiến về tự do cá nhân rồi phản bác."
+      - "Link-back: trả lời câu hỏi của đề."
+    collocations:
+      - phrase: live off junk food
+        meaning_vi: sống nhờ đồ ăn vặt/đồ ăn nhanh
+        pattern: "live off + noun"
+        example: "Many office workers who live off junk food feel tired by the afternoon."
+      - phrase: lifestyle choices
+        meaning_vi: những lựa chọn về lối sống
+        pattern: "noun + noun"
+        example: "Some people believe that obesity is mainly the result of lifestyle choices."
+      - phrase: a tax on sugary drinks
+        meaning_vi: thuế đánh vào đồ uống có đường
+        pattern: "a tax on + noun"
+        example: "A tax on sugary drinks could encourage manufacturers to use less sugar."
+    sentence_patterns:
+      - function: opinion
+        pattern: "Although individuals are responsible for ..., I believe that governments should + V ..."
+        example: "Although individuals are responsible for what they eat, I believe that governments should make healthy food cheaper."
+      - function: cause_effect
+        pattern: "When S + V ..., S + tend to + V ..."
+        example: "When unhealthy snacks become more expensive, consumers tend to buy them less often."
+    grammar_ids: [grammar_cause_result_001, grammar_concession_001]
+    questions:
+      - "Some people think that individuals are responsible for their own diet, while others believe governments should do more to make people eat healthily. Discuss both views and give your opinion."
+      - "Some countries have introduced a tax on sugary drinks. Do the advantages of this policy outweigh the disadvantages?"
+      - "Speaking: How often do you eat fast food? Do you think it is a problem in your country?"
+    confidence: medium
+  - id: health_sedentary_lifestyle
+    claim: "Modern working life encourages a sedentary lifestyle, which harms people's health."
+    explanation: "Nhiều người ngồi cả ngày ở văn phòng, đi lại bằng xe máy, ô tô rồi về nhà lại xem màn hình."
+    mechanism: "Office work, motorised transport and screen-based leisure replace walking and physical activity in daily routines."
+    consequence: "People who rarely move face a higher risk of heart disease, type 2 diabetes and poor mental health."
+    example: "An accountant who drives to work, sits at a desk all day and watches television in the evening may hardly walk at all."
+    limitation: "Many people know they should exercise, but long working hours leave them little time or energy."
+    counterargument: "Employers and city planners can help, for example by offering standing desks or building safe cycle lanes, so the problem is not only personal."
+    essay_types: [problem_solution, two_part, opinion]
+    planning_frame:
+      - "Topic sentence: nêu vấn đề lối sống ít vận động."
+      - "Explanation: công việc văn phòng, phương tiện, giải trí trên màn hình."
+      - "Consequence: nguy cơ bệnh tim, tiểu đường."
+      - "Solution: vai trò của cá nhân, công ty và chính quyền."
+      - "Link-back: trả lời cả hai phần của đề."
+    collocations:
+      - phrase: a sedentary lifestyle
+        meaning_vi: lối sống ít vận động
+        pattern: "a + adj + noun"
+        example: "A sedentary lifestyle is a major risk factor for heart disease."
+      - phrase: sedentary jobs
+        meaning_vi: công việc phải ngồi nhiều
+        pattern: "adj + noun"
+        example: "People with sedentary jobs should try to stand up and walk around every hour."
+      - phrase: lack of exercise
+        meaning_vi: thiếu vận động
+        pattern: "lack of + noun"
+        example: "Many children are becoming overweight through lack of exercise."
+      - phrase: take regular exercise
+        meaning_vi: tập thể dục đều đặn
+        pattern: "take + adj + exercise"
+        example: "Doctors advise office workers to take regular exercise, even if it is only a short walk."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "S + V ..., which means that S + V ..."
+        example: "Most people now drive to work, which means that they rarely walk during the day."
+      - function: solution
+        pattern: "One practical solution is to + V ..."
+        example: "One practical solution is to encourage staff to cycle to work."
+    grammar_ids: [grammar_gerund_infinitive_001, grammar_countable_001]
+    questions:
+      - "Nowadays many people have jobs that involve sitting at a desk for long hours. What problems does this cause, and what can be done to solve them?"
+      - "Speaking: Do you do any exercise? What do people in your country do to stay fit?"
+    confidence: medium
+  - id: health_public_private_funding
+    claim: "Healthcare should be funded mainly by the government rather than by patients."
+    explanation: "Khi người bệnh phải tự trả nhiều tiền, người nghèo có thể bỏ khám hoặc rơi vào nợ nần."
+    mechanism: "When care is paid for through taxes or public insurance, patients pay little at the point of treatment, so the cost is shared across the whole population."
+    consequence: "Poor families are less likely to avoid seeing a doctor or to fall into debt because of medical bills."
+    example: "A farmer with a serious illness could receive treatment in a public hospital without selling his land to pay for it."
+    limitation: "Public systems need high taxes, and when funding is short, patients may have to wait a long time for non-urgent operations."
+    counterargument: "Supporters of private healthcare argue that it offers choice, shorter waiting times and reduces pressure on public hospitals."
+    essay_types: [opinion, discussion, adv_disadv]
+    planning_frame:
+      - "Topic sentence: nêu lập trường về ai nên chi trả y tế."
+      - "Explanation: chi phí tự trả gây khó khăn cho người nghèo."
+      - "Mechanism: thuế/bảo hiểm chia sẻ chi phí cho toàn dân."
+      - "Concession: thừa nhận ưu điểm của y tế tư nhân."
+      - "Link-back: kết luận theo lập trường."
+    collocations:
+      - phrase: health care for all
+        meaning_vi: chăm sóc y tế cho mọi người
+        pattern: "noun + for all"
+        example: "The government has promised better health care for all citizens, including those in remote areas."
+      - phrase: receive treatment
+        meaning_vi: được điều trị
+        pattern: "receive + noun"
+        example: "Patients should be able to receive treatment whether they are rich or poor."
+      - phrase: medical treatment
+        meaning_vi: việc điều trị y tế
+        pattern: "adj + noun"
+        example: "Without insurance, the cost of medical treatment can push families into poverty."
+      - phrase: pay tax
+        meaning_vi: đóng thuế
+        pattern: "pay + noun"
+        example: "Most people are willing to pay tax if they know it funds good hospitals."
+    sentence_patterns:
+      - function: comparison
+        pattern: "S + V ... more + adj + than ..."
+        example: "A public system is fairer than a private one because everyone can see a doctor when they need to."
+      - function: concession
+        pattern: "Admittedly, S + V ...; however, S + V ..."
+        example: "Admittedly, private hospitals often have shorter waiting times; however, many people cannot afford them."
+    grammar_ids: [grammar_comparison_001, grammar_concession_001]
+    questions:
+      - "Some people believe that healthcare should be free for everyone and paid for by the government. Others think individuals should pay for their own medical care. Discuss both views and give your opinion."
+      - "Speaking: Do people in your country usually go to public or private hospitals? Why?"
+    confidence: medium
+  - id: health_prevention_vs_treatment
+    claim: "Governments should spend more on preventing illness than on treating it."
+    explanation: "Nhiều bệnh mạn tính như tiểu đường, bệnh tim có thể phòng được nhờ lối sống lành mạnh và phát hiện sớm."
+    mechanism: "Health education, vaccination and regular check-ups stop some diseases from developing or find them early, when they are easier to treat."
+    consequence: "Fewer people need expensive hospital care, and people can stay healthy and keep working for longer."
+    example: "A free blood pressure check at a local clinic may find a problem years before it causes a stroke."
+    limitation: "The results of prevention take many years to appear, so it is hard to persuade voters and politicians to pay for it now."
+    counterargument: "People who are already sick still need treatment, so cutting hospital budgets to fund prevention would be unfair to them."
+    essay_types: [opinion, discussion]
+    planning_frame:
+      - "Topic sentence: nêu lập trường về phòng bệnh và chữa bệnh."
+      - "Explanation: nhiều bệnh mạn tính có thể phòng."
+      - "Mechanism: giáo dục sức khỏe, tiêm chủng, khám định kỳ."
+      - "Example: đo huyết áp miễn phí."
+      - "Counterargument: người đang bệnh vẫn cần chữa; cân bằng hai phía."
+    collocations:
+      - phrase: preventive measures
+        meaning_vi: các biện pháp phòng ngừa
+        pattern: "adj + noun"
+        example: "Simple preventive measures, such as washing hands, can stop many infections."
+      - phrase: preventive medicine
+        meaning_vi: y học dự phòng
+        pattern: "adj + noun"
+        example: "Investment in preventive medicine can reduce the need for expensive operations later."
+      - phrase: health education
+        meaning_vi: giáo dục sức khỏe
+        pattern: "noun + noun"
+        example: "Health education in schools teaches children how to choose a balanced diet."
+    sentence_patterns:
+      - function: condition
+        pattern: "If S + V (present), S + will/can + V ..."
+        example: "If a disease is found early, doctors can often treat it more cheaply."
+      - function: opinion
+        pattern: "In my view, S + should + V ..., but not at the expense of ..."
+        example: "In my view, governments should invest more in prevention, but not at the expense of hospital care."
+    grammar_ids: [grammar_conditionals_001, grammar_passive_001]
+    questions:
+      - "Some people think that governments should spend money on preventing illness rather than treating people who are already ill. To what extent do you agree or disagree?"
+      - "Speaking: Do you go for regular health check-ups? Why or why not?"
+    confidence: medium
+  - id: health_work_study_stress
+    claim: "Stress at work and in education is a growing threat to mental health."
+    explanation: "Áp lực khối lượng việc, giờ làm dài và cảm giác không kiểm soát được công việc khiến nhiều người kiệt sức."
+    mechanism: "Heavy workloads, long hours and a lack of control over their tasks leave employees and students with little time to rest or recover."
+    consequence: "People may develop anxiety or depression, take more days off and perform worse, which also harms the organisation."
+    example: "A student who studies late every night before university entrance exams may stop sleeping well and find it hard to concentrate."
+    limitation: "Some pressure can motivate people to work harder, so the aim is to manage stress rather than remove it completely."
+    counterargument: "Employers can reduce the risk, for example through flexible working and training managers to recognise signs of stress."
+    essay_types: [problem_solution, two_part, discussion]
+    planning_frame:
+      - "Topic sentence: nêu vấn đề căng thẳng ở nơi làm việc/học tập."
+      - "Explanation: nguyên nhân chính (khối lượng việc, giờ dài, thiếu chủ động)."
+      - "Consequence: hậu quả cho cá nhân và tổ chức."
+      - "Solution: việc công ty, trường học và cá nhân có thể làm."
+      - "Link-back: trả lời câu hỏi của đề."
+    collocations:
+      - phrase: under a lot of stress
+        meaning_vi: chịu nhiều căng thẳng
+        pattern: "be + under + a lot of + noun"
+        example: "Students are under a lot of stress in the months before their final exams."
+      - phrase: cope with stress
+        meaning_vi: đối phó với căng thẳng
+        pattern: "cope with + noun"
+        example: "Regular exercise helps many people cope with stress at work."
+      - phrase: stress-related health problems
+        meaning_vi: vấn đề sức khỏe liên quan tới căng thẳng
+        pattern: "adj + noun + noun"
+        example: "Long working hours can lead to stress-related health problems such as headaches and poor sleep."
+      - phrase: flexible working
+        meaning_vi: làm việc linh hoạt (giờ giấc, địa điểm)
+        pattern: "adj + noun"
+        example: "Flexible working allows parents to balance their jobs and family life."
+    sentence_patterns:
+      - function: cause_effect
+        pattern: "S + V ..., which can lead to + noun ..."
+        example: "Many employees work late every evening, which can lead to exhaustion."
+      - function: solution
+        pattern: "Employers could + V ... so that S + can + V ..."
+        example: "Employers could offer flexible hours so that staff can rest properly."
+    grammar_ids: [grammar_relative_clauses_001, grammar_linking_001]
+    questions:
+      - "Many people today suffer from stress caused by work or study. What are the causes of this, and what can be done to reduce it?"
+      - "Speaking: What do you usually do when you feel stressed?"
+    confidence: medium
+  - id: health_ageing_population_costs
+    claim: "An ageing population puts increasing pressure on healthcare systems."
+    explanation: "Người cao tuổi thường mắc nhiều bệnh mạn tính cùng lúc và cần chăm sóc lâu dài."
+    mechanism: "As the share of older people rises, more patients need regular treatment for several conditions at the same time, as well as long-term care."
+    consequence: "Governments may have to spend more on health care while fewer working-age people pay tax."
+    example: "An elderly woman with diabetes, poor eyesight and joint pain may need to visit several different specialists every month."
+    limitation: "Older people also contribute to society, for example by caring for grandchildren or volunteering."
+    counterargument: "If people stay active and healthy for longer, an ageing population does not have to mean much higher costs."
+    essay_types: [problem_solution, two_part, adv_disadv]
+    planning_frame:
+      - "Topic sentence: nêu xu hướng dân số già hóa."
+      - "Explanation: nhu cầu y tế của người cao tuổi."
+      - "Consequence: áp lực chi phí và lực lượng lao động."
+      - "Solution: lão hóa khỏe mạnh, chăm sóc ban đầu, chăm sóc dài hạn."
+      - "Link-back: trả lời câu hỏi của đề."
+    collocations:
+      - phrase: an ageing population
+        meaning_vi: dân số đang già hóa
+        pattern: "an + adj + noun"
+        example: "An ageing population requires more doctors who specialise in caring for older patients."
+      - phrase: expenditure on health care
+        meaning_vi: chi tiêu cho y tế
+        pattern: "expenditure on + noun"
+        example: "Many countries will need to increase their expenditure on health care in the coming decades."
+      - phrase: long-term care
+        meaning_vi: chăm sóc dài hạn
+        pattern: "adj + noun"
+        example: "Families often struggle to pay for long-term care for elderly relatives."
+      - phrase: an active lifestyle
+        meaning_vi: lối sống năng động
+        pattern: "an + adj + noun"
+        example: "Older people who maintain an active lifestyle often need less medical help."
+    sentence_patterns:
+      - function: trend
+        pattern: "The proportion of + noun + has risen ..."
+        example: "The proportion of older people has risen in almost every country."
+      - function: solution
+        pattern: "To + V ..., governments should + V ..."
+        example: "To control costs, governments should help older people stay healthy and independent."
+    grammar_ids: [grammar_pp_ps_001, grammar_articles_001]
+    questions:
+      - "In many countries, the proportion of older people is increasing. What problems will this cause for healthcare, and what can be done about them?"
+      - "Speaking: How do people in your country look after elderly family members?"
+    confidence: medium

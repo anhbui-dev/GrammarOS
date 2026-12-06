@@ -1,0 +1,354 @@
+# Phương pháp làm bài theo dạng (Writing Studio). Guide chung (task1, letter, task2) + guide theo dạng;
+# app gộp guide chung với guide của dạng bài. Cấu trúc (structure) của dạng thay cho cấu trúc chung.
+review_status: published
+last_verified_at: 2026-12-06
+reviewer_note: "AI soạn và duyệt ngày 2026-12-06 theo yêu cầu người học. Thời gian, số từ, trọng số Task 2, overview, ba gạch đầu dòng của thư và giọng văn thư đối chiếu với ielts.org. Mẹo và cấu trúc đoạn là phương pháp phổ biến, không phải quy định chính thức."
+sources:
+  - id: ielts_academic_writing
+    publisher: IELTS (ielts.org)
+    title: "IELTS Academic: Writing test format"
+    url: https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing
+    retrieved_at: 2026-12-06
+  - id: ielts_gt_writing
+    publisher: IELTS (ielts.org)
+    title: "IELTS General Training: Writing test format"
+    url: https://ielts.org/take-a-test/test-types/ielts-general-training-test/ielts-general-training-format-writing
+    retrieved_at: 2026-12-06
+  - id: ielts_scoring
+    publisher: IELTS (ielts.org)
+    title: "IELTS scoring in detail"
+    url: https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail
+    retrieved_at: 2026-12-06
+
+guides:
+  # ---------------- Task 1 Academic: chung ----------------
+  - id: task1
+    title_vi: "Task 1 Academic: cách làm chung"
+    summary_vi: "Tóm tắt thông tin trong hình bằng lời của bạn: chọn đặc điểm chính, có đoạn tổng quan (overview) rõ ràng, so sánh khi cần. Ít nhất 150 từ, khoảng 20 phút. Không đưa ý kiến cá nhân, không giải thích nguyên nhân nếu hình không cho biết."
+    steps_vi:
+      - "Phút 0–3. Đọc đề và hình: hình nói về cái gì, đơn vị là gì (%, số người, triệu…), mốc thời gian nào (quá khứ, tương lai dự báo, hay không có thời gian)."
+      - "Phút 3–6. Tìm 2–3 đặc điểm chính: xu hướng lớn nhất, giá trị cao nhất/thấp nhất, thay đổi đáng chú ý, điểm giống/khác nổi bật. Đây là nội dung của overview."
+      - "Phút 6–8. Chia nhóm số liệu cho 2 đoạn thân bài (theo nhóm tăng/giảm, theo năm, theo hạng mục…)."
+      - "Phút 8–18. Viết: mở bài (diễn đạt lại đề) → overview → thân bài 1 → thân bài 2."
+      - "Phút 18–20. Soát lại: số liệu có đúng hình không, thì động từ đúng chưa, đơn vị đã ghi chưa."
+    structure:
+      - part: "Mở bài"
+        how_vi: "1 câu diễn đạt lại đề bằng từ của bạn (đổi từ, đổi cấu trúc). Không chép nguyên câu đề."
+        example: "The line graph compares how often people in three countries went to the cinema between 2000 and 2020."
+      - part: "Overview"
+        how_vi: "1–2 câu nêu bức tranh chung, KHÔNG có số liệu chi tiết. Overview rõ ràng là điều đề yêu cầu (\"selecting and reporting the main features\")."
+        example: "Overall, cinema attendance fell in all three countries by the end of the period, although Country B saw a steady rise before 2015."
+      - part: "Thân bài 1"
+        how_vi: "Nhóm số liệu thứ nhất, có số cụ thể và so sánh."
+      - part: "Thân bài 2"
+        how_vi: "Nhóm số liệu còn lại, có số cụ thể và so sánh."
+    language:
+      - use_vi: "Mở bài: diễn đạt lại"
+        phrases: ["The graph shows → The graph illustrates / compares / gives information about", "the number of → how many", "from 2000 to 2020 → between 2000 and 2020 / over a 20-year period"]
+      - use_vi: "Mở đầu overview"
+        phrases: ["Overall, ...", "In general, ...", "It is clear that ..."]
+      - use_vi: "Dẫn số liệu"
+        phrases: ["at 45%", "stood at / was", "accounted for 30%", "reached a peak of", "approximately / just over / just under"]
+    mistakes_vi:
+      - "Không có overview, hoặc overview đầy số liệu chi tiết."
+      - "Liệt kê mọi con số mà không chọn lọc hay so sánh."
+      - "Đưa ý kiến hoặc giải thích nguyên nhân (\"because people prefer streaming\") khi hình không nói."
+      - "Chép nguyên câu đề vào mở bài."
+      - "Viết dưới 150 từ: bài quá ngắn có thể không đủ bằng chứng ngôn ngữ để đạt band cao."
+      - "Viết gạch đầu dòng: bài phải là đoạn văn hoàn chỉnh."
+    tips_vi:
+      - "Overview viết sau khi đã nhìn toàn bộ hình, nhưng đặt ngay sau mở bài cho người chấm thấy sớm."
+      - "Không cần kết bài. Overview đã làm nhiệm vụ tóm tắt."
+      - "Dùng thì theo mốc thời gian của hình: quá khứ → quá khứ đơn; dự báo tương lai → is expected to / is predicted to."
+      - "Task 2 chiếm gấp đôi Task 1 trong điểm Writing, đừng dành quá 20 phút cho Task 1."
+
+  - id: line
+    title_vi: "Biểu đồ đường (line graph)"
+    summary_vi: "Mô tả sự thay đổi theo thời gian: xu hướng chung, điểm cao/thấp nhất, chỗ các đường cắt nhau."
+    structure:
+      - part: "Mở bài"
+        how_vi: "Diễn đạt lại đề: hình đo cái gì, ở đâu, giai đoạn nào."
+      - part: "Overview"
+        how_vi: "Xu hướng chung của từng đường (tăng/giảm/dao động) và đường nào cao nhất phần lớn giai đoạn."
+        example: "Overall, cinema visits declined in Countries A and C, while Country B rose until 2015 before falling."
+      - part: "Thân bài 1"
+        how_vi: "Nhóm các đường có xu hướng giống nhau, mô tả điểm đầu → biến động → điểm cuối."
+      - part: "Thân bài 2"
+        how_vi: "Đường hoặc nhóm còn lại; nhắc chỗ các đường cắt nhau (overtook)."
+    language:
+      - use_vi: "Xu hướng (động từ + trạng từ)"
+        phrases: ["rose steadily", "fell sharply", "fluctuated around", "remained stable at", "levelled off"]
+        example: "Visits in Country A fell steadily from 4 to 2.6 between 2000 and 2015."
+      - use_vi: "Xu hướng (danh từ)"
+        phrases: ["there was a sharp fall in", "a gradual increase in", "a peak of"]
+        example: "There was a sharp fall in all three countries after 2015."
+      - use_vi: "Vượt qua, cắt nhau"
+        phrases: ["overtook", "surpassed", "the figures for A and B were equal in"]
+        example: "Country B overtook Country A in around 2012."
+    tips_vi:
+      - "Không mô tả từng năm một; chỉ nêu điểm đầu, điểm cuối, đỉnh, đáy và chỗ đổi chiều."
+      - "Thay đổi cách diễn đạt: xen kẽ cấu trúc động từ + trạng từ và danh từ + tính từ."
+
+  - id: bar
+    title_vi: "Biểu đồ cột (bar chart)"
+    summary_vi: "So sánh giá trị giữa các hạng mục (và giữa các năm nếu có nhiều nhóm cột)."
+    structure:
+      - part: "Mở bài"
+        how_vi: "Diễn đạt lại đề: so sánh cái gì, giữa những nhóm nào, năm nào."
+      - part: "Overview"
+        how_vi: "Hạng mục lớn nhất/nhỏ nhất và thay đổi nổi bật nhất giữa các nhóm cột."
+        example: "Overall, motorbikes were the most common way to travel to work in 2005, but by 2025 cars had taken the lead."
+      - part: "Thân bài 1"
+        how_vi: "Các hạng mục tăng (hoặc nhóm lớn), có số liệu và so sánh."
+      - part: "Thân bài 2"
+        how_vi: "Các hạng mục giảm hoặc thay đổi ít."
+    language:
+      - use_vi: "So sánh"
+        phrases: ["the most popular", "twice as many as", "slightly higher than", "compared with", "whereas"]
+        example: "In 2005, 45% of workers travelled by motorbike, twice as many as those who drove a car."
+      - use_vi: "Thay đổi giữa hai năm"
+        phrases: ["rose from 22% to 35%", "dropped by 17 percentage points", "remained almost unchanged"]
+    tips_vi:
+      - "Nhóm hạng mục theo hướng thay đổi (tăng / giảm / gần như không đổi) thay vì đi lần lượt từng cột."
+      - "Với %, nói \"percentage points\" khi so sánh hai tỷ lệ."
+
+  - id: pie
+    title_vi: "Biểu đồ tròn (pie chart)"
+    summary_vi: "Mô tả tỷ lệ các phần trong một tổng và (nếu có nhiều biểu đồ) sự thay đổi tỷ lệ."
+    structure:
+      - part: "Mở bài"
+        how_vi: "Diễn đạt lại đề: tổng thể là gì, chia theo phần nào, năm nào."
+      - part: "Overview"
+        how_vi: "Phần lớn nhất ở mỗi biểu đồ và thay đổi lớn nhất giữa các biểu đồ."
+        example: "Overall, coal remained the largest source of electricity, but the share of solar and wind grew dramatically."
+      - part: "Thân bài 1"
+        how_vi: "Các phần lớn hoặc giảm."
+      - part: "Thân bài 2"
+        how_vi: "Các phần tăng hoặc nhỏ."
+    language:
+      - use_vi: "Tỷ lệ"
+        phrases: ["accounted for", "made up", "the largest share of", "almost half", "a quarter", "a small fraction"]
+        example: "Coal accounted for almost half of all electricity in 2010."
+      - use_vi: "Thay đổi tỷ lệ"
+        phrases: ["its share fell from 48% to 30%", "more than five times as large", "a slight decrease"]
+    tips_vi:
+      - "Đổi % sang phân số cho đa dạng: 25% = a quarter, 48% = almost half, 5% = one in twenty."
+      - "Hai biểu đồ ở hai năm: dùng quá khứ đơn (hoặc tương lai nếu là dự báo)."
+
+  - id: table
+    title_vi: "Bảng số liệu (table)"
+    summary_vi: "Bảng có nhiều số; việc chính là chọn lọc và so sánh, không chép lại bảng."
+    structure:
+      - part: "Mở bài"
+        how_vi: "Diễn đạt lại đề: bảng so sánh cái gì giữa những nhóm nào."
+      - part: "Overview"
+        how_vi: "Hạng mục lớn nhất chung và nhóm (hàng) cao/thấp nhất."
+        example: "Overall, rent was the biggest weekly expense in all three cities, and students in City Z spent the most on it."
+      - part: "Thân bài 1"
+        how_vi: "So sánh theo hạng mục lớn (ví dụ: tiền nhà, ăn uống)."
+      - part: "Thân bài 2"
+        how_vi: "Các hạng mục nhỏ hơn, nêu điểm khác biệt đáng chú ý."
+    language:
+      - use_vi: "So sánh trong bảng"
+        phrases: ["the highest figure was", "by contrast", "the same amount", "nearly double", "the lowest of the three"]
+        example: "Students in City Z paid 150 dollars a week in rent, nearly double the figure for City Y."
+    tips_vi:
+      - "Khoanh số lớn nhất và nhỏ nhất của từng cột trước khi viết."
+      - "Tránh câu dạng \"A is 120, B is 80, C is 150\": luôn có từ so sánh."
+
+  - id: process
+    title_vi: "Quy trình (process)"
+    summary_vi: "Mô tả các bước theo thứ tự từ đầu đến cuối; thường dùng bị động vì người làm không quan trọng."
+    structure:
+      - part: "Mở bài"
+        how_vi: "Diễn đạt lại đề: quy trình làm/tái chế cái gì."
+      - part: "Overview"
+        how_vi: "Có bao nhiêu bước, bắt đầu từ đâu và kết thúc bằng gì."
+        example: "Overall, there are eight stages in the process, beginning with the collection of used bottles and ending with new bottles being delivered to shops."
+      - part: "Thân bài 1"
+        how_vi: "Nửa đầu quy trình, theo đúng thứ tự."
+      - part: "Thân bài 2"
+        how_vi: "Nửa sau quy trình, theo đúng thứ tự."
+    language:
+      - use_vi: "Bị động hiện tại"
+        phrases: ["are collected", "is sorted", "are taken to", "is heated / melted"]
+        example: "First, used bottles are collected from homes and bottle banks."
+      - use_vi: "Từ nối thứ tự"
+        phrases: ["First / To begin with", "Next / After that", "Once ..., ...", "Finally"]
+        example: "Once the glass has been crushed, it is melted in a furnace."
+    tips_vi:
+      - "Không có số liệu nên không cần so sánh; overview là số bước + điểm đầu + điểm cuối."
+      - "Đổi cụm danh từ thành mệnh đề: \"the collection of bottles\" ↔ \"bottles are collected\"."
+
+  # ---------------- General Training Task 1 ----------------
+  - id: letter
+    title_vi: "Thư (General Training Task 1)"
+    summary_vi: "Viết thư đáp lại một tình huống, phải trả lời đủ ba gạch đầu dòng của đề. Ít nhất 150 từ, khoảng 20 phút. Giọng thư có thể thân mật, bán trang trọng hoặc trang trọng tùy người nhận."
+    steps_vi:
+      - "Phút 0–3. Xác định người nhận (bạn bè, người quen, công ty) để chọn giọng văn, và mục đích thư (phàn nàn, xin, cảm ơn, mời…)."
+      - "Phút 3–6. Ghi 1–2 ý cụ thể cho mỗi gạch đầu dòng."
+      - "Phút 6–18. Viết: lời chào → nêu lý do viết → 3 đoạn cho 3 gạch đầu dòng → câu kết → ký tên."
+      - "Phút 18–20. Soát lại: đủ 3 gạch đầu dòng chưa, giọng văn có đồng đều không."
+    structure:
+      - part: "Mở đầu"
+        how_vi: "Lời chào hợp giọng văn + 1–2 câu nêu lý do viết."
+        example: "Dear Sir or Madam, I am writing to complain about a laptop I bought from your website last week."
+      - part: "Gạch đầu dòng 1"
+        how_vi: "Trả lời ý thứ nhất, có chi tiết cụ thể (ngày, tên sản phẩm, nơi…)."
+      - part: "Gạch đầu dòng 2"
+        how_vi: "Trả lời ý thứ hai."
+      - part: "Gạch đầu dòng 3 + kết"
+        how_vi: "Trả lời ý thứ ba, rồi câu kết và ký tên phù hợp giọng văn."
+        example: "I look forward to hearing from you. Yours faithfully, Lan Nguyen"
+    language:
+      - use_vi: "Trang trọng (không biết tên người nhận)"
+        phrases: ["Dear Sir or Madam, … Yours faithfully,", "I am writing to …", "I would be grateful if you could …"]
+      - use_vi: "Bán trang trọng (biết tên)"
+        phrases: ["Dear Mr Brown, … Yours sincerely,", "I would like to …", "Could you please …?"]
+      - use_vi: "Thân mật (bạn bè)"
+        phrases: ["Hi Tom, … Best wishes,", "I'm writing to tell you …", "Let me know what you think!"]
+    mistakes_vi:
+      - "Bỏ sót một gạch đầu dòng."
+      - "Trộn giọng văn: mở \"Dear Sir or Madam\" nhưng viết \"Hey, guess what!\"."
+      - "Kết sai cặp: Dear Sir or Madam đi với Yours faithfully; Dear Mr Brown đi với Yours sincerely."
+      - "Không nêu mục đích thư ở ngay đoạn đầu."
+    tips_vi:
+      - "Bịa chi tiết cụ thể (tên, ngày, mã đơn hàng) để thư thật hơn: đề cho phép."
+      - "Mỗi gạch đầu dòng một đoạn: người chấm dễ thấy bạn đã trả lời đủ."
+
+  # ---------------- Task 2: chung ----------------
+  - id: task2
+    title_vi: "Task 2: cách làm chung"
+    summary_vi: "Viết bài luận ít nhất 250 từ trong khoảng 40 phút, trả lời đúng mọi phần của câu hỏi, có lập trường rõ ràng từ đầu đến cuối và phát triển ý bằng giải thích, ví dụ. Task 2 chiếm gấp đôi Task 1 trong điểm Writing."
+    steps_vi:
+      - "Phút 0–5. Phân tích đề: chủ đề, yêu cầu (đồng ý? thảo luận hai phía? nguyên nhân + giải pháp?), và mọi phần phải trả lời. Gạch chân từ khóa giới hạn phạm vi (ví dụ: \"in developing countries\")."
+      - "Phút 5–10. Nghĩ ý và chọn lập trường; chọn 2 ý mạnh nhất, mỗi ý có giải thích + ví dụ."
+      - "Phút 10–35. Viết: mở bài → 2 đoạn thân bài → kết bài."
+      - "Phút 35–40. Soát lại: lỗi hòa hợp chủ–vị, thì, mạo từ, số nhiều, và câu trả lời có khớp câu hỏi không."
+    structure:
+      - part: "Mở bài"
+        how_vi: "Diễn đạt lại đề (1 câu) + nêu lập trường / nội dung bài sẽ trình bày (1 câu)."
+      - part: "Thân bài 1"
+        how_vi: "Câu chủ đề → giải thích → cơ chế/chi tiết → ví dụ → nối lại câu hỏi."
+      - part: "Thân bài 2"
+        how_vi: "Câu chủ đề → giải thích → cơ chế/chi tiết → ví dụ → nối lại câu hỏi."
+      - part: "Kết bài"
+        how_vi: "Nhắc lại lập trường và hai ý chính bằng từ khác. Không thêm ý mới."
+    language:
+      - use_vi: "Câu chủ đề"
+        phrases: ["One major reason why … is that …", "The main advantage of … is that …", "Another factor to consider is …"]
+      - use_vi: "Giải thích và ví dụ"
+        phrases: ["This is because …", "As a result, …", "For example, …", "This means that …"]
+      - use_vi: "Kết bài"
+        phrases: ["In conclusion, …", "To sum up, …", "Overall, I believe that …"]
+    mistakes_vi:
+      - "Trả lời thiếu một phần của câu hỏi (đặc biệt với đề hai câu hỏi)."
+      - "Lập trường mở bài và kết bài khác nhau."
+      - "Nêu ý mà không giải thích hay ví dụ: ý bị \"liệt kê\" chứ không \"phát triển\"."
+      - "Học thuộc đoạn mẫu rồi chép vào: bài có thể lạc đề và bị coi là không phải bài của bạn."
+      - "Lạc đề: viết về chủ đề chung (công nghệ) thay vì đúng câu hỏi (công nghệ trong lớp học)."
+    tips_vi:
+      - "Hai đoạn thân bài phát triển kỹ tốt hơn bốn đoạn mỏng."
+      - "Ví dụ không cần số liệu thật; một tình huống cụ thể, hợp lý là đủ."
+      - "Đọc lại câu hỏi sau khi viết mỗi đoạn để chắc vẫn đúng hướng."
+
+  - id: opinion
+    title_vi: "Opinion (To what extent do you agree or disagree?)"
+    summary_vi: "Nêu rõ bạn đồng ý đến mức nào và giữ đúng lập trường đó suốt bài."
+    structure:
+      - part: "Mở bài"
+        how_vi: "Diễn đạt lại đề + câu lập trường rõ ràng (đồng ý hoàn toàn / phần lớn / phản đối)."
+        example: "I completely agree that automation brings more benefits than problems for workers."
+      - part: "Thân bài 1"
+        how_vi: "Lý do mạnh nhất ủng hộ lập trường, có giải thích và ví dụ."
+      - part: "Thân bài 2"
+        how_vi: "Lý do thứ hai; hoặc nêu ý phản biện rồi bác bỏ (concession)."
+      - part: "Kết bài"
+        how_vi: "Nhắc lại lập trường y như mở bài."
+    language:
+      - use_vi: "Nêu lập trường"
+        phrases: ["I strongly agree that …", "I partly agree with this view because …", "I disagree with the idea that …"]
+      - use_vi: "Nhượng bộ rồi bác bỏ"
+        phrases: ["Although some argue that …, I believe …", "Admittedly, …; however, …"]
+        example: "Although some jobs may disappear, retraining programmes can help workers move into new roles."
+    tips_vi:
+      - "Đồng ý một phần là được, miễn nói rõ đồng ý phần nào và giữ nhất quán."
+
+  - id: discussion
+    title_vi: "Discussion (Discuss both views and give your opinion)"
+    summary_vi: "Trình bày công bằng cả hai quan điểm, và nêu ý kiến của bạn (đề thường yêu cầu)."
+    structure:
+      - part: "Mở bài"
+        how_vi: "Diễn đạt lại hai quan điểm + nêu bạn nghiêng về bên nào."
+      - part: "Thân bài 1"
+        how_vi: "Quan điểm thứ nhất: vì sao người ta nghĩ vậy, có ví dụ."
+      - part: "Thân bài 2"
+        how_vi: "Quan điểm thứ hai (thường là bên bạn ủng hộ), có ví dụ và nói rõ đây là ý của bạn."
+      - part: "Kết bài"
+        how_vi: "Tóm tắt hai phía và khẳng định lại ý kiến của bạn."
+    language:
+      - use_vi: "Trình bày quan điểm của người khác"
+        phrases: ["Some people believe that …", "Supporters of this view argue that …", "On the other hand, others claim that …"]
+      - use_vi: "Ý kiến của bạn"
+        phrases: ["In my opinion, …", "I would argue that …", "Personally, I side with …"]
+    tips_vi:
+      - "Quên nêu ý kiến riêng là lỗi rất hay gặp ở dạng này."
+
+  - id: adv_disadv
+    title_vi: "Advantages / Disadvantages"
+    summary_vi: "Phân tích lợi và hại; nếu đề hỏi \"Do the advantages outweigh the disadvantages?\" thì phải kết luận bên nào lớn hơn."
+    structure:
+      - part: "Mở bài"
+        how_vi: "Diễn đạt lại đề + (nếu đề hỏi) bên nào lớn hơn."
+      - part: "Thân bài 1"
+        how_vi: "Lợi ích (hoặc bên yếu hơn theo bạn), có giải thích và ví dụ."
+      - part: "Thân bài 2"
+        how_vi: "Bất lợi (hoặc bên mạnh hơn theo bạn), có giải thích và ví dụ."
+      - part: "Kết bài"
+        how_vi: "Khẳng định lại bên nào lớn hơn và vì sao."
+    language:
+      - use_vi: "Lợi / hại"
+        phrases: ["The main benefit is that …", "A significant drawback is …", "This can lead to …"]
+      - use_vi: "Cân nhắc"
+        phrases: ["the benefits clearly outweigh the drawbacks", "these problems are relatively minor compared with …"]
+    tips_vi:
+      - "Đặt bên bạn cho là lớn hơn ở đoạn sau để bài dẫn tự nhiên tới kết luận."
+
+  - id: problem_solution
+    title_vi: "Problem / Solution (hoặc Cause / Solution)"
+    summary_vi: "Nêu vấn đề (hoặc nguyên nhân) và giải pháp; giải pháp phải nhắm đúng vấn đề đã nêu."
+    structure:
+      - part: "Mở bài"
+        how_vi: "Diễn đạt lại đề + nói bài sẽ bàn vấn đề và giải pháp."
+      - part: "Thân bài 1"
+        how_vi: "1–2 vấn đề/nguyên nhân chính, giải thích hậu quả."
+      - part: "Thân bài 2"
+        how_vi: "Giải pháp cho đúng các vấn đề đó: ai làm, làm gì, vì sao hiệu quả."
+      - part: "Kết bài"
+        how_vi: "Tóm tắt vấn đề và giải pháp chính."
+    language:
+      - use_vi: "Vấn đề / hậu quả"
+        phrases: ["One of the main problems is …", "This results in …", "As a consequence, …"]
+      - use_vi: "Giải pháp"
+        phrases: ["One way to tackle this is to …", "Governments should …", "This would help to …"]
+        example: "One way to reduce screen time is to keep devices out of children's bedrooms."
+    tips_vi:
+      - "Giải pháp cụ thể (ai, làm gì) tốt hơn giải pháp chung chung như \"raise awareness\"."
+
+  - id: two_part
+    title_vi: "Two-part question (đề hai câu hỏi)"
+    summary_vi: "Đề có hai câu hỏi riêng; mỗi câu cần câu trả lời rõ ràng, thường mỗi câu một đoạn thân bài."
+    structure:
+      - part: "Mở bài"
+        how_vi: "Diễn đạt lại đề + trả lời ngắn gọn cả hai câu hỏi."
+      - part: "Thân bài 1"
+        how_vi: "Trả lời câu hỏi 1, có giải thích và ví dụ."
+      - part: "Thân bài 2"
+        how_vi: "Trả lời câu hỏi 2, có giải thích và ví dụ."
+      - part: "Kết bài"
+        how_vi: "Tóm tắt hai câu trả lời."
+    language:
+      - use_vi: "Bám câu hỏi"
+        phrases: ["There are several reasons why …", "Regarding whether this is positive, …", "As for the second question, …"]
+    tips_vi:
+      - "Đọc kỹ từng câu hỏi; câu thứ hai hay là \"Is this a positive or negative development?\" và cần lập trường."
