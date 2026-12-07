@@ -125,3 +125,13 @@ def test_gemini_web_parse_json():
 
     assert parse_json('Đây:\n```json\n{"a": [1, {"b": "}"}]}\n```') == {"a": [1, {"b": "}"}]}
     assert parse_json('{"items": [{"x": 1}\n {"x": 2},]}') == {"items": [{"x": 1}, {"x": 2}]}
+
+
+def test_gemini_api_is_the_fallback_after_groq(db, monkeypatch):
+    monkeypatch.setattr(ai.settings, "groq_api_key", "g")
+    monkeypatch.setattr(ai.settings, "gemini_api_key", "k")
+    monkeypatch.setattr(ai.settings, "gemini_web_models", "gemini-3.6-flash")
+    monkeypatch.setattr(ai.settings, "gemini_api_models", "api-model")
+    models = [p["model"] for p in ai.LLMClient(db).providers]
+    assert models.index("api-model") > models.index("openai/gpt-oss-20b")
+    assert models[-1].startswith("web:")

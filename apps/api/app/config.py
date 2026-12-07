@@ -13,6 +13,9 @@ class Settings(BaseSettings):
     # Same chain as lexi_ielts: Groq (free API key) first, then Gemini through the web UI (no key).
     groq_api_key: str = ""
     groq_models: str = "openai/gpt-oss-120b,openai/gpt-oss-20b"
+    # Official free key from aistudio.google.com/apikey; the fallback that works from a server.
+    gemini_api_key: str = ""
+    gemini_api_models: str = "gemini-3.6-flash"
     # Unofficial: breaks when Google changes the web app. Empty string turns it off.
     gemini_web_models: str = "gemini-3.6-flash"
     gemini_web_bl: str = "boq_assistant-bard-web-server_20260716.08_p0"

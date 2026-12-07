@@ -19,11 +19,13 @@ from .models import AiCache, AiCallLog, GrammarPoint
 from .taxonomy import CERTAINTIES, ERROR_TAGS, SEVERITIES
 
 log = logging.getLogger("grammaros.ai")
+GEMINI_API = "https://generativelanguage.googleapis.com/v1beta/openai/"
 
 
 def enabled_for(user) -> bool:
     """AI runs when the learner has it on (25.3) and at least one provider is configured."""
-    return bool(user.settings.get("ai_enabled", True)) and bool(settings.groq_api_key or settings.gemini_web_models)
+    configured = settings.groq_api_key or settings.gemini_api_key or settings.gemini_web_models
+    return bool(user.settings.get("ai_enabled", True)) and bool(configured)
 
 
 class AIUnavailable(Exception):
@@ -34,20 +36,21 @@ class AIUnavailable(Exception):
 
 
 class LLMClient:
-    """Tries providers in order: Groq models (OpenAI-compatible API), then Gemini via the web UI."""
+    """Tries providers in order: Groq, then the Gemini API (both OpenAI-compatible), then Gemini via the web UI."""
 
     def __init__(self, db: Session):
         self.db = db
         self.providers: list[dict] = []
-        if settings.groq_api_key:
-            groq = OpenAI(
-                base_url="https://api.groq.com/openai/v1",
-                api_key=settings.groq_api_key,
-                timeout=settings.llm_timeout_s,
-                max_retries=1,
-            )
-            for m in filter(None, (x.strip() for x in settings.groq_models.split(","))):
-                self.providers.append({"kind": "api", "client": groq, "model": m})
+        for base_url, key, models in (
+            ("https://api.groq.com/openai/v1", settings.groq_api_key, settings.groq_models),
+            # the Gemini web UI refuses datacenter IPs (405), so a server needs this official API as the fallback
+            (GEMINI_API, settings.gemini_api_key, settings.gemini_api_models),
+        ):
+            if not key:
+                continue
+            client = OpenAI(base_url=base_url, api_key=key, timeout=settings.llm_timeout_s, max_retries=1)
+            for m in filter(None, (x.strip() for x in models.split(","))):
+                self.providers.append({"kind": "api", "client": client, "model": m})
         for m in filter(None, (x.strip() for x in settings.gemini_web_models.split(","))):
             self.providers.append({"kind": "web", "model": f"web:{m}", "web_model": m})
 
@@ -145,11 +148,24 @@ def scrub_pii(text: str) -> str:
     return _PHONE.sub("[phone]", _EMAIL.sub("[email]", text))
 
 
+# Groq's free tier rejects a request over 8000 tokens (413), so only these common-error points travel with a check
+CORE_IDS = tuple(
+    f"grammar_{n}_001"
+    for n in ("sva", "countable", "articles", "pp_ps", "sentence_boundaries", "tense_consistency", "gerund_infinitive",
+              "prepositions")
+)
+
+
+def core_points(db: Session) -> list[GrammarPoint]:
+    return list(db.scalars(select(GrammarPoint).where(GrammarPoint.id.in_(CORE_IDS)).order_by(GrammarPoint.order)))
+
+
 def grammar_context(gp: GrammarPoint, full: bool = True) -> str:
     s = gp.sections or {}
-    parts = [f"Quick rule: {gp.quick_rule}", f"Form: {s.get('form', '')}"]
+    parts = [f"Quick rule: {gp.quick_rule}"]
     if full:
         parts += [
+            f"Form: {s.get('form', '')}",
             f"Core meaning: {s.get('core_meaning', '')}",
             f"When to use: {s.get('when_to_use', '')}",
             f"When not to use: {s.get('when_not_to_use', '')}",
@@ -285,8 +301,7 @@ def validate_evaluation(out: dict, sentence: str, ctx: dict[str, str]) -> list[s
 
 
 def evaluate_sentence(db: Session, sentence: str, task_prompt: str, target: GrammarPoint) -> dict:
-    others = list(db.scalars(select(GrammarPoint).where(GrammarPoint.id != target.id)))
-    ctx = build_context(target, others)
+    ctx = build_context(target, core_points(db))
     clean = scrub_pii(sentence)
     user = (
         f"{render_context(ctx)}\n\nTarget grammar: {target.id} ({target.title})\n"
@@ -431,7 +446,7 @@ def validate_writing_grammar(out: dict, text: str, ctx: dict[str, str]) -> list[
 
 
 def check_writing_grammar(db: Session, text: str, task_text: str) -> dict:
-    ctx = {gp.id: grammar_context(gp) for gp in db.scalars(select(GrammarPoint).order_by(GrammarPoint.order))}
+    ctx = {gp.id: grammar_context(gp, full=False) for gp in core_points(db)}
     clean = scrub_pii(text)
     user = (
         f"{render_context(ctx)}\n\nTask the learner answered: {task_text}\n"
