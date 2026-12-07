@@ -15,7 +15,7 @@ services:
         generateValue: true
       # the browser origin of the frontend; the API rejects writes from any other origin
       - key: WEB_ORIGIN
-        value: https://grammaros.grammaros.workers.dev
+        value: https://app.grammaros.workers.dev
       - key: REGISTRATION_OPEN
         value: "true"
       - key: GROQ_API_KEY
