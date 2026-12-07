@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { parseFormula } from "@/lib/formula";
 import { vi } from "@/messages/vi";
 
 // Small building blocks of the design system (PRD 28.5). Flat, typographic, no cards.
@@ -31,22 +32,25 @@ export function Muted({ children, className = "" }: { children: React.ReactNode;
 }
 
 export function Prose({ text }: { text: string }) {
-  // Minimal markdown: paragraphs, "- " bullets, *em*, **strong**, ```code``` blocks as RuleBlock.
-  const blocks = text.split(/\n{2,}/);
+  // Minimal markdown: paragraphs, "- " and "1. " lists, *em*, **strong**, ```code``` blocks as RuleBlock.
+  // Fences are cut out first: a formula block may contain blank lines.
+  const blocks = text.split(/(```[\s\S]*?```)/).flatMap((p) => (p.startsWith("```") ? [p] : p.split(/\n{2,}/)))
+    .map((b) => b.trim()).filter(Boolean);
   return (
     <div className="max-w-[68ch] text-l space-y-3">
       {blocks.map((b, i) => {
         if (b.startsWith("```")) return <RuleBlock key={i} text={b.replace(/^```\w*\n?|```$/g, "")} />;
-        // a lead-in line followed by "- " bullets is common: lead-in paragraph, then the list
+        // a lead-in line followed by a list is common: lead-in paragraph, then the list
         const lines = b.split("\n");
-        const first = lines.findIndex((l) => l.startsWith("- "));
-        if (first >= 0 && lines.slice(first).every((l) => l.startsWith("- "))) {
+        const first = lines.findIndex((l) => LIST_ITEM.test(l));
+        if (first >= 0 && lines.slice(first).every((l) => LIST_ITEM.test(l))) {
+          const List = lines[first].startsWith("-") ? "ul" : "ol";
           return (
             <div key={i}>
               {first > 0 && <p>{inline(lines.slice(0, first).join(" "))}</p>}
-              <ul className="list-disc pl-6 space-y-1">
-                {lines.slice(first).map((l, j) => <li key={j}>{inline(l.slice(2))}</li>)}
-              </ul>
+              <List className={`${List === "ul" ? "list-disc" : "list-decimal"} pl-6 space-y-2`}>
+                {lines.slice(first).map((l, j) => <li key={j}>{inline(l.replace(LIST_ITEM, ""))}</li>)}
+              </List>
             </div>
           );
         }
@@ -55,6 +59,8 @@ export function Prose({ text }: { text: string }) {
     </div>
   );
 }
+
+const LIST_ITEM = /^(?:-|\d+\.) /;
 
 function inline(s: string): React.ReactNode[] {
   return s.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g).map((part, i) =>
@@ -66,9 +72,37 @@ function inline(s: string): React.ReactNode[] {
 
 export function RuleBlock({ text }: { text: string }) {
   return (
-    <pre className="bg-paper-sunken rounded-input px-4 py-3 font-mono text-s leading-relaxed overflow-x-auto whitespace-pre">
-      {text.trim()}
-    </pre>
+    <div className="rounded-input bg-paper-sunken px-4 py-3 text-m space-y-4">
+      {parseFormula(text).map((s, i) => {
+        const width = Math.max(1, ...s.rows.map((r) => r.length));
+        return (
+          <div key={i}>
+            {s.title && <p className="mb-1 font-semibold">{s.title}</p>}
+            <div className="overflow-x-auto">
+              <table className="w-full border-collapse text-left">
+                <tbody>
+                  {s.rows.map((r, j) => (
+                    <tr key={j} className="border-t border-rule first:border-t-0">
+                      {r.map((c, k) => {
+                        const head = s.header && j === 0;
+                        const Cell = head ? "th" : "td";
+                        // a short row stretches its last cell, so a one-line note spans the table
+                        return (
+                          <Cell key={k} colSpan={k === r.length - 1 ? width - k : 1}
+                            className={`py-1.5 pr-4 align-top last:pr-0 ${head ? "text-s font-semibold text-ink-muted" : k === 0 && r.length > 1 ? "font-semibold" : ""} ${r.length === 1 && width > 1 ? "pl-4 text-ink-muted" : ""}`}>
+                            {c}
+                          </Cell>
+                        );
+                      })}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        );
+      })}
+    </div>
   );
 }
 
