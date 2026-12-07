@@ -1,0 +1,27 @@
+# Render Blueprint: New > Blueprint > pick this repo. Builds apps/api/Dockerfile from the repo root.
+services:
+  - type: web
+    name: grammaros-api
+    runtime: docker
+    region: singapore
+    plan: free
+    dockerfilePath: ./apps/api/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase: { name: grammaros-db, property: connectionString }
+      - key: SESSION_SECRET
+        generateValue: true
+      # the browser origin of the frontend; the API rejects writes from any other origin
+      - key: WEB_ORIGIN
+        value: https://grammaros.grammaros.workers.dev
+      - key: REGISTRATION_OPEN
+        value: "true"
+      - key: GROQ_API_KEY
+        sync: false
+
+databases:
+  - name: grammaros-db
+    region: singapore
+    plan: free
