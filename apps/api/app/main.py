@@ -188,7 +188,7 @@ def logout(response: Response):
     return {"ok": True}
 
 
-@api.get("/health")
+@api.api_route("/health", methods=["GET", "HEAD"])  # uptime monitors often probe with HEAD
 def health():
     return {"ok": True}
 

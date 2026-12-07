@@ -5,8 +5,9 @@ const API = process.env.API_ORIGIN ?? "http://127.0.0.1:8000";
 const nextConfig: NextConfig = {
   // the Docker image sets NEXT_OUTPUT=standalone; local `next start` keeps the normal output
   output: process.env.NEXT_OUTPUT === "standalone" ? "standalone" : undefined,
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Cache Components hangs on the Workers runtime (setTimeout/cross-request promises), so the Cloudflare build turns it off
+  cacheComponents: !process.env.NEXT_CF,
+  partialPrefetching: !process.env.NEXT_CF,
   reactCompiler: true,
   turbopack: {
     rules: {
