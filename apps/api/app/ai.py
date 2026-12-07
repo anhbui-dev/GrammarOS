@@ -108,8 +108,11 @@ class LLMClient:
                 content, tin, tout = self._raw(prov, system, prompt, max_tokens)
             except json.JSONDecodeError:
                 content, tin, tout = "", 0, 0  # web reply with no parsable JSON: retry like empty content
-            except Exception as e:  # noqa: BLE001  network/rate-limit/web refusal: log type only, next provider
-                self._log(task, prov["model"], 0, 0, int((time.monotonic() - t0) * 1000), f"error:{type(e).__name__}")
+            except Exception as e:  # noqa: BLE001  network/rate-limit/web refusal: log type and status only, next provider
+                status = getattr(e, "status_code", None) or getattr(getattr(e, "response", None), "status_code", "")
+                why = f"error:{type(e).__name__}:{status}"
+                log.warning("provider %s failed: %s", prov["model"], why)  # never the message: it can echo the key
+                self._log(task, prov["model"], 0, 0, int((time.monotonic() - t0) * 1000), why)
                 return None
             ms = int((time.monotonic() - t0) * 1000)
             data = None
