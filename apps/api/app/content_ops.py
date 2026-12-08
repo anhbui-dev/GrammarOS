@@ -599,7 +599,7 @@ def import_content(db: Session, content_dir: Path | None = None) -> int:
             )
         # exercises removed from the file are kept (attempts point at them) but no longer served
         for ex in db.scalars(select(Exercise).where(Exercise.grammar_point_id == d["id"])):
-            if ex.id not in file_ids:
+            if ex.id not in file_ids and ex.phase != "generated":
                 ex.phase = "retired"
         n += 1
     db.flush()

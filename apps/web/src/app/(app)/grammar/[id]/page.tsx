@@ -181,50 +181,8 @@ function LessonBody({ les, onDone }: { les: Lesson; onDone: () => void }) {
           </ul>
           <p className="mt-2 text-s text-ink-muted">{vi.grammar.version(les.content_version)}</p>
         </div>
-        <Ask id={les.id} />
         <ReportIssue id={les.id} />
       </aside>
-    </div>
-  );
-}
-
-type Explain = { answer: string; core_rule: string; examples: { sentence: string; why_it_works: string }[];
-  confidence: string; sources: { id: string; title: string; url: string }[] };
-
-function Ask({ id }: { id: string }) {
-  const [q, setQ] = useState("");
-  const [out, setOut] = useState<Explain | null>(null);
-  const [err, setErr] = useState("");
-  const [busy, setBusy] = useState(false);
-  const ask = async () => {
-    setBusy(true);
-    setErr("");
-    try {
-      setOut(await api<Explain>(`/grammar/${id}/explain`, { method: "POST", json: q.trim() ? { question: q } : {} }));
-    } catch (e) {
-      setErr(e instanceof Error ? e.message : String(e));
-    } finally {
-      setBusy(false);
-    }
-  };
-  return (
-    <div>
-      <H3>{vi.grammar.ask}</H3>
-      <textarea value={q} onChange={(e) => setQ(e.target.value)} rows={3} placeholder={vi.grammar.askPlaceholder}
-        aria-label={vi.grammar.ask} className="w-full rounded-input bg-paper-sunken p-2" />
-      <Button onClick={ask} disabled={busy} className="mt-2">{vi.grammar.askSubmit}</Button>
-      {err && <p className="mt-2 text-s text-red-pen" role="alert">{err}</p>}
-      {out && (
-        <div className="mt-3 space-y-2">
-          <p>{out.answer}</p>
-          {out.examples?.map((e) => (
-            <p key={e.sentence}><span className="font-en">{e.sentence}</span> <span className="text-ink-muted">{e.why_it_works}</span></p>
-          ))}
-          <p className="text-s text-ink-muted">
-            {vi.ex.aiNote} {out.sources.map((s) => s.title).join(", ")}
-          </p>
-        </div>
-      )}
     </div>
   );
 }

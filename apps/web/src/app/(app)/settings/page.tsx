@@ -101,6 +101,9 @@ export default function SettingsPage() {
         </label>
       </div>
 
+      <H2>{vi.settings.password}</H2>
+      <PasswordForm />
+
       <H2>{vi.settings.remind}</H2>
       <Muted className="mb-3 max-w-[68ch] break-words">{vi.settings.remindIntro}</Muted>
       <div className="grid max-w-md gap-4">
@@ -183,5 +186,32 @@ export default function SettingsPage() {
           </>
         )}
     </div>
+  );
+}
+
+function PasswordForm() {
+  const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  return (
+    <form className="grid max-w-md gap-4"
+      onSubmit={async (e) => {
+        e.preventDefault();
+        const form = e.currentTarget;
+        try {
+          await api("/auth/password", { method: "POST", json: Object.fromEntries(new FormData(form)) });
+          form.reset();
+          setMsg({ ok: true, text: vi.settings.passwordChanged });
+        } catch (x) {
+          setMsg({ ok: false, text: x instanceof Error ? x.message : String(x) });
+        }
+      }}>
+      <label className="grid gap-1">{vi.settings.currentPassword}
+        <input name="current" type="password" required autoComplete="current-password" className={field} />
+      </label>
+      <label className="grid gap-1">{vi.settings.newPassword}
+        <input name="new" type="password" required minLength={8} autoComplete="new-password" className={field} />
+      </label>
+      <Button type="submit">{vi.settings.changePassword}</Button>
+      {msg && <p role={msg.ok ? "status" : "alert"} className={msg.ok ? "" : "text-red-pen"}>{msg.text}</p>}
+    </form>
   );
 }

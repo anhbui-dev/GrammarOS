@@ -1,5 +1,5 @@
-# Gold set (PRD 23.6). Seed only: grow to ~100 (40 correct, 40 one known error, 20 ambiguous),
-# preferably from real Error Bank entries. label: correct | error | ambiguous
+# Gold set (PRD 23.6): 40 correct, 40 with one known error, 20 ambiguous. label: correct | error | ambiguous
+# Labels written by an AI agent and not checked by a person; replace with real Error Bank entries over time.
 - sentence: "My brother works in a bank."
   target: grammar_sva_001
   label: correct
@@ -39,3 +39,324 @@
   target: grammar_pp_ps_001
   label: ambiguous
   notes: "Common in American English; British prefers 'Have you ever visited'."
+- sentence: "Each of the answers was checked twice."
+  target: grammar_sva_001
+  label: correct
+- sentence: "The quality of these products has improved."
+  target: grammar_sva_001
+  label: correct
+- sentence: "There are several reasons for this change."
+  target: grammar_sva_001
+  label: correct
+- sentence: "She gave me some useful advice about the interview."
+  target: grammar_countable_001
+  label: correct
+- sentence: "The new furniture looks very comfortable."
+  target: grammar_countable_001
+  label: correct
+- sentence: "We need more information before we decide."
+  target: grammar_countable_001
+  label: correct
+- sentence: "The sun rises in the east."
+  target: grammar_articles_001
+  label: correct
+- sentence: "She is an engineer at a car company."
+  target: grammar_articles_001
+  label: correct
+- sentence: "Water boils at 100 degrees Celsius."
+  target: grammar_articles_001
+  label: correct
+- sentence: "Few students arrived late this morning."
+  target: grammar_determiners_001
+  label: correct
+- sentence: "I spent a little time on this exercise."
+  target: grammar_determiners_001
+  label: correct
+- sentence: "Students should submit their work before Friday."
+  target: grammar_pronouns_referencing_001
+  label: correct
+- sentence: "He drives very carefully in the rain."
+  target: grammar_adjectives_adverbs_001
+  label: correct
+- sentence: "The soup tastes good."
+  target: grammar_adjectives_adverbs_001
+  label: correct
+- sentence: "I am staying with my aunt this week."
+  target: grammar_present_tenses_001
+  label: correct
+- sentence: "While I was cooking, the phone rang."
+  target: grammar_past_tenses_001
+  label: correct
+- sentence: "She has been studying English for three years."
+  target: grammar_pp_continuous_001
+  label: correct
+- sentence: "The train had already left when we reached the station."
+  target: grammar_past_perfect_001
+  label: correct
+- sentence: "I am meeting my tutor at nine tomorrow."
+  target: grammar_future_forms_001
+  label: correct
+- sentence: "By next June, I will have finished the course."
+  target: grammar_future_perfect_001
+  label: correct
+- sentence: "The bridge was built in 1995."
+  target: grammar_passive_001
+  label: correct
+- sentence: "It is believed that exercise improves memory."
+  target: grammar_passive_reporting_001
+  label: correct
+- sentence: "You don't have to pay for children under five."
+  target: grammar_modals_obligation_001
+  label: correct
+- sentence: "He could swim when he was six."
+  target: grammar_modals_ability_001
+  label: correct
+- sentence: "She suggested taking the bus instead."
+  target: grammar_gerund_infinitive_001
+  label: correct
+- sentence: "They decided to postpone the meeting."
+  target: grammar_gerund_infinitive_001
+  label: correct
+- sentence: "He said that he was tired."
+  target: grammar_reported_speech_001
+  label: correct
+- sentence: "My sister, who lives in Da Nang, is a nurse."
+  target: grammar_relative_clauses_001
+  label: correct
+- sentence: "The road was closed because of the flood."
+  target: grammar_cause_result_001
+  label: correct
+- sentence: "Despite the heavy rain, the match continued."
+  target: grammar_concession_001
+  label: correct
+- sentence: "If it rains tomorrow, we will stay at home."
+  target: grammar_conditionals_001
+  label: correct
+- sentence: "If I had known, I would have called you."
+  target: grammar_conditionals_third_001
+  label: correct
+- sentence: "This city is far more crowded than my hometown."
+  target: grammar_comparison_001
+  label: correct
+- sentence: "The price of houses are rising quickly."
+  target: grammar_sva_001
+  label: error
+  expected_tags: [SVA]
+- sentence: "Everyone in my family enjoy cooking."
+  target: grammar_sva_001
+  label: error
+  expected_tags: [SVA]
+- sentence: "One of my friends live in Japan."
+  target: grammar_sva_001
+  label: error
+  expected_tags: [SVA]
+- sentence: "She gave me many useful advices."
+  target: grammar_countable_001
+  label: error
+  expected_tags: [COUNT_UNC, NUM_PL, DET_QUANT]
+- sentence: "We bought new furnitures last month."
+  target: grammar_countable_001
+  label: error
+  expected_tags: [COUNT_UNC, NUM_PL]
+- sentence: "I have three brother."
+  target: grammar_countable_001
+  label: error
+  expected_tags: [NUM_PL]
+- sentence: "My father is doctor."
+  target: grammar_articles_001
+  label: error
+  expected_tags: [ART_MISS]
+- sentence: "The happiness is important to everyone."
+  target: grammar_articles_001
+  label: error
+  expected_tags: [ART_EXTRA]
+- sentence: "He waited for a hour."
+  target: grammar_articles_001
+  label: error
+  expected_tags: [ART_WRONG]
+- sentence: "There are much cars on the road."
+  target: grammar_determiners_001
+  label: error
+  expected_tags: [DET_QUANT]
+- sentence: "I need an information about the course."
+  target: grammar_determiners_001
+  label: error
+  expected_tags: [ART_EXTRA, COUNT_UNC, DET_QUANT, ART_WRONG]
+- sentence: "He speaks English very good."
+  target: grammar_adjectives_adverbs_001
+  label: error
+  expected_tags: [WORD_FORM]
+- sentence: "The film was really bored, so we left."
+  target: grammar_adjectives_adverbs_001
+  label: error
+  expected_tags: [WORD_FORM, WORD_CHOICE, VERB_FORM]
+- sentence: "I was tired, I went to bed early."
+  target: grammar_sentence_boundaries_001
+  label: error
+  expected_tags: [COMMA_SPLICE, RUNON, PUNCT]
+- sentence: "Because the weather was very bad."
+  target: grammar_sentence_boundaries_001
+  label: error
+  expected_tags: [FRAG]
+- sentence: "I am knowing the answer now."
+  target: grammar_present_tenses_001
+  label: error
+  expected_tags: [TENSE_CHOICE, VERB_FORM]
+- sentence: "Yesterday I go to the market."
+  target: grammar_past_tenses_001
+  label: error
+  expected_tags: [TENSE_CHOICE, TENSE_CONSIST]
+- sentence: "She has moved to London in 2015."
+  target: grammar_pp_ps_001
+  label: error
+  expected_tags: [TENSE_CHOICE, ASPECT_PP]
+- sentence: "When we arrived, the film already starts."
+  target: grammar_past_perfect_001
+  label: error
+  expected_tags: [TENSE_CHOICE, TENSE_CONSIST]
+- sentence: "He opened the door and sees a cat."
+  target: grammar_tense_consistency_001
+  label: error
+  expected_tags: [TENSE_CONSIST, TENSE_CHOICE]
+- sentence: "I will to call you tonight."
+  target: grammar_future_forms_001
+  label: error
+  expected_tags: [VERB_FORM, MODAL_USE]
+- sentence: "The letter was wrote by my grandfather."
+  target: grammar_passive_001
+  label: error
+  expected_tags: [PASSIVE_FORM, VERB_FORM]
+- sentence: "The accident was happened last night."
+  target: grammar_passive_001
+  label: error
+  expected_tags: [PASSIVE_FORM, VERB_FORM]
+- sentence: "Students must to wear a uniform."
+  target: grammar_modals_obligation_001
+  label: error
+  expected_tags: [VERB_FORM, MODAL_USE]
+- sentence: "She can sings very well."
+  target: grammar_modals_ability_001
+  label: error
+  expected_tags: [VERB_FORM, SVA, MODAL_USE]
+- sentence: "I enjoy to read before bed."
+  target: grammar_gerund_infinitive_001
+  label: error
+  expected_tags: [VERB_PATTERN, VERB_FORM]
+- sentence: "They suggested me to take a taxi."
+  target: grammar_gerund_infinitive_001
+  label: error
+  expected_tags: [VERB_PATTERN, VERB_FORM]
+- sentence: "The man which lives next door is a pilot."
+  target: grammar_relative_clauses_001
+  label: error
+  expected_tags: [REL_CLAUSE, WORD_CHOICE]
+- sentence: "This is the house where I was born in it."
+  target: grammar_relative_clauses_001
+  label: error
+  expected_tags: [REL_CLAUSE]
+- sentence: "Although he is rich, but he is not happy."
+  target: grammar_concession_001
+  label: error
+  expected_tags: [CONJ_DOUBLE]
+- sentence: "If I will have time, I will visit you."
+  target: grammar_conditionals_001
+  label: error
+  expected_tags: [COND_FORM, TENSE_CHOICE, VERB_FORM]
+- sentence: "If she had studied, she would passed the exam."
+  target: grammar_conditionals_third_001
+  label: error
+  expected_tags: [COND_FORM, VERB_FORM]
+- sentence: "We discussed about the problem."
+  target: grammar_prepositions_001
+  label: error
+  expected_tags: [PREP, VERB_PATTERN]
+- sentence: "He is good in mathematics."
+  target: grammar_prepositions_001
+  label: error
+  expected_tags: [PREP]
+- sentence: "My house is more bigger than yours."
+  target: grammar_comparison_001
+  label: error
+  expected_tags: [COMP_FORM]
+- sentence: "I like coffee. However my wife prefers tea."
+  target: grammar_linking_001
+  label: error
+  expected_tags: [PUNCT, LINKER_MISUSE]
+- sentence: "My family are very supportive."
+  target: grammar_sva_001
+  label: ambiguous
+  notes: "British English allows a plural verb with a group noun."
+- sentence: "None of the students have finished."
+  target: grammar_sva_001
+  label: ambiguous
+  notes: "Both 'has' and 'have' are accepted after 'none of'."
+- sentence: "A number of people was waiting outside."
+  target: grammar_sva_001
+  label: ambiguous
+  notes: "Prescriptive rule wants 'were'; usage is mixed, depends on intent."
+- sentence: "Can I have two coffees, please?"
+  target: grammar_countable_001
+  label: ambiguous
+  notes: "Normal countable use meaning two cups."
+- sentence: "She plays piano in a band."
+  target: grammar_articles_001
+  label: ambiguous
+  notes: "Article often dropped with instruments, especially American English."
+- sentence: "He is in hospital."
+  target: grammar_articles_001
+  label: ambiguous
+  notes: "British without article, American 'in the hospital'."
+- sentence: "I have less friends than before."
+  target: grammar_determiners_001
+  label: ambiguous
+  notes: "Very common informally; formal style prefers 'fewer'."
+- sentence: "Someone left their bag on the chair."
+  target: grammar_pronouns_referencing_001
+  label: ambiguous
+  notes: "Singular they is standard."
+- sentence: "Drive slow near the school."
+  target: grammar_adjectives_adverbs_001
+  label: ambiguous
+  notes: "Flat adverb, informal but used."
+- sentence: "I just ate."
+  target: grammar_past_tenses_001
+  label: ambiguous
+  notes: "American English; British prefers 'I've just eaten'."
+- sentence: "I'm loving this song."
+  target: grammar_present_tenses_001
+  label: ambiguous
+  notes: "Informal progressive of a stative verb."
+- sentence: "The train leaves at six tomorrow."
+  target: grammar_future_forms_001
+  label: ambiguous
+  notes: "Timetable present: correct, context decides."
+- sentence: "You may not park here."
+  target: grammar_modals_obligation_001
+  label: ambiguous
+  notes: "Prohibition or possibility depending on context."
+- sentence: "She said she lives in Hue."
+  target: grammar_reported_speech_001
+  label: ambiguous
+  notes: "No backshift is fine if still true."
+- sentence: "The book that I told you about is out of print."
+  target: grammar_relative_clauses_001
+  label: ambiguous
+  notes: "Correct; some style guides debate that/which."
+- sentence: "If I was you, I would apply."
+  target: grammar_conditionals_001
+  label: ambiguous
+  notes: "'was' is accepted informally; formal 'were'."
+- sentence: "I will see you on the weekend."
+  target: grammar_prepositions_001
+  label: ambiguous
+  notes: "American/Australian; British 'at the weekend'."
+- sentence: "She is taller than me."
+  target: grammar_comparison_001
+  label: ambiguous
+  notes: "Formal 'than I am'; 'than me' is standard in use."
+- sentence: "Not only did sales fall, but costs also rose."
+  target: grammar_inversion_001
+  label: correct
+- sentence: "This may suggest that the policy has had little effect."
+  target: grammar_hedging_001
+  label: correct

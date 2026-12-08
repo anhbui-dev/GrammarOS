@@ -89,6 +89,7 @@ export function ExerciseRunner({
     <section className={`grid gap-6 ${margin ? "lg:grid-cols-[minmax(0,1fr)_17rem]" : ""}`}>
       <div className="min-w-0">
         <Prompt ex={ex} />
+        {ex.ai && <p className="mt-1 text-s text-ink-muted">{vi.ex.aiPrompt}</p>}
         <div className="mt-4">
           {ex.type === "mcq" ? (
             <fieldset className="space-y-1" disabled={!!out}>

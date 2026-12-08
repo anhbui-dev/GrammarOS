@@ -49,11 +49,11 @@ DB test: `docker exec grammaros-db-1 psql -U grammaros -c "CREATE DATABASE gramm
 
 ## Đã làm / chưa làm
 
-Đã có: vòng học cốt lõi (MVP 1), Kho ý tưởng (MVP 2), Viết (MVP 3), Từ vựng, bài test cuối chặng, chế độ học bù, bài viết mốc, nhắc ôn và sao lưu qua Telegram.
+Đã có: vòng học cốt lõi (MVP 1), Kho ý tưởng (MVP 2), Viết (MVP 3), Từ vựng, bài test cuối chặng, chế độ học bù, bài viết mốc, nhắc ôn và sao lưu qua Telegram, đổi mật khẩu, AI soạn thêm tình huống đặt câu khi đã dùng hết, gold set 100 câu.
 
 **Tài khoản:** tài khoản đăng ký đầu tiên là quản trị (duyệt đáp án AI đề xuất và báo cáo nội dung, vì các mục này dùng chung). Khi deploy ra ngoài, tạo tài khoản xong thì đặt `REGISTRATION_OPEN=false`. Đăng nhập sai 10 lần trong 15 phút từ một IP sẽ bị chặn tạm. `pnpm e2e` tự tạo tài khoản `e2e@grammaros.test`; nếu chạy trước khi bạn đăng ký thì tài khoản test sẽ thành quản trị, nên hãy đăng ký trước.
 
-Chưa làm: gold set AI đủ ~100 câu (mới 11), AI tự sinh tình huống đặt câu, Speaking (MVP 4), đổi/quên mật khẩu, type sinh từ OpenAPI.
+Không làm: Speaking (MVP 4). Chưa làm: quên mật khẩu, type sinh từ OpenAPI. Đo AI trên gold set: `RUN_EVAL=1 uv run pytest -m eval -s tests/test_gold_set.py` trong `apps/api` (xem thêm biến ở đầu file test).
 
 ## Bản trên web
 

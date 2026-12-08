@@ -42,6 +42,8 @@ export type Exercise = {
   sentence: string | null;
   options: string[];
   hint_count: number;
+  /** Situation written by AI because the authored ones were used up. */
+  ai?: boolean;
 };
 
 export type Issue = {

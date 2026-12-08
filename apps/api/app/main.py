@@ -10,7 +10,7 @@ import uuid
 from datetime import UTC, date, datetime, timedelta
 from typing import Literal
 
-from fastapi import APIRouter, Depends, FastAPI, Header, HTTPException, Request, Response
+from fastapi import APIRouter, BackgroundTasks, Depends, FastAPI, Header, HTTPException, Request, Response
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
@@ -30,10 +30,11 @@ from .auth import (
     login_throttle,
     normalize_email,
     require_admin,
+    session_epoch,
     set_session,
 )
 from .config import settings
-from .db import get_db
+from .db import SessionLocal, get_db
 from .grading import grade_t1, grade_t2, suggested_rating
 from .models import (
     AcceptedAnswerCandidate,
@@ -112,6 +113,7 @@ def public_exercise(e: Exercise, labeled: bool = False, gp: GrammarPoint | None 
         "sentence": e.sentence,
         "options": e.options,
         "hint_count": len(e.hints),
+        "ai": e.phase == "generated",
     }
     if labeled and gp:
         out["grammar_point"] = {"id": gp.id, "title": gp.title}
@@ -181,6 +183,28 @@ def login(body: LoginIn, request: Request, response: Response, db: Session = Dep
         login_throttle.fail(key)
         raise HTTPException(401, "Email hoặc mật khẩu không đúng")
     login_throttle.reset(key)
+    set_session(response, user)
+    return {"ok": True}
+
+
+class PasswordIn(BaseModel):
+    current: str = Field(max_length=200)
+    new: str = Field(min_length=8, max_length=200)
+
+
+@api.post("/auth/password")
+def change_password(
+    body: PasswordIn, request: Request, response: Response, user: User = Depends(current_user), db: Session = Depends(get_db)
+):
+    key = _client_key(request)
+    if login_throttle.blocked(key):
+        raise HTTPException(429, "Nhập sai quá nhiều lần. Thử lại sau 15 phút.")
+    if not check_password(user, body.current):
+        login_throttle.fail(key)
+        raise HTTPException(422, "Mật khẩu hiện tại không đúng")  # not 401: the session itself is fine
+    user.password_hash = hash_password(body.new)
+    user.settings = {**user.settings, "session_epoch": session_epoch(user) + 1}
+    db.commit()
     set_session(response, user)
     return {"ok": True}
 
@@ -524,23 +548,6 @@ def complete_lesson(gp_id: str, user: User = Depends(current_user), db: Session 
     return {"state": state}
 
 
-class ExplainIn(BaseModel):
-    question: str = Field(default="Giải thích lại quy tắc cốt lõi.", max_length=500)
-
-
-@authed.post("/grammar/{gp_id}/explain")
-def explain(gp_id: str, body: ExplainIn, user: User = Depends(current_user), db: Session = Depends(get_db)):
-    gp = get_gp(db, gp_id)
-    if not ai_on(user):
-        raise HTTPException(409, "AI đang tắt. Bật lại trong Cài đặt hoặc đọc phần giải thích trong bài.")
-    try:
-        out = ai.explain(db, gp, body.question)
-    except ai.AIUnavailable as e:
-        raise HTTPException(503, f"Chưa nhận được phản hồi từ AI ({e}). Bạn có thể thử lại sau.") from None
-    srcs = db.scalars(select(Source).where(Source.id.in_(gp.source_ids))).all()
-    return {**out, "sources": [{"id": s.id, "title": s.title, "url": s.url} for s in srcs]}
-
-
 # ---------- exercises ----------
 
 
@@ -619,8 +626,43 @@ def _record_ai_errors(db, user, attempt: Attempt, sentence: str, ev: dict, gp_id
     return ids
 
 
+def top_up_production(user_id, gp_id: str) -> None:
+    """Runs after the response: once every situation of a point has been used, write one more, so reviews stay fresh."""
+    with SessionLocal() as db:
+        gp = db.get(GrammarPoint, gp_id)
+        mine = select(Exercise).where(
+            Exercise.grammar_point_id == gp_id, Exercise.type == "production", Exercise.phase.in_(["practice", "generated"])
+        )
+        tried = select(Attempt.exercise_id).where(Attempt.user_id == user_id, Attempt.exercise_id.is_not(None))
+        if db.scalars(mine.where(Exercise.id.not_in(tried))).first():
+            return
+        try:
+            out = ai.make_production_prompt(db, gp, [e.prompt for e in db.scalars(mine)])
+        except ai.AIUnavailable:
+            return  # the authored situations simply repeat
+        db.add(
+            Exercise(
+                id=f"{gp_id}:ai_{secrets.token_hex(5)}",
+                grammar_point_id=gp_id,
+                type="production",
+                phase="generated",
+                facet="production",
+                prompt=out["prompt_vi"],
+                key={"model_answer": out["model_answer"]},
+                hints=content_ops._hints({"type": "production", **out}, {"quick_rule": gp.quick_rule}),
+            )
+        )
+        db.commit()
+
+
 @authed.post("/exercises/{ex_id}/attempts")
-def submit_attempt(ex_id: str, body: AttemptIn, user: User = Depends(current_user), db: Session = Depends(get_db)):
+def submit_attempt(
+    ex_id: str,
+    body: AttemptIn,
+    background: BackgroundTasks,
+    user: User = Depends(current_user),
+    db: Session = Depends(get_db),
+):
     ex = db.get(Exercise, ex_id)
     if ex is None:
         raise HTTPException(404, "Không tìm thấy bài")
@@ -683,6 +725,8 @@ def submit_attempt(ex_id: str, body: AttemptIn, user: User = Depends(current_use
         "diagnostic" if ex.phase == "diagnostic" or body.context == "placement" else "attempt",
     )
     db.commit()
+    if ex.type == "production" and ai_on(user):
+        background.add_task(top_up_production, user.id, ex.grammar_point_id)
     return {
         "attempt_id": str(att.id),
         "result": result,
@@ -1185,7 +1229,20 @@ def _export(user: User, db: Session) -> dict:
         else:
             rows = db.scalars(select(model).where(model.user_id == user.id))
         data[name] = [{k: _jsonable(v) for k, v in _row(r).items()} for r in rows]
+    # attempts point at these, and another database would not have them
+    used = select(Attempt.exercise_id).where(Attempt.user_id == user.id)
+    gen = db.scalars(select(Exercise).where(Exercise.phase == "generated", Exercise.id.in_(used)))
+    data["generated_exercises"] = [_row(e) for e in gen]
     return data
+
+
+def _restore_generated(db: Session, rows: list[dict]) -> None:
+    """Only adds missing AI situations: a file must never overwrite authored content."""
+    for r in rows:
+        if r["type"] != "production" or ":ai_" not in r["id"] or db.get(Exercise, r["id"]):
+            continue
+        db.add(Exercise(**{**r, "phase": "generated", "facet": "production"}))
+    db.flush()
 
 
 @authed.get("/data/export")
@@ -1253,7 +1310,10 @@ def import_data(data: dict, user: User = Depends(current_user), db: Session = De
         raise HTTPException(422, "Tệp không phải bản xuất của GrammarOS")
     try:
         _wipe(db, user)
-        user.settings = data.get("settings") or user.settings
+        epoch = session_epoch(user)
+        # an old backup must not revive sessions that a password change signed out
+        user.settings = {**(data.get("settings") or user.settings), "session_epoch": epoch}
+        _restore_generated(db, data.get("generated_exercises", []))
         user.onboarded_at = datetime.fromisoformat(data["onboarded_at"]) if data.get("onboarded_at") else None
         # error_records <-> attempts reference each other: insert attempts without the link first
         atts = [_parse(Attempt, r, user.id) for r in data.get("attempts", [])]

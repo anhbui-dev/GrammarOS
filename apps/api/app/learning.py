@@ -174,7 +174,11 @@ def pick_exercise(db: Session, user_id, item: ReviewItem) -> Exercise | None:
     q = (
         select(Exercise)
         .outerjoin(last, last.c.exercise_id == Exercise.id)
-        .where(Exercise.grammar_point_id == item.grammar_point_id, Exercise.type.in_(types), Exercise.phase == "practice")
+        .where(
+            Exercise.grammar_point_id == item.grammar_point_id,
+            Exercise.type.in_(types),
+            Exercise.phase.in_(["practice", "generated"]),
+        )
         .order_by(last.c.t.asc().nulls_first(), Exercise.id)
     )
     return db.scalars(q).first()

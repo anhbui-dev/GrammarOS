@@ -135,3 +135,21 @@ def test_gemini_api_is_the_fallback_after_groq(db, monkeypatch):
     models = [p["model"] for p in ai.LLMClient(db).providers]
     assert models.index("api-model") > models.index("openai/gpt-oss-20b")
     assert models[-1].startswith("web:")
+
+
+def test_gold_set_is_well_formed():
+    from collections import Counter
+
+    from test_gold_set import load_items
+
+    from app.config import settings
+    from app.taxonomy import ERROR_TAGS
+
+    items = load_items()
+    assert Counter(i["label"] for i in items) == {"correct": 40, "error": 40, "ambiguous": 20}
+    assert len({i["sentence"] for i in items}) == len(items)
+    points = "".join(p.read_text(encoding="utf-8") for p in (settings.content_dir / "grammar").glob("*.md"))
+    for i in items:
+        assert f"id: {i['target']}\n" in points, i["target"]
+        assert set(i.get("expected_tags", [])) <= set(ERROR_TAGS)
+        assert (i["label"] == "error") == bool(i.get("expected_tags")), i["sentence"]

@@ -47,10 +47,15 @@ def find_user(db: Session, email: str) -> User | None:
     return db.scalars(select(User).where(func.lower(User.email) == normalize_email(email))).first()
 
 
+def session_epoch(user: User) -> int:
+    """Bumped by a password change, which signs out every other device."""
+    return int((user.settings or {}).get("session_epoch", 0))
+
+
 def set_session(resp: Response, user: User) -> None:
     resp.set_cookie(
         COOKIE,
-        _signer.sign(str(user.id).encode()).decode(),
+        _signer.sign(f"{user.id}:{session_epoch(user)}".encode()).decode(),
         max_age=MAX_AGE,
         httponly=True,
         samesite="lax",
@@ -63,12 +68,15 @@ def current_user(request: Request, db: Session = Depends(get_db)) -> User:
     if not token:
         raise HTTPException(401, "Cần đăng nhập")
     try:
-        user_id = uuid.UUID(_signer.unsign(token, max_age=MAX_AGE).decode())
+        uid, _, epoch = _signer.unsign(token, max_age=MAX_AGE).decode().partition(":")
+        user_id = uuid.UUID(uid)
     except (BadSignature, SignatureExpired, ValueError):
         raise HTTPException(401, "Phiên đăng nhập đã hết hạn") from None
     user = db.get(User, user_id)
     if user is None:
         raise HTTPException(401, "Tài khoản không còn tồn tại")
+    if (epoch or "0") != str(session_epoch(user)):  # cookies from before epochs carry none: they count as 0
+        raise HTTPException(401, "Phiên đăng nhập đã hết hạn")
     return user
 
 
