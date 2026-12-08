@@ -3,6 +3,7 @@
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
 import { Button, H1, H2, Loading, Muted } from "@/components/ui";
+import { play, setSound, soundOn } from "@/lib/sound";
 import { type AiUsage, api } from "@/lib/api";
 import { vi } from "@/messages/vi";
 
@@ -27,12 +28,20 @@ function ThemePicker() {
       document.documentElement.setAttribute("data-theme", v);
     }
   };
+  const [sound, setSoundState] = useState(soundOn);
   return (
+    <>
     <label className="grid max-w-md gap-1">{vi.settings.theme}
       <select className={field} value={theme} onChange={(e) => pick(e.target.value)}>
         {(["system", "light", "dark"] as const).map((k) => <option key={k} value={k}>{vi.settings.themes[k]}</option>)}
       </select>
     </label>
+    <label className="mt-3 flex min-h-11 items-center gap-3">
+      <input type="checkbox" className="size-4 accent-[var(--brand)]" checked={sound}
+        onChange={(e) => { setSound(e.target.checked); setSoundState(e.target.checked); if (e.target.checked) play("ok"); }} />
+      {vi.settings.sound}
+    </label>
+    </>
   );
 }
 

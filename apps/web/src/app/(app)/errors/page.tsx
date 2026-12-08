@@ -6,6 +6,7 @@ import { useSearchParams } from "next/navigation";
 import { AnnotatedSentence } from "@/components/AnnotatedSentence";
 import { ErrorRewrite } from "@/components/ExerciseRunner";
 import { Button, H1, Loading, Muted } from "@/components/ui";
+import { Sticker } from "@/components/Sticker";
 import { type ErrorRow, api } from "@/lib/api";
 import { marksFromIssue } from "@/lib/marks";
 import { vi } from "@/messages/vi";
@@ -42,7 +43,7 @@ function ErrorList() {
           </button>
         ))}
       </div>
-      {!data ? <Loading error={error} /> : data.items.length === 0 ? <Muted>{vi.errors.empty}</Muted> : (
+      {!data ? <Loading error={error} /> : data.items.length === 0 ? <><Sticker name="search" className="mb-3 size-32" /><Muted>{vi.errors.empty}</Muted></> : (
         <ul className="divide-y divide-rule border-y border-rule">
           {data.items.map((e) => (
             <li key={e.id} className="py-5">

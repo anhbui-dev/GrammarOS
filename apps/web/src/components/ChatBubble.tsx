@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { Sticker } from "@/components/Sticker";
 import { Button } from "@/components/ui";
 import { api } from "@/lib/api";
 import { vi } from "@/messages/vi";
@@ -68,14 +69,15 @@ export function ChatBubble() {
   if (!open) {
     return (
       <button type="button" onClick={() => setOpen(true)} aria-label={t.open}
-        className="fixed bottom-20 right-4 z-20 min-h-12 rounded-pop bg-ink px-4 font-semibold text-paper shadow-pop hover:bg-ink/90 md:bottom-6 md:right-6">
-        {t.bubble}
+        className="fixed bottom-24 right-4 z-20 flex min-h-14 items-center gap-2 rounded-pop bg-ink px-2 font-semibold text-paper shadow-pop hover:bg-ink/90 md:bottom-6 md:right-6 md:pr-5">
+        <Sticker name="wave" className="size-11" />
+        <span className="hidden md:inline">{t.bubble}</span>
       </button>
     );
   }
   return (
     <section aria-label={t.title} onKeyDown={(e) => e.key === "Escape" && setOpen(false)}
-      className="fixed bottom-20 right-4 z-20 flex max-h-[70dvh] w-[min(26rem,calc(100vw-2rem))] flex-col rounded-pop border border-rule bg-paper shadow-pop md:bottom-6 md:right-6">
+      className="fixed bottom-24 right-4 z-20 flex max-h-[70dvh] w-[min(26rem,calc(100vw-2rem))] flex-col rounded-pop border border-rule bg-surface shadow-pop md:bottom-6 md:right-6">
       <header className="flex items-center justify-between border-b border-rule px-4">
         <h2 className="font-semibold">{t.title}</h2>
         <Button variant="text" onClick={() => setOpen(false)}>{t.close}</Button>

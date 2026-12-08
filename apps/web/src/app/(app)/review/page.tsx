@@ -3,6 +3,7 @@
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
 import { ErrorRewrite, ExerciseRunner } from "@/components/ExerciseRunner";
+import { Sticker } from "@/components/Sticker";
 import { H1, Loading, Muted } from "@/components/ui";
 import { type QueueItem, api } from "@/lib/api";
 import { vi } from "@/messages/vi";
@@ -31,8 +32,8 @@ export default function ReviewPage() {
     <div className="max-w-6xl">
       <H1>{vi.review.title}</H1>
       {data.catch_up && <Muted className="mb-4 max-w-[68ch]">{vi.home.catchUp}</Muted>}
-      {items.length === 0 ? <Muted>{vi.review.empty}</Muted>
-        : i >= items.length ? <p className="text-l">{vi.review.done}</p>
+      {items.length === 0 ? <><Sticker name="relax" className="mb-3 size-36" /><Muted>{vi.review.empty}</Muted></>
+        : i >= items.length ? <><Sticker name="party" className="pop-in mb-3 size-36" /><p className="text-l">{vi.review.done}</p></>
         : (
           <>
             {/* Skill name is shown, grammar name is not: retrieval from context, not from the label (3B) */}

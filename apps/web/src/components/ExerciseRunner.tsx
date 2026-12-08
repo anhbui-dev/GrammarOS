@@ -2,9 +2,11 @@
 
 import { useEffect, useRef, useState } from "react";
 import { AnnotatedSentence } from "@/components/AnnotatedSentence";
+import { Sticker } from "@/components/Sticker";
 import { Button, RuledInput, StatusLabel, Timer } from "@/components/ui";
 import { type Answer, type AttemptOut, type Exercise, type Feedback, type LastAttempt, type Result, api } from "@/lib/api";
 import { marksFromIssue, marksFromIssues } from "@/lib/marks";
+import { play } from "@/lib/sound";
 import { vi } from "@/messages/vi";
 
 type Ctx = "lesson" | "lab" | "review" | "placement" | "stage_test";
@@ -13,6 +15,22 @@ type Review = { itemId: string; nextIn: Record<string, string> };
 
 const STATUS: Record<Result, "ok" | "bad" | "unsure"> = {
   correct: "ok", correct_alt: "ok", incorrect: "bad", unclear: "unsure",
+};
+
+/** The verdict, with a sticker and a soft tint. The words and mark inside carry the meaning on their own. */
+function Verdict({ out }: { out: AttemptOut }) {
+  const good = out.result === "correct" || out.result === "correct_alt";
+  const mood = out.feedback.ai_failed ? "oops" : good ? "cheer" : out.result === "incorrect" ? "think" : "read";
+  return (
+    <div className={`mt-5 flex max-w-[68ch] items-center gap-4 rounded-pop px-4 py-3 ${good ? "bg-ok-soft" : "bg-warn-soft"}`}>
+      <Sticker name={mood} className="pop-in size-20" />
+      <StatusLabel kind={STATUS[out.result]}>{vi.ex.result[out.result]}</StatusLabel>
+    </div>
+  );
+}
+
+const chime = (result: Result) => {
+  if (result !== "unclear") play(result === "incorrect" ? "no" : "ok");
 };
 
 export function ExerciseRunner({
@@ -45,6 +63,18 @@ export function ExerciseRunner({
 
   const canSubmit = response.trim().length > 0 && !busy && !out;
 
+  // multiple choice also answers to the number keys; once answered, 1-4 belong to the review rating
+  useEffect(() => {
+    if (ex.type !== "mcq" || out) return;
+    const onKey = (e: KeyboardEvent) => {
+      const typing = e.target instanceof HTMLTextAreaElement || (e.target instanceof HTMLInputElement && e.target.type !== "radio");
+      const option = ex.options[Number(e.key) - 1];
+      if (option && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) setResponse(option);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [ex, out]);
+
   async function submit() {
     if (!canSubmit) return;
     setBusy(true);
@@ -55,6 +85,7 @@ export function ExerciseRunner({
         json: { response, latency_ms: Date.now() - started.current, hint_level: hints.length, try_no: tryNo, context },
       });
       setOut(r);
+      chime(r.result);
       if (r.result === "unclear" || ex.type === "concept") await reveal(); // self-assessment needs the model
     } catch (e) {
       setErr(e instanceof Error ? e.message : String(e));
@@ -92,16 +123,22 @@ export function ExerciseRunner({
         {ex.ai && <p className="mt-1 text-s text-ink-muted">{vi.ex.aiPrompt}</p>}
         <div className="mt-4">
           {ex.type === "mcq" ? (
-            <fieldset className="space-y-1" disabled={!!out}>
+            <fieldset className="max-w-[68ch] space-y-2" disabled={!!out}>
               <legend className="sr-only">{ex.prompt}</legend>
-              {ex.options.map((o) => (
-                <label key={o} className="flex min-h-11 cursor-pointer items-center gap-3 font-en text-en">
-                  <input type="radio" name={ex.id} value={o} checked={response === o} className="size-4 accent-[var(--ink)]"
-                    onChange={() => setResponse(o)}
-                    onKeyDown={(e) => e.key === "Enter" && (e.preventDefault(), submit())} />
-                  {o}
-                </label>
-              ))}
+              {ex.options.map((o, n) => {
+                const picked = response === o;
+                const look = !picked ? "border-rule hover:border-ink-muted"
+                  : !out ? "border-ink" : out.result === "incorrect" ? "shake border-red-pen bg-warn-soft" : "border-green-pen bg-ok-soft";
+                return (
+                  <label key={o} className={`flex min-h-14 cursor-pointer items-center gap-3 rounded-btn border-2 bg-surface px-4 font-en text-en ${look}`}>
+                    <input type="radio" name={ex.id} value={o} checked={picked} className="size-4 accent-[var(--ink)]"
+                      onChange={() => setResponse(o)}
+                      onKeyDown={(e) => e.key === "Enter" && (e.preventDefault(), submit())} />
+                    <span className="min-w-0 flex-1">{o}</span>
+                    <kbd aria-hidden="true" className="hidden size-6 place-items-center rounded-input border border-rule font-ui text-s text-ink-muted sm:grid">{n + 1}</kbd>
+                  </label>
+                );
+              })}
             </fieldset>
           ) : ex.type === "gap_fill" ? (
             <label className="block max-w-xs">
@@ -130,9 +167,9 @@ export function ExerciseRunner({
           <div className="mt-2"><Timer seconds={60} onEnd={submit} /></div>
         )}
 
+        {out && <Verdict out={out} />}
         <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2">
           {!out && <Button variant="primary" onClick={submit} disabled={!canSubmit}>{vi.ex.check}</Button>}
-          {out && <StatusLabel kind={STATUS[out.result]}>{vi.ex.result[out.result]}</StatusLabel>}
           {(out?.result === "incorrect" || out?.feedback.ai_failed) && !answer && context !== "placement" && (
             <>
               {!noRetry && <Button onClick={retry}>{vi.ex.tryAgain}</Button>}
@@ -351,9 +388,11 @@ export function ErrorRewrite({
     if (!text.trim() || busy) return;
     setBusy(true);
     try {
-      setOut(await api<AttemptOut>(`/errors/${error.id}/rewrite`, {
+      const r = await api<AttemptOut>(`/errors/${error.id}/rewrite`, {
         method: "POST", json: { sentence: text, latency_ms: Date.now() - started.current },
-      }));
+      });
+      setOut(r);
+      chime(r.result);
     } finally {
       setBusy(false);
     }
@@ -370,10 +409,12 @@ export function ErrorRewrite({
         ) : (
           <RuledInput value={text} onChange={setText} onSubmit={submit} label={vi.ex.writeHere} rows={10} autoFocus />
         )}
-        <div className="mt-5 flex items-center gap-6">
-          {!out && <Button variant="primary" onClick={submit} disabled={!text.trim() || busy}>{vi.errorItem.submit}</Button>}
-          {out && <StatusLabel kind={STATUS[out.result]}>{vi.ex.result[out.result]}</StatusLabel>}
-        </div>
+        {out && <Verdict out={out} />}
+        {!out && (
+          <div className="mt-5">
+            <Button variant="primary" onClick={submit} disabled={!text.trim() || busy}>{vi.errorItem.submit}</Button>
+          </div>
+        )}
         {out?.feedback.message && <p className="mt-3 text-ink-muted">{out.feedback.message}</p>}
         {out && (
           // the explanation sits under the answer, read before rating, not in a side column

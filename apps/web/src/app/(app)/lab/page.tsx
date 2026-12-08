@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { ExerciseRunner } from "@/components/ExerciseRunner";
+import { Sticker } from "@/components/Sticker";
 import { Button, H1, Muted } from "@/components/ui";
 import { type Exercise, type Result, api } from "@/lib/api";
 import { vi } from "@/messages/vi";
@@ -31,9 +32,11 @@ export default function LabPage() {
         <div className="max-w-[68ch] space-y-4">
           <Muted>{vi.lab.intro}</Muted>
           {empty && <p>{vi.lab.empty}</p>}
-          {items && i >= items.length && !empty && <p className="text-l">{vi.lab.done(ok, graded.length)}</p>}
+          {items && i >= items.length && !empty && (
+            <><Sticker name="party" className="pop-in size-32" /><p className="text-l">{vi.lab.done(ok, graded.length)}</p></>
+          )}
           <label className="flex min-h-11 items-center gap-3">
-            <input type="checkbox" checked={timed} onChange={(e) => setTimed(e.target.checked)} className="size-4 accent-[var(--ink)]" />
+            <input type="checkbox" checked={timed} onChange={(e) => setTimed(e.target.checked)} className="size-4 accent-[var(--brand)]" />
             {vi.lab.timed}
           </label>
           <Button variant="primary" onClick={start}>{items ? vi.lab.again : vi.lab.start}</Button>

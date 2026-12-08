@@ -1,3 +1,5 @@
+from datetime import UTC, date, datetime, timedelta
+
 from conftest import EMAIL, PASSWORD
 
 from app import ai, main
@@ -90,3 +92,19 @@ def test_chat_gets_the_learners_own_record(client, db, user, monkeypatch):
     assert "(1)" in record and "He have a car" not in record
     assert "Stage 1" in record and "Test: locked, not taken" in record
     assert "Review items due today: 0" in record and EMAIL not in record and "[phone]" not in record
+
+
+def test_home_week_and_stickers_come_from_real_activity(client, db, user):
+    h = client.get("/api/v1/home").json()
+    assert h["stickers"] == [] and h["streak_days"] == 0 and h["week"] == [False] * 7 and h["days_to_exam"] is None
+    ex = db.query(Exercise).filter_by(grammar_point_id=GP, type="mcq").first()
+    now = datetime.now(UTC)
+    for day in range(5):  # five days in a row, ten correct answers
+        for _ in range(2):
+            db.add(Attempt(user_id=user.id, exercise_id=ex.id, response="x", result="correct", grading_tier="T1",
+                           created_at=now - timedelta(days=day)))
+    db.commit()
+    h = client.get("/api/v1/home").json()
+    assert h["streak_days"] == 5 and h["week"][h["today_index"]]
+    assert h["stickers"] == ["ten", "fire"]
+    assert main._longest_streak({date(2026, 1, 1), date(2026, 1, 2), date(2026, 1, 9)}) == 2

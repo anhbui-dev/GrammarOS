@@ -6,6 +6,7 @@ import { useParams } from "next/navigation";
 import { useState } from "react";
 import { ExerciseRunner } from "@/components/ExerciseRunner";
 import { Button, H1, H2, Loading, Muted, StatusLabel } from "@/components/ui";
+import { Sticker } from "@/components/Sticker";
 import { type Exercise, api } from "@/lib/api";
 import { vi } from "@/messages/vi";
 
@@ -48,6 +49,7 @@ export default function StageTestPage() {
       <p className="mb-4 text-ink-muted">{test.stage.title_vi}</p>
       {score ? (
         <div className="max-w-[68ch] space-y-4" role="status">
+          <Sticker name={score.passed ? "party" : "think"} className="pop-in size-36" />
           <p className="text-l font-semibold">{t.result(score.score, score.total)}</p>
           <StatusLabel kind={score.passed ? "ok" : "bad"}>{score.passed ? t.passed : t.failed}</StatusLabel>
           <H2>{t.byLesson}</H2>

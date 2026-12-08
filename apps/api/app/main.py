@@ -1003,7 +1003,16 @@ def home(user: User = Depends(current_user), db: Session = Depends(get_db)):
     # adaptive order (5): weak diagnostic first, fully-correct diagnostic last, else curriculum order
     todo.sort(key=lambda g: (float(diag.get(g.id) or 0) >= 1.0, g.order))
     nxt = todo[0] if todo else None
+    days = _study_days(db, user.id)
+    today = datetime.now(remind.VN).date()
+    monday = today - timedelta(days=today.weekday())
+    exam = user.settings.get("exam_date")
     return {
+        "streak_days": _streak(db, user.id, days),
+        "week": [monday + timedelta(days=i) in days for i in range(7)],
+        "today_index": today.weekday(),
+        "days_to_exam": (date.fromisoformat(exam) - today).days if exam else None,
+        "stickers": _stickers(db, user.id, days, states),
         "onboarded": user.onboarded_at is not None,
         "daily_minutes": user.settings.get("daily_minutes", 30),
         "review_due": len(q),
@@ -1093,9 +1102,13 @@ def progress(user: User = Depends(current_user), db: Session = Depends(get_db)):
     }
 
 
-def _streak(db: Session, user_id) -> int:
+def _study_days(db: Session, user_id) -> set[date]:
+    return {t.astimezone(remind.VN).date() for t in db.scalars(select(Attempt.created_at).where(Attempt.user_id == user_id))}
+
+
+def _streak(db: Session, user_id, days: set[date] | None = None) -> int:
     """Days in a row with at least one answer, ending today or yesterday (today may not be studied yet)."""
-    days = {t.astimezone(remind.VN).date() for t in db.scalars(select(Attempt.created_at).where(Attempt.user_id == user_id))}
+    days = _study_days(db, user_id) if days is None else days
     day = datetime.now(remind.VN).date()
     if day not in days:
         day -= timedelta(days=1)
@@ -1103,6 +1116,39 @@ def _streak(db: Session, user_id) -> int:
     while day in days:
         n, day = n + 1, day - timedelta(days=1)
     return n
+
+
+def _longest_streak(days: set[date]) -> int:
+    best = 0
+    for d in days:
+        if d - timedelta(days=1) not in days:  # only count from the start of a run
+            n = 1
+            while d + timedelta(days=n) in days:
+                n += 1
+            best = max(best, n)
+    return best
+
+
+def _stickers(db: Session, user_id, days: set[date], states: dict[str, str]) -> list[str]:
+    """Rewards for real milestones, derived from the learner's data: nothing to store, nothing to lose."""
+    lessons = sum(n >= 4 for n in _lesson_parts_done(db, user_id, states).values())
+    correct = db.scalar(
+        select(func.count(Attempt.id)).where(Attempt.user_id == user_id, Attempt.result.in_(["correct", "correct_alt"]))
+    )
+    tests = db.scalars(select(StageTest).where(StageTest.user_id == user_id, StageTest.finished_at.is_not(None))).all()
+    passed = {t.stage_id for t in tests if t.total and t.score / t.total >= STAGE_TEST_PASS}
+    longest = _longest_streak(days)
+    earned = {
+        "sprout": lessons >= 1,
+        "ten": correct >= 10,
+        "fire": longest >= 5,
+        "books": lessons >= 10,
+        "medal": bool(passed),
+        "crown": any(t.total and t.score == t.total for t in tests),
+        "rocket": longest >= 30,
+        "cup": passed >= {st["id"] for st in content_ops.load_roadmap()},
+    }
+    return [name for name, ok in earned.items() if ok]
 
 
 def _topic_coverage(db: Session, user_id) -> dict:
@@ -1365,7 +1411,7 @@ def learner_record(user: User, db: Session) -> str:
     lines = [
         f"Today: {datetime.now(remind.VN).date()}. Study time per day: {h['daily_minutes']} minutes. "
         f"Target band: {s.get('target_band') or 'not set'}. Exam date: {s.get('exam_date') or 'not set'}.",
-        f"Study streak: {_streak(db, user.id)} days. Review items due today: {h['review_due']} "
+        f"Study streak: {h['streak_days']} days. Review items due today: {h['review_due']} "
         f"({h['recurring_due']} are repeated errors).",
         f"Next lesson suggested: {nxt or 'none, all started'}.",
         "Most frequent errors, last 30 days: "

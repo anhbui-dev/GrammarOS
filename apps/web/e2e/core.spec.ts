@@ -23,6 +23,7 @@ async function login(page: Page) {
 }
 
 test("core loop: diagnostic, lesson, try before answer, review rating", async ({ page }) => {
+  test.setTimeout(120_000); // the review may serve a sentence that waits for AI grading
   await login(page);
   await page.request.delete("/api/v1/data"); // lessons resume saved answers; every run starts fresh
   await page.goto("/grammar/grammar_sva_001");
@@ -201,15 +202,25 @@ test("light mode can be chosen even when the system is dark, and it sticks", asy
   await login(page);
   const bg = () => page.evaluate(() => getComputedStyle(document.body).backgroundColor);
   await page.goto("/settings");
-  expect(await bg()).toBe("rgb(20, 27, 43)"); // follows the system
+  expect(await bg()).toBe("rgb(27, 20, 16)"); // follows the system
   const pick = page.getByLabel("Chế độ màu (lưu trên thiết bị này)");
   await pick.selectOption({ label: "Sáng" });
-  expect(await bg()).toBe("rgb(250, 251, 252)");
+  expect(await bg()).toBe("rgb(251, 245, 236)");
   await page.goto("/grammar");
-  expect(await bg()).toBe("rgb(250, 251, 252)"); // saved across pages and reloads
+  expect(await bg()).toBe("rgb(251, 245, 236)"); // saved across pages and reloads
   await page.goto("/settings");
   await page.getByLabel("Chế độ màu (lưu trên thiết bị này)").selectOption({ label: "Theo hệ thống" });
-  expect(await bg()).toBe("rgb(20, 27, 43)");
+  expect(await bg()).toBe("rgb(27, 20, 16)");
+});
+
+test("phone bar holds the daily places, the rest sits behind Thêm", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await login(page);
+  await page.goto("/");
+  await page.getByRole("button", { name: "Thêm" }).click();
+  await page.getByRole("link", { name: "Sổ lỗi" }).click();
+  await page.waitForURL("/errors");
+  await expect(page.getByRole("button", { name: "Thêm" })).toHaveAttribute("aria-expanded", "false");
 });
 
 const PAGES = ["/register", "/", "/grammar", "/grammar/grammar_pp_ps_001", "/review", "/errors", "/progress", "/settings", "/knowledge", "/knowledge/topic_technology",

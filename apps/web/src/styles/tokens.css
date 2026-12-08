@@ -1,14 +1,20 @@
 /* Design tokens, PRD 28.3. Components use only these (through Tailwind names). */
 :root {
-  --paper: light-dark(#fafbfc, #141b2b);
-  --paper-sunken: light-dark(#eef3f8, #1b2438);
-  --rule: light-dark(#d5e3f2, #2c3853);
-  --margin: light-dark(#f2b5b0, #6b3a3a);
-  --ink: light-dark(#1d2b4a, #e6eaf2);
-  --ink-muted: light-dark(#5b6780, #9aa6bd);
-  --red-pen: light-dark(#c23b30, #ff8176);
-  --green-pen: light-dark(#2c7751, #6cc79a);
-  --pencil: light-dark(#85650f, #e2b94f);
+  --paper: light-dark(#fbf5ec, #1b1410);
+  --paper-sunken: light-dark(#f3ebdf, #261d17);
+  --rule: light-dark(#e6d9c8, #3b2e24);
+  --margin: light-dark(#efb4ae, #6b3a3a);
+  --ink: light-dark(#2e1f14, #f5ebe2);
+  --ink-muted: light-dark(#725f50, #b09d8d);
+  --red-pen: light-dark(#bd2f3d, #ff8a90);
+  --green-pen: light-dark(#126d47, #55d39b);
+  --pencil: light-dark(#7d5c0a, #e2b94f);
+  --surface: light-dark(#ffffff, #261d17);
+  --brand: light-dark(#b54514, #ff9a63); /* the one primary action */
+  --on-brand: light-dark(#ffffff, #36160a);
+  --leaf: light-dark(#c8e89a, #4d6423); /* current nav item, headline marker */
+  --ok-soft: light-dark(#dcf3e7, #143528);
+  --warn-soft: light-dark(#fff0c4, #3a3113);
   --highlighter: light-dark(color-mix(in srgb, #ffe680 55%, transparent), color-mix(in srgb, #ffe680 28%, transparent));
   --focus: light-dark(#2f5fd0, #8fb0ff);
   --pop-shadow: 0 4px 16px color-mix(in srgb, var(--ink) 12%, transparent);

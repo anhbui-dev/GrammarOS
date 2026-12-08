@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Button, H1, H2, Loading, Muted } from "@/components/ui";
+import { Sticker } from "@/components/Sticker";
 import { type Draft, api } from "@/lib/api";
 import { vi } from "@/messages/vi";
 
@@ -33,8 +34,13 @@ export default function WritingPage() {
 
   return (
     <div className="max-w-6xl">
-      <H1>{t.title}</H1>
-      <Muted className="mb-6 max-w-[68ch]">{t.intro}</Muted>
+      <div className="flex max-w-3xl items-start justify-between gap-4">
+        <div>
+          <H1>{t.title}</H1>
+          <Muted className="mb-6 max-w-[60ch]">{t.intro}</Muted>
+        </div>
+        <Sticker name="write" className="size-24 md:size-28" />
+      </div>
       <p className="mb-6"><Link href="/writing/method" className="underline underline-offset-4">{t.method.open}</Link></p>
 
       <H2>{t.myDrafts}</H2>

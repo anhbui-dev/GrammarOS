@@ -1984,327 +1984,124 @@ Vì chỉ có một người dùng, dùng thiết kế **so sánh trong cùng m�
 
 ## 28. Design system và prompt giao diện
 
-> Mục này khóa hướng giao diện để AI agent không tự rơi vào các mặc định
-> quen thuộc của giao diện do AI sinh ra. Bản đầy đủ nên được tách
-> thành `docs/DESIGN_SYSTEM.md`.
+> Chủ dự án chốt hướng này ngày 2026-12-09, thay cho hướng "vở bài tập"
+> phẳng, không minh họa trước đó. AI agent làm theo mục này, không tự
+> thêm hướng khác.
 
-### 28.1 Hướng thiết kế: vở bài tập được thầy cô chữa
+### 28.1 Hướng thiết kế: vở học sinh có bạn Capybara
 
-GrammarOS là công cụ học và chữa câu, nên chất liệu thị giác lấy từ
-chính việc đó: trang vở kẻ ngang của học sinh Việt Nam, đường lề đỏ, mực
-xanh đen của người viết, và bút đỏ của người chữa bài. Không bắt chước
-vỏ ngoài (không texture giấy, không chữ viết tay, không hình ghim hay
-băng dính); chỉ dùng **logic của việc chữa bài** làm ngôn ngữ giao diện.
+Ấm, gọn, vui vừa đủ. Nền giấy ấm, mực nâu đen, một màu cam đất cho hành
+động chính, xanh lá non cho mục đang chọn. Giữ **logic chữa bài**: câu
+của người học nằm trên dòng kẻ và được chữa bằng ký hiệu thật. Bạn đồng
+hành là **Capybara đội quýt** (sticker SVG tự vẽ) xuất hiện đúng lúc:
+chào, đúng, sai, ôn xong, trống, AI gián đoạn.
 
--   **Một điểm táo bạo duy nhất:** câu của người học được hiển thị trên
-    dòng kẻ và được chữa bằng ký hiệu chữa bài thật (gạch chân lượn sóng,
-    dấu chèn `^`, gạch ngang chữ thừa, chữ sửa viết phía trên). Đây là
-    thứ người dùng nhớ.
--   **Mọi thứ còn lại yên tĩnh:** phẳng, không thẻ, không đổ bóng, không
-    gradient, nhiều khoảng trắng, ngăn cách bằng đường kẻ và khoảng cách
-    thay vì khung.
--   **Cấu trúc mang thông tin:** cột lề bên phải dùng cho ghi chú "Vì
-    sao?", quy tắc liên quan và mã nguồn; đường lề đỏ chỉ xuất hiện ở
-    màn hình bài học và bài luyện, nơi cột lề thực sự có nội dung.
--   **Tiếng Việt là ngôn ngữ chính của giao diện:** font phải hỗ trợ
-    đầy đủ dấu tiếng Việt, line-height đủ rộng cho dấu chồng.
+-   Nội dung đọc vẫn phẳng và theo hàng có đường kẻ; khung bo góc chỉ cho
+    việc cần tách ra (lịch tuần, sổ sticker, phản hồi, popover).
+-   Tiếng Việt là ngôn ngữ chính: mọi font phải hiện đúng dấu chồng
+    (kiểm tra "ầ ề ồ ễ ẩ" bằng ảnh chụp).
 
 ### 28.2 Những gì cố ý tránh
 
-Kết quả rà soát phương án so với các mặc định thường gặp: nền kem + serif
-tương phản cao + màu đất nung bị loại; nền gần đen + một màu nhấn chói bị
-loại; bố cục báo chí với đường kẻ mảnh và góc vuông hoàn toàn bị loại. Chọn
-nền trắng hơi lạnh, mực xanh đen và bút đỏ, vì xuất phát từ vở học sinh
-chứ không từ kho mẫu có sẵn.
-
-**Danh sách dấu hiệu "giao diện do AI sinh ra" cần tránh** (agent phải tự
-kiểm tra, mục 28.9):
-
--   Gradient (nền, chữ, nút, viền), glassmorphism, blob, hạt nhiễu trang
-    trí, hào quang sau thẻ.
--   Emoji hoặc biểu tượng lấp lánh (sparkles) làm icon; huy hiệu "AI".
--   Mọi thứ bị cắt thành thẻ bo tròn giống nhau, cùng một bóng mờ xám.
--   Một bán kính bo cho tất cả các phần tử, bất kể cấp bậc.
--   Hàng ba thẻ tính năng giống hệt nhau; hero căn giữa kiểu quảng cáo.
--   Số lớn + nhãn nhỏ + màu nhấn gradient làm ô chỉ số (KPI tile).
--   Nhãn IN HOA giãn chữ phía trên tiêu đề; chuỗi meta nối bằng dấu chấm
-    giữa; nhãn dạng "TỪ — mảnh"; mũi tên `→` gắn vào nút và liên kết.
--   Nhấn mạnh một từ trong tiêu đề bằng nghiêng hoặc đổi màu.
--   Đánh số 01, 02, 03 cho nội dung không phải là một chuỗi bước.
--   Hiệu ứng trượt-lên-và-mờ-dần cho từng khối, hover nảy cho mọi thẻ.
--   Câu chào mừng kiểu "Chào mừng trở lại!", lời khen chung chung ("Tuyệt
-    vời!"), và nhãn "AI-powered".
--   Ảnh minh họa stock, hình do AI tạo, biểu đồ giả để làm đầy khoảng
-    trống.
+-   Gradient trang trí, glassmorphism, blob, hào quang.
+-   Emoji và hình lấy từ kho (kể cả bộ emoji 3D); minh họa chỉ dùng
+    sticker trong `lib/stickers.ts`.
+-   Lưới thẻ giống nhau, ô chỉ số "số lớn + nhãn nhỏ", nhãn in hoa.
+-   Sticker làm vật trang trí lặp lại: mỗi màn tối đa một nhân vật lớn.
+-   Phần thưởng giả: sticker chỉ mở theo mốc học tính từ dữ liệu thật.
+-   Âm thanh khi bấm nút thường hoặc tự phát khi mở trang.
 
 ### 28.3 Token
 
-Tất cả giá trị nằm trong `src/styles/tokens.css` dưới dạng CSS variables
-và được Tailwind ánh xạ; component không được viết màu hay kích thước
-tùy ý.
+Giá trị nằm trong `src/styles/tokens.css`; component chỉ dùng tên token.
 
-**Màu (chế độ sáng):**
+| Token | Sáng | Vai trò |
+|---|---|---|
+| `--paper` | `#fbf5ec` | Nền trang |
+| `--surface` | `#ffffff` | Khung, lựa chọn, popover |
+| `--paper-sunken` | `#f3ebdf` | Vùng nhập, công thức |
+| `--ink` / `--ink-muted` | `#2e1f14` / `#725f50` | Chữ |
+| `--brand` | `#b54514` | Hành động chính (một nút mỗi màn) |
+| `--leaf` | `#c8e89a` | Mục đang chọn, vệt đánh dấu tiêu đề |
+| `--ok-soft` / `--warn-soft` | `#dcf3e7` / `#fff0c4` | Nền phản hồi |
+| `--red-pen`, `--green-pen`, `--pencil` | | Chỉ cho đúng, sai, chưa chắc |
 
-  Token              Giá trị     Vai trò
-  ------------------ ----------- ----------------------------------------
-  `--paper`          `#FAFBFC`   Nền trang (trắng hơi lạnh)
-  `--paper-sunken`   `#EEF3F8`   Khối công thức, vùng nhập
-  `--rule`           `#D5E3F2`   Dòng kẻ ngang, đường phân cách
-  `--margin`         `#F2B5B0`   Đường lề đỏ nhạt (chỉ bài học, bài luyện)
-  `--ink`            `#1D2B4A`   Chữ chính và nút chính (mực xanh đen)
-  `--ink-muted`      `#5B6780`   Chữ phụ, chú thích
-  `--red-pen`        `#C23B30`   Lỗi, ký hiệu chữa bài
-  `--green-pen`      `#2F7D55`   Đúng
-  `--pencil`         `#8C6A12`   Chưa chắc, chưa tự nhiên, cần ngữ cảnh
-  `--highlighter`    `#FFE680`   Làm nổi cấu trúc mục tiêu (dùng độ mờ
-                                 khoảng 55%)
-  `--focus`          `#2F5FD0`   Vòng focus
+Chữ: **Bricolage Grotesque** cho tiêu đề (nạp file `600.css` có
+`unicode-range`, không nạp từng subset), Be Vietnam Pro cho giao diện,
+Literata cho câu tiếng Anh, JetBrains Mono cho công thức.
 
-**Màu (chế độ tối):** `--paper #141B2B`, `--paper-sunken #1B2438`,
-`--rule #2C3853`, `--margin #6B3A3A`, `--ink #E6EAF2`,
-`--ink-muted #9AA6BD`, `--red-pen #FF8176`, `--green-pen #6CC79A`,
-`--pencil #E2B94F`, `--highlighter` độ mờ khoảng 28%,
-`--focus #8FB0FF`.
+Bo góc: ô nhập 10 px, nút 12 px, khung và popover 18 px. Bóng chỉ cho
+popover và sticker.
 
-Quy tắc màu: nút chính dùng `--ink` làm nền và `--paper` làm chữ; màu bút
-đỏ **chỉ** dành cho lỗi và ký hiệu chữa bài, không dùng làm màu thương
-hiệu. Trạng thái luôn có thêm dấu hiệu khác màu (hình ký hiệu, chữ) để
-không phụ thuộc màu. Các giá trị trên là điểm khởi đầu: **chạy kiểm tra
-độ tương phản (AA) cho mọi cặp chữ/nền trước khi chốt**.
-
-**Chữ:**
-
-  Vai trò                   Font đề xuất       Ghi chú
-  ------------------------- ------------------ -------------------------------
-  Giao diện và nội dung     Be Vietnam Pro     Thiết kế riêng cho tiếng Việt
-  tiếng Việt
-  Câu tiếng Anh, bài viết   Literata           Dễ đọc ở đoạn dài; dùng cho câu
-  của người học                                ví dụ và câu cần chữa
-  Công thức cấu trúc        JetBrains Mono     Chỉ dùng cho công thức như
-                                               `S + have/has + V3`
-
-Quy tắc: tự host font (ví dụ qua Fontsource), chỉ nạp subset latin và
-**vietnamese**; **xác nhận từng font hiển thị đủ dấu tiếng Việt** trước
-khi chốt, nếu không thì thay bằng font tương đương. Không dùng font mono
-cho nhãn dữ liệu nhỏ, không dùng chữ in hoa cho nhãn. Tiêu đề viết theo
-kiểu câu thường (sentence case).
-
-  Bậc        Cỡ     Line-height   Dùng cho
-  ---------- ------ ------------- ------------------------------------
-  `text-s`   13 px  1.5           Chú thích, mã nguồn trong cột lề
-  `text-m`   15 px  1.6           Giao diện, nút, bảng
-  `text-l`   17 px  1.7           Nội dung bài học tiếng Việt
-  `en-body`  20 px  28 px         Câu tiếng Anh trên dòng kẻ
-  `h3`       20 px  1.35          Tiêu đề nhỏ
-  `h2`       25 px  1.3           Tiêu đề phần
-  `h1`       32 px  1.2           Tiêu đề màn hình
-
-Độ rộng dòng đọc tối đa khoảng 68 ký tự. Dòng kẻ trong vùng luyện viết
-dùng **đơn vị 28 px** để chữ tiếng Anh nằm đúng trên dòng.
-
-**Khoảng cách, bo góc, độ nổi, chuyển động:**
-
--   Khoảng cách theo bội số 4 px; nhịp dọc của vùng luyện viết 28 px.
--   Bo góc phân cấp: đường kẻ 0; ô nhập 2 px; nút 3 px; popover 6 px.
-    Không có thẻ bo tròn.
--   Không đổ bóng, trừ popover (viền 1 px kèm bóng nhẹ pha màu mực).
--   Chuyển động chỉ để đáp lại hành động của người dùng, 120--200 ms,
-    không nảy. Điểm duy nhất có "biểu diễn": khi phản hồi xuất hiện, các
-    ký hiệu chữa bài được vẽ lần lượt (khoảng 220 ms mỗi nét, cách nhau
-    60 ms). Tôn trọng `prefers-reduced-motion` (hiện ngay, không animate).
+Chuyển động 120--450 ms, chỉ để đáp lại người dùng: sticker phản hồi bật
+ra, lựa chọn sai rung một lần, ký hiệu chữa bài vẽ lần lượt. Tôn trọng
+`prefers-reduced-motion`.
 
 ### 28.4 Bố cục
 
-**Khung ứng dụng:** cột điều hướng trái (7 mục ở mục 10, chỉ chữ, mục
-hiện tại có gạch dưới `--ink`), cột nội dung ở giữa, cột lề ghi chú bên
-phải. Trên màn hình hẹp, cột lề thu thành phần mở rộng ngay dưới đoạn
-liên quan và điều hướng thành thanh dưới.
-
-``` text
-Bài luyện (màn hình rộng)
-+--------+------------------------------------+--------------------+
-| Home   | Tình huống                         |   Ghi chú          |
-| Grammar|  Bạn kể về thay đổi ở nơi làm việc |   (hiện sau khi    |
-| ...    |  trong ba năm qua.                 |   nộp bài)         |
-|        |                                    |                    |
-|        | ______________________________     |                    |
-|        | ______________________________     |                    |
-|        | ______________________________     |                    |
-|        |                                    |                    |
-|        | [Kiểm tra câu]   Gợi ý: ...        |                    |
-+--------+------------------------------------+--------------------+
-
-Sau khi nộp: câu hiện trên dòng kẻ với ký hiệu chữa bài, ghi chú
-"Vì sao?" xuất hiện ở cột lề cạnh đúng câu bị chữa.
-```
-
-Quy tắc bố cục:
-
--   Mỗi màn hình có **một hành động chính** (một nút `--ink`).
--   Căn trái cho toàn bộ nội dung đọc; không căn giữa đoạn văn.
--   Không dựng lưới thẻ; nhóm nội dung bằng tiêu đề, khoảng cách và
-    đường kẻ.
--   Bảng điều khiển (Home, Progress) là danh sách và bảng có dòng kẻ,
-    không phải lưới ô chỉ số.
+-   Máy tính: menu trái có icon và chữ cho đủ mục; nội dung giữa; cột
+    phải cho thông tin phụ (tuần này, sổ sticker, ghi chú "Vì sao?").
+-   Điện thoại: thanh dưới 5 nút (Hôm nay, Học, Ôn tập, Viết, Thêm); phần
+    còn lại nằm trong "Thêm".
+-   Mỗi màn hình có **một hành động chính** (nút `--brand`).
 
 ### 28.5 Component
 
-  Component            Đặc tả
-  -------------------- ---------------------------------------------------
-  `AnnotatedSentence`  Thành phần trung tâm. Câu trên dòng kẻ 28 px. Lỗi:
-                       gạch chân lượn sóng `--red-pen`. Thiếu từ: dấu `^`
-                       và chữ sửa viết phía trên bằng Literata nghiêng. Từ
-                       thừa: gạch ngang. Chưa tự nhiên: gạch chân chấm
-                       `--pencil`. Cấu trúc mục tiêu dùng đúng: nền
-                       `--highlighter`. Mỗi ký hiệu có `aria-label` mô tả
-                       lỗi bằng chữ.
-  `RuledInput`         Vùng viết trên dòng kẻ; đếm từ khi bài yêu cầu;
-                       không hiện nhãn cấu trúc ở bài không nhãn.
-  `RuleBlock`          Quy tắc cốt lõi: nền `--paper-sunken`, công thức
-                       bằng font mono, không viền, bo 2 px.
-  `ContrastPair`       Hai câu cạnh nhau (hoặc chồng lên trên màn hình
-                       hẹp) với câu hỏi "ý nào cần diễn đạt?"; ngăn bằng
-                       một đường kẻ dọc.
-  `HintLadder`         Ba nút chữ: "Gợi ý ngữ cảnh", "Nhắc quy tắc", "Xem
-                       câu mẫu", kèm dòng nhỏ nói rõ ảnh hưởng đến lịch
-                       ôn (mục 20.5).
-  `FeedbackNote`       Ghi chú ở cột lề: lời giải thích tiếng Việt, mã
-                       quy tắc, nguồn; nhãn trung tính "Phản hồi do AI
-                       tạo" kèm mã nguồn, không dùng biểu tượng riêng cho
-                       AI.
-  `ReviewRating`       Bốn nút "Chưa nhớ", "Khó", "Nhớ được", "Dễ" ứng
-                       với Again/Hard/Good/Easy, phím 1--4, hiện khoảng
-                       cách ôn kế tiếp bằng chữ ("lần sau: 3 ngày").
-  `ErrorRow`           Một hàng trong Sổ lỗi: câu gốc với dấu chữa, câu
-                       sửa, tag, trạng thái bằng chữ. Là hàng trong danh
-                       sách có đường kẻ, không phải thẻ.
-  `MasteryMeter`       Thanh ngang chia 5 đoạn theo 5 thành phần (mục
-                       22.5). Đoạn thiếu dữ liệu tô gạch chéo kèm chữ
-                       "chưa đủ dữ liệu". Không dùng đồng hồ tròn và
-                       không hiện phần trăm làm tiêu đề.
-  `Timer`              Chỉ hiện số giây còn lại bằng chữ; không vòng tròn
-                       đếm ngược.
-  `StatusLabel`        Chữ thường kèm ký hiệu (✓ ✗ ?) thay vì huy hiệu
-                       nhiều màu. Ký hiệu vẽ bằng SVG cùng nét với bộ icon.
-
-Biểu đồ: gán nhãn trực tiếp trên đường/cột, một trục, không legend khi
-tránh được, màu chính `--ink`, chỉ dùng `--red-pen` để nhấn đúng một điểm
-cần chú ý. Không biểu đồ 3D, không biểu đồ để lấp chỗ trống.
-
-Icon: một bộ duy nhất (Lucide), nét 1.5 px, chỉ cho hành động chức năng
-(đóng, mở rộng, đồng hồ). Không emoji, không biểu tượng "AI".
+-   `AnnotatedSentence`: thành phần trung tâm, lỗi gạch lượn sóng đỏ,
+    thiếu từ dấu `^`, thừa từ gạch ngang, chưa tự nhiên gạch chấm.
+-   `Sticker`: SVG `aria-hidden`, luôn đi kèm chữ nói cùng nội dung.
+-   Phản hồi bài tập: nền `--ok-soft` hoặc `--warn-soft`, sticker và
+    `StatusLabel` (chữ kèm ký hiệu).
+-   `ReviewRating`, `HintLadder`, `FeedbackNote`, `MasteryMeter`,
+    `RuledInput`, `RuleBlock`, `ContrastPair`: như hiện có.
+-   Icon: chỉ Lucide, nét 1.9.
+-   Âm thanh: `lib/sound.ts`, tạo bằng Web Audio, hai tiếng (đúng, sai),
+    tắt được ở Cài đặt.
 
 ### 28.6 Giọng văn trên giao diện
 
--   Tiếng Việt đơn giản, câu thường, động từ rõ ràng, không lấp chữ.
--   Nút nói đúng điều sẽ xảy ra: "Kiểm tra câu", "Thử lại", "Xem đáp án",
-    "Lưu vào sổ lỗi". Một hành động giữ **cùng một tên** xuyên suốt luồng.
--   Lỗi và trạng thái trống chỉ hướng dẫn, không xin lỗi, không đùa:
-    -   Lỗi: "Chưa kiểm tra được câu này. Kết nối tới dịch vụ AI bị gián
-        đoạn. Bạn có thể thử lại hoặc bỏ qua, câu vẫn được lưu."
-    -   Trống: "Sổ lỗi chưa có mục nào. Hoàn thành một bài luyện để lỗi
-        đầu tiên được lưu ở đây."
--   Không khen chung chung ("Tuyệt vời!"); phản hồi nêu điều cụ thể đã
-    làm đúng, ví dụ "Câu này dùng đúng thì hiện tại hoàn thành vì kết quả
-    còn liên quan đến bây giờ."
--   Không dùng nhãn quảng cáo ("AI-powered", "thông minh"). Nói rõ đầu
-    ra do AI tạo và dựa trên nguồn nào.
+Tiếng Việt đơn giản, câu thường, nút nói đúng điều sẽ xảy ra. Lỗi và
+trạng thái trống chỉ hướng dẫn. Phản hồi nêu điều cụ thể, không khen
+chung chung. Nói rõ đầu ra do AI tạo và dựa trên nguồn nào.
 
 ### 28.7 Khả năng truy cập và responsive
 
--   Tương phản chữ đạt AA; vòng focus 2 px `--focus` cách phần tử 2 px,
-    luôn hiện khi dùng bàn phím.
--   Mục tiêu chạm tối thiểu 44 px; toàn bộ bài luyện dùng được bằng bàn
-    phím (Enter để nộp, 1--4 để chấm ôn tập).
--   Thiết kế theo mobile-first; kiểm tra ở 390 px và 1280 px; không cuộn
-    ngang; vùng viết luôn thấy được khi bàn phím ảo mở.
--   Mọi thông tin truyền bằng màu phải có dấu hiệu thứ hai (hình ký hiệu
-    hoặc chữ).
--   Hỗ trợ `prefers-color-scheme` và `prefers-reduced-motion`.
+-   Tương phản chữ đạt AA ở cả sáng và tối; vòng focus 2 px `--focus`.
+-   Mục tiêu chạm tối thiểu 44 px; bài luyện dùng được bằng bàn phím
+    (số để chọn đáp án, Enter để nộp, 1--4 để chấm ôn tập).
+-   Kiểm tra ở 390 px và 1280 px; không cuộn ngang.
+-   Thông tin truyền bằng màu phải có dấu hiệu thứ hai.
 
 ### 28.8 Quy tắc triển khai
 
-1.  Tạo `tokens.css` trước mọi component; Tailwind chỉ đọc từ token.
-2.  Radix chỉ cung cấp hành vi; nếu dùng mã từ shadcn/ui thì **xóa hết
-    style mặc định** (bán kính, bóng, bảng màu zinc/slate) rồi áp token.
-3.  Chuỗi giao diện chỉ nằm trong `messages/vi.ts`.
-4.  `AnnotatedSentence` làm đầu tiên, có Storybook hoặc trang thử riêng và
-    test Playwright chụp màn hình cho từng loại ký hiệu.
-5.  Không thêm thư viện animation; chuyển động dùng CSS và SVG
-    `stroke-dashoffset`.
-6.  Không thêm hình ảnh minh họa; logo là chữ "GrammarOS" bằng Be Vietnam
-    Pro.
+1.  Màu, cỡ chữ, bo góc chỉ lấy từ token.
+2.  Chuỗi giao diện chỉ nằm trong `messages/vi.ts`.
+3.  Không thêm thư viện animation hay âm thanh.
+4.  Sticker mới vẽ cùng nét với bộ hiện có trong `lib/stickers.ts`.
 
-### 28.9 Checklist kiểm tra trước khi coi UI là xong
+### 28.9 Checklist trước khi coi UI là xong
 
-Agent chụp màn hình bằng Playwright ở 390 px và 1280 px, cả sáng và tối,
-rồi tự trả lời từng câu (có/không) và sửa trước khi báo hoàn thành:
+Chụp Playwright ở 390 px và 1280 px, sáng và tối, rồi trả lời:
 
-1.  Có gradient, bóng, kính mờ, emoji, icon lấp lánh nào không?
-2.  Có khối nào là thẻ bo tròn giống hệt nhau không?
-3.  Có nhãn in hoa, chuỗi nối bằng dấu chấm giữa, mũi tên trong nút, số
-    thứ tự cho nội dung không phải chuỗi bước không?
-4.  Có ô chỉ số "số lớn + nhãn nhỏ" không?
-5.  Mỗi màn hình có đúng một nút chính không?
-6.  Mọi màu và cỡ chữ đều lấy từ token không?
-7.  Dấu tiếng Việt hiển thị đủ, không bị cắt ở dòng và ở nút?
-8.  Trạng thái đúng/sai/chưa chắc có dấu hiệu ngoài màu không?
-9.  Điều hướng và bài luyện dùng được hoàn toàn bằng bàn phím?
-10. Câu chữ có lời khen chung chung, lời xin lỗi hay nhãn quảng cáo
-    không?
+1.  Dấu tiếng Việt đúng ở cả tiêu đề và nút?
+2.  Màu và cỡ chữ đều từ token? Chữ đủ tương phản ở chế độ tối?
+3.  Mỗi màn hình đúng một nút chính?
+4.  Có cuộn ngang hay chữ bị bóp ở 390 px không?
+5.  Trạng thái đúng/sai/chưa chắc có dấu hiệu ngoài màu?
+6.  Sticker có chữ đi kèm, không lặp lại để trang trí?
+7.  Dùng được hoàn toàn bằng bàn phím, và khi giảm chuyển động?
 
 ### 28.10 Prompt dùng cho AI agent làm giao diện
 
-Dán nguyên khối vào đầu mỗi tác vụ UI. (Viết bằng tiếng Anh để agent
-bám sát; chuỗi giao diện hiển thị vẫn bằng tiếng Việt.)
-
 ``` text
-You are building UI for GrammarOS, a personal IELTS grammar practice app for
-a Vietnamese learner. Read docs/DESIGN_SYSTEM.md (section 28 of the PRD)
-before writing any component. Follow it exactly.
-
-Concept: the interface borrows the logic of a corrected school exercise book.
-The learner's sentence sits on ruled lines and is marked up with real
-proofreading marks. This is the ONE expressive element. Everything else is
-quiet, flat and typographic.
-
-Hard rules:
-- Use only tokens from src/styles/tokens.css. No ad-hoc colours, sizes or
-  radii. Light and dark themes both required.
-- Fonts: Be Vietnam Pro (UI and Vietnamese text), Literata (English sentences
-  and learner writing), JetBrains Mono (grammar formulas only). Self-host,
-  subsets latin + vietnamese. Verify Vietnamese diacritics render correctly.
-- No cards. No shadows except popovers. No gradients, glassmorphism, blobs,
-  emoji, sparkle or "AI" icons, stock images, or generated illustrations.
-- Radius is hierarchical: rules 0, inputs 2px, buttons 3px, popovers 6px.
-- No ALL-CAPS labels, no eyebrow labels above headings, no middle-dot meta
-  strings, no arrows in buttons or links, no numbered markers unless the
-  content is a real sequence, no emphasis of a single word in headings.
-- Dashboards are ruled lists and tables, not KPI tiles. Charts: direct
-  labels, one axis, ink colour, red pen only for the single point of
-  attention. No decorative charts.
-- One primary action per screen. Left-aligned reading text, measure <= 68ch.
-- Motion only in response to user actions, 120-200ms, no bounce. The one
-  staged moment: proofreading marks draw in sequence when feedback appears.
-  Respect prefers-reduced-motion.
-- Every state conveyed by colour must also have a second cue (symbol or text).
-- UI copy is Vietnamese, sentence case, plain verbs, in src/messages/vi.ts
-  only. Buttons say exactly what happens. Errors say what went wrong and how
-  to fix it, without apologising. No generic praise, no marketing labels.
-- Accessibility: WCAG AA contrast, visible 2px focus ring, 44px touch
-  targets, full keyboard operation.
-
-Process:
-1. Build AnnotatedSentence first, with a test page and Playwright screenshots
-   for every mark type (error, missing word, extra word, unnatural, target
-   structure).
-2. Then build the screen you were asked for.
-3. Take screenshots at 390px and 1280px, light and dark. Answer the
-   checklist in section 28.9 and fix every "yes" on a forbidden item before
-   reporting done.
-4. Report what you built, which checklist items you fixed, and anything in
-   the design system that was ambiguous. Do not invent new tokens or
-   components without saying so.
+Read section 28 of docs/PRD.md before writing UI for GrammarOS. Warm paper,
+brown ink, one terracotta primary action, leaf green for the current item.
+The learner's sentence sits on ruled lines with real proofreading marks.
+The companion is a capybara drawn in lib/stickers.ts; use it where it says
+something (greeting, right, wrong, done, empty, AI unavailable) and keep the
+same drawing style for new stickers. Icons are Lucide only. No gradients,
+emoji, stock art or KPI tiles. Tokens only, light and dark, Vietnamese copy in
+messages/vi.ts. Screenshot at 390px and 1280px and answer checklist 28.9.
 ```
 
 ------------------------------------------------------------------------

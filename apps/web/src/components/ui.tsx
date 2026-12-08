@@ -11,8 +11,8 @@ type BtnProps = React.ButtonHTMLAttributes<HTMLButtonElement> & { variant?: "pri
 export function Button({ variant = "quiet", className = "", ...p }: BtnProps) {
   const base = "min-h-11 rounded-btn text-m transition-colors duration-150 disabled:opacity-50 disabled:cursor-not-allowed";
   const styles = {
-    primary: "px-4 bg-ink text-paper font-semibold hover:bg-ink/90",
-    quiet: "px-4 border border-rule text-ink hover:border-ink-muted",
+    primary: "px-5 bg-brand text-on-brand font-semibold hover:bg-brand/90 active:scale-[0.98]",
+    quiet: "px-4 border border-rule bg-surface text-ink hover:border-ink-muted",
     text: "text-left text-ink underline decoration-rule underline-offset-4 hover:decoration-ink",
   }[variant];
   return <button type="button" className={`${base} ${styles} ${className}`} {...p} />;

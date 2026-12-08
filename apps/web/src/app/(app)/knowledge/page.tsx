@@ -68,7 +68,7 @@ export default function KnowledgePage() {
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <p className="text-l">{t.quiz(data.quiz_due)}</p>
             {data.quiz_due > 0 && (
-              <Link href="/knowledge/quiz" className="inline-flex min-h-11 items-center rounded-btn bg-ink px-4 font-semibold text-paper hover:bg-ink/90">
+              <Link href="/knowledge/quiz" className="inline-flex min-h-11 items-center rounded-btn bg-brand px-5 font-semibold text-on-brand hover:bg-brand/90">
                 {t.startQuiz}
               </Link>
             )}
