@@ -1353,13 +1353,54 @@ class ChatIn(BaseModel):
     grammar_id: str | None = None
 
 
+def learner_record(user: User, db: Session) -> str:
+    """What the chat may know about this learner: progress only, never email or their writing."""
+    h = home(user, db)
+    s = user.settings
+    stages = grammar_roadmap(user, db)["stages"]
+    nxt = h["next_lesson"]
+    if nxt:
+        where = next((n for n, st in enumerate(stages, 1) if any(i["id"] == nxt["id"] for i in st["items"])), "?")
+        nxt = f"{nxt['title']} (in stage {where}, not started yet)"
+    lines = [
+        f"Today: {datetime.now(remind.VN).date()}. Study time per day: {h['daily_minutes']} minutes. "
+        f"Target band: {s.get('target_band') or 'not set'}. Exam date: {s.get('exam_date') or 'not set'}.",
+        f"Study streak: {_streak(db, user.id)} days. Review items due today: {h['review_due']} "
+        f"({h['recurring_due']} are repeated errors).",
+        f"Next lesson suggested: {nxt or 'none, all started'}.",
+        "Most frequent errors, last 30 days: "
+        + (", ".join(f"{e['label']} ({e['last_30d']})" for e in h["top_errors"]) or "none recorded")
+        + ".",
+        "Roadmap. A lesson is finished when its 4 parts are done; each stage has one end-of-stage test, "
+        "which opens when all its lessons are finished:",
+    ]
+    for n, st in enumerate(stages, 1):
+        items, test = st["items"], st["test"]
+        finished = sum(i["parts_done"] >= 4 for i in items)
+        if test["best"]:
+            result = "passed" if test["passed"] else "not passed (needs 80%)"
+            status = f"taken, best {test['best']['score']}/{test['best']['total']}, {result}"
+        else:
+            status = "open, NOT taken yet" if test["unlocked"] else "locked, not taken"
+        lines.append(f"- Stage {n} '{st['title_vi']}': {finished}/{len(items)} lessons finished. Test: {status}.")
+        started = [
+            f"{i['title']} ({i['parts_done']}/4 parts, mastery {i['state']})"
+            for i in items
+            if i["parts_done"] or i["state"] not in ("not_started", "planned")
+        ]
+        if started:
+            lines.append("  Started: " + "; ".join(started))
+    return "\n".join(lines)
+
+
 @authed.post("/chat")
 def chat(body: ChatIn, user: User = Depends(current_user), db: Session = Depends(get_db)):
     if not ai_on(user):
         raise HTTPException(409, "AI đang tắt. Bật lại trong Cài đặt để hỏi đáp.")
     gp = db.get(GrammarPoint, body.grammar_id) if body.grammar_id else None
     try:
-        out = ai.chat_answer(db, body.question, [t.model_dump() for t in body.history], body.screen, gp)
+        history = [t.model_dump() for t in body.history]
+        out = ai.chat_answer(db, body.question, history, body.screen, gp, learner_record(user, db))
     except ai.AIUnavailable:
         raise HTTPException(503, "AI chưa trả lời được lúc này. Bạn thử lại sau ít phút nhé.") from None
     return {"answer_vi": out["answer_vi"], "ai_generated": True}

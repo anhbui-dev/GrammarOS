@@ -530,6 +530,9 @@ CHAT_SYSTEM = """You are a patient English tutor for a Vietnamese IELTS learner 
 Answer in Vietnamese, short and concrete (under 150 words), with English examples where useful.
 Formatting: plain text; you may use **bold** for a key word and *italics* for English examples, never nested.
 <screen> is what the learner is looking at now: use it to understand the question ("câu này", "tại sao sai").
+<learner_record> is this learner's real data from the app. Answer questions about their own progress, tests,
+reviews and errors from it, with the numbers. If it does not say, answer that you do not have that information;
+never guess what they have or have not done. Lesson states: diagnosed, learning, practicing, provisional, mastered.
 If <passage> blocks are given, base grammar rules on them; if your answer goes beyond them, say it is general
 knowledge. Never invent sources. If you are unsure, say so.
 Do not write or rewrite a whole essay or paragraph for the learner: for their own writing give hints, questions
@@ -550,8 +553,12 @@ def validate_chat(out: dict) -> list[str]:
     return p
 
 
-def chat_answer(db: Session, question: str, history: list[dict], screen: str, gp: GrammarPoint | None) -> dict:
+def chat_answer(
+    db: Session, question: str, history: list[dict], screen: str, gp: GrammarPoint | None, record: str
+) -> dict:
     parts = [render_context({gp.id: grammar_context(gp)})] if gp else []
+    # built by the server from numbers and titles; scrubbing it would turn dates into "[phone]"
+    parts.append(f"<learner_record>\n{record}\n</learner_record>")
     parts.append(f"<screen>\n{scrub_pii(screen)}\n</screen>")
     for m in history:
         who = "learner" if m["role"] == "user" else "tutor"

@@ -2,7 +2,7 @@ from conftest import EMAIL, PASSWORD
 
 from app import ai, main
 from app.content_ops import import_content
-from app.models import Attempt, Exercise
+from app.models import Attempt, ErrorRecord, Exercise
 
 GP = "grammar_sva_001"
 
@@ -75,3 +75,18 @@ def test_model_sentence_must_pass_the_checker(db, monkeypatch):
         raise AssertionError("a wrong model sentence was accepted")
     except ai.AIUnavailable:
         pass
+
+
+def test_chat_gets_the_learners_own_record(client, db, user, monkeypatch):
+    seen = {}
+    monkeypatch.setattr(main, "ai_on", lambda u: True)
+    fake = lambda self, task, system, text, *a, **k: seen.update(text=text) or {"answer_vi": "ừ"}  # noqa: E731
+    monkeypatch.setattr(ai.LLMClient, "complete", fake)
+    db.add(ErrorRecord(user_id=user.id, source_text="He have a car.", corrected_text="He has a car.", span="have", tag="SVA",
+                       severity="S2", certainty="error", explanation="x"))
+    db.commit()
+    client.post("/api/v1/chat", json={"question": "mình đã làm bài test chưa"}).raise_for_status()
+    record = seen["text"].split("<learner_record>")[1].split("</learner_record>")[0]
+    assert "(1)" in record and "He have a car" not in record
+    assert "Stage 1" in record and "Test: locked, not taken" in record
+    assert "Review items due today: 0" in record and EMAIL not in record and "[phone]" not in record

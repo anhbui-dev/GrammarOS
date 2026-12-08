@@ -318,7 +318,7 @@ export const vi = {
     ai: "AI",
     aiEnabled: "Dùng AI để chấm câu tự viết và giải thích thêm",
     aiPrivacy:
-      "Khi bật, câu bạn viết được gửi tới Groq, và tới Gemini (API của Google nếu máy chủ có key, hoặc giao diện web ẩn danh) khi Groq không trả lời được. Email và số điện thoại được lọc trước khi gửi. Khi tắt, bạn vẫn học được bằng nội dung có sẵn và tự đánh giá câu tự viết.",
+      "Khi bật, câu bạn viết được gửi tới Groq, và tới Gemini (API của Google nếu máy chủ có key, hoặc giao diện web ẩn danh) khi Groq không trả lời được. Khi bạn dùng ô hỏi đáp, tóm tắt tiến độ học của bạn cũng được gửi kèm để AI trả lời được. Email và số điện thoại được lọc trước khi gửi. Khi tắt, bạn vẫn học được bằng nội dung có sẵn và tự đánh giá câu tự viết.",
     aiCalls: (n: number) => `Hôm nay đã gọi AI ${n} lần.`,
     aiMissing: "Chưa cấu hình provider AI nào trong .env nên AI không chạy.",
     data: "Dữ liệu cá nhân",
