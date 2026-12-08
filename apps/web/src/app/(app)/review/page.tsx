@@ -16,7 +16,7 @@ export default function ReviewPage() {
   const qc = useQueryClient();
   // Snapshot the queue once per visit so items do not reshuffle while answering.
   const { data, error } = useQuery({
-    queryKey: ["queue"], queryFn: () => api<{ items: QueueItem[] }>("/review/queue"),
+    queryKey: ["queue"], queryFn: () => api<{ items: QueueItem[]; catch_up: boolean }>("/review/queue"),
     staleTime: Infinity, gcTime: 0,
   });
   const [i, setI] = useState(0);
@@ -30,6 +30,7 @@ export default function ReviewPage() {
   return (
     <div className="max-w-6xl">
       <H1>{vi.review.title}</H1>
+      {data.catch_up && <Muted className="mb-4 max-w-[68ch]">{vi.home.catchUp}</Muted>}
       {items.length === 0 ? <Muted>{vi.review.empty}</Muted>
         : i >= items.length ? <p className="text-l">{vi.review.done}</p>
         : (

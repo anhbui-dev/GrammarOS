@@ -47,10 +47,16 @@ DB test: `docker exec grammaros-db-1 psql -U grammaros -c "CREATE DATABASE gramm
 
 `content/grammar/*.md`: YAML front-matter + các mục `## core_meaning`, `## form`, `## when_to_use`, `## when_not_to_use`, `## contrast`. Hai điểm hiện có là **bản nháp do AI soạn** (`review_status: draft`): cần đối chiếu nguồn cụ thể, ghi `retrieved_at`/`last_verified_at`, viết lại bằng lời của bạn rồi mới chuyển `published` (mục 19). Importer từ chối file `published` chưa đạt DoD.
 
-## Đã làm / chưa làm trong MVP 1
+## Đã làm / chưa làm
 
-Đã có: bài học theo 4 bước (kiểm tra nhanh trước), 5 dạng bài + bài giải thích khái niệm, chấm T1/T2/T3, hint ladder ảnh hưởng mức ôn, API từ chối trả đáp án khi chưa làm, Error Bank với vòng đời new/fixing/stable và lỗi lặp lại, FSRS (`py-fsrs`) theo skill × facet, hàng đợi ưu tiên 22.3 và chế độ 15/30/60 phút, mastery 5 thành phần + state machine, Reflex Lab trộn không nhãn có bấm giờ, onboarding + placement + bài viết mốc, xuất/nhập/xóa dữ liệu (JSON, CSV), hàng đợi duyệt đáp án và báo lỗi nội dung, đăng ký/đăng nhập bằng email + mật khẩu (dữ liệu tách theo tài khoản).
+Đã có: vòng học cốt lõi (MVP 1), Kho ý tưởng (MVP 2), Viết (MVP 3), Từ vựng, bài test cuối chặng, chế độ học bù, bài viết mốc, nhắc ôn và sao lưu qua Telegram.
 
 **Tài khoản:** tài khoản đăng ký đầu tiên là quản trị (duyệt đáp án AI đề xuất và báo cáo nội dung, vì các mục này dùng chung). Khi deploy ra ngoài, tạo tài khoản xong thì đặt `REGISTRATION_OPEN=false`. Đăng nhập sai 10 lần trong 15 phút từ một IP sẽ bị chặn tạm. `pnpm e2e` tự tạo tài khoản `e2e@grammaros.test`; nếu chạy trước khi bạn đăng ký thì tài khoản test sẽ thành quản trị, nên hãy đăng ký trước.
 
-Chưa làm: nhắc ôn tập qua Telegram/email và tóm tắt tuần (25.2), sao lưu `pg_dump` tự động khi deploy, sinh production prompt trực tiếp bằng AI, Knowledge Base (MVP 2), Writing Studio (MVP 3, nên trạng thái `mastered` chưa đạt được vì cần "dùng đúng trong bài viết thật"), Speaking (MVP 4), type sinh từ OpenAPI (đang viết tay trong `apps/web/src/lib/api.ts`).
+Chưa làm: gold set AI đủ ~100 câu (mới 11), AI tự sinh tình huống đặt câu, Speaking (MVP 4), đổi/quên mật khẩu, type sinh từ OpenAPI.
+
+## Bản trên web
+
+- Web: Cloudflare Workers (`apps/web`, `NEXT_CF=1`, build trong Linux). API: Render, Docker (`apps/api/Dockerfile`, `render.yaml`). Database: Supabase. Web và app trên máy dùng **hai database riêng**.
+- Nhắc ôn: worker `apps/cron` gọi `POST /api/v1/cron/tick` mỗi giờ. Cần `TELEGRAM_BOT_TOKEN` và `CRON_SECRET` trên Render, cùng secret `CRON_SECRET` của worker (`wrangler secret put CRON_SECRET -c ../cron/wrangler.jsonc`, chạy từ `apps/web`). Mỗi người điền chat ID ở Cài đặt.
+- Sao lưu: file JSON gửi kèm tin nhắc (khôi phục ở Cài đặt); `GrammarOS.cmd` dump database local vào `backups/`.

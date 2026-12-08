@@ -372,6 +372,10 @@ def visual_lint(v: dict) -> list[str]:
         n = len(v.get("columns") or [])
         if not n or any(len(r) != n for r in v.get("rows") or [[]]):
             p.append(f"mỗi hàng của bảng cần {n} ô")
+    elif kind == "map":
+        panels = v.get("panels") or []
+        if len(panels) < 2 or any(not x.get("label") or len(x.get("features") or []) < 3 for x in panels):
+            p.append("bản đồ cần >= 2 panel, mỗi panel có label và >= 3 features")
     elif kind == "process":
         if len(v.get("steps") or []) < 3:
             p.append("quy trình cần >= 3 bước")
@@ -397,6 +401,8 @@ def visual_text(v: dict | None) -> str:
         ]
     elif v["type"] == "table":
         lines += [" | ".join(map(str, v["columns"]))] + [" | ".join(map(str, r)) for r in v["rows"]]
+    elif v["type"] == "map":
+        lines += [f"{x['label']}: " + "; ".join(x["features"]) for x in v["panels"]]
     else:
         lines += [f"{i}. {s}" for i, s in enumerate(v["steps"], 1)]
     return "\n".join(lines)

@@ -218,6 +218,7 @@ class BenchmarkEssay(Base):
     content: Mapped[str] = mapped_column(Text)
     written_at: Mapped[datetime] = ts()
     external_rating_notes: Mapped[str] = mapped_column(Text, default="")
+    errors: Mapped[int | None] = mapped_column(Integer)  # certain grammar errors the AI counted; None = not counted
 
 
 class ContentChangeLog(Base):

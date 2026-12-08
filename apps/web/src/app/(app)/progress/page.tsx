@@ -1,6 +1,7 @@
 "use client";
 
 import { useQuery } from "@tanstack/react-query";
+import { Benchmarks } from "@/components/Benchmarks";
 import { H1, H2, Loading, MasteryMeter, Muted } from "@/components/ui";
 import { type ProgressPoint, api } from "@/lib/api";
 import { vi } from "@/messages/vi";
@@ -9,6 +10,8 @@ type P = {
   points: ProgressPoint[];
   metrics: Record<string, number | null>;
   weekly_unlabeled: { week_start: string; accuracy: number | null; n: number }[];
+  streak_days: number;
+  topics: { covered: number; total: number };
 };
 
 export default function ProgressPage() {
@@ -19,6 +22,9 @@ export default function ProgressPage() {
     <div className="max-w-5xl">
       <H1>{vi.progress.title}</H1>
       <Muted className="max-w-[68ch]">{vi.progress.note}</Muted>
+      <p className="mt-4 font-semibold">{vi.progress.streak(data.streak_days)}</p>
+      <p>{vi.progress.topics(data.topics.covered, data.topics.total)}</p>
+      <Benchmarks />
 
       <ul className="mt-6 divide-y divide-rule border-y border-rule">
         {data.points.map((p) => (

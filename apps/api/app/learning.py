@@ -140,6 +140,8 @@ def build_queue(db: Session, user_id, minutes: int | None = None, now: datetime 
         return (group, 0 if i.facet == "production" else 1, i.due_at)
 
     due.sort(key=rank)
+    if catching_up(db, user_id, now) and any(rank(i)[0] < 3 for i in due):
+        due = [i for i in due if rank(i)[0] < 3]
     out, new_count = [], 0
     for i in due:
         group = rank(i)[0]
@@ -185,24 +187,64 @@ MIN_SAMPLES = {"understanding": 1, "recognition": 3, "retrieval": 3, "production
 OK = {"correct", "correct_alt"}
 
 
+CATCH_UP_AFTER = timedelta(days=3)
+
+
+def catching_up(db: Session, user_id, now: datetime | None = None) -> bool:
+    """25.2: back after a few days off. The queue then holds back new cards and the screens say so, with no backlog count."""
+    last = db.scalar(
+        select(func.max(ReviewLog.reviewed_at))
+        .join(ReviewItem)
+        .where(ReviewItem.user_id == user_id, ReviewItem.item_type.in_(GRAMMAR_ITEMS))
+    )
+    return bool(last and (now or utcnow()) - last >= CATCH_UP_AFTER)
+
+
 def _acc(rows) -> float | None:
     return 100 * sum(r in OK for r in rows) / len(rows) if rows else None
 
 
-def mastery_components(db: Session, user_id, gp_id: str) -> dict:
+def mastery_rows(db: Session, user_id, gp_id: str | None = None) -> tuple[dict, dict]:
+    """What mastery needs, newest first, per grammar point: two queries however many points, so /progress stays fast."""
+    atts_q = (
+        select(Exercise.grammar_point_id, Exercise.type, Attempt.result, Attempt.context, Attempt.try_no, Attempt.hint_level)
+        .select_from(Attempt)
+        .join(Exercise)
+        .where(Attempt.user_id == user_id)
+        .order_by(Attempt.created_at.desc())
+    )
+    delayed_q = (
+        select(ReviewItem.grammar_point_id, ReviewLog.rating)
+        .select_from(ReviewLog)
+        .join(ReviewItem)
+        .where(ReviewItem.user_id == user_id, ReviewLog.elapsed_days >= 7)
+        .order_by(ReviewLog.reviewed_at.desc())
+    )
+    if gp_id:
+        atts_q = atts_q.where(Exercise.grammar_point_id == gp_id)
+        delayed_q = delayed_q.where(ReviewItem.grammar_point_id == gp_id)
+    atts: dict = {}
+    delayed: dict = {}
+    for row in db.execute(atts_q):
+        atts.setdefault(row.grammar_point_id, []).append(row)
+    for gid, rating in db.execute(delayed_q):
+        delayed.setdefault(gid, []).append(rating)
+    return atts, delayed
+
+
+def mastery_components(db: Session, user_id, gp_id: str, rows: tuple[dict, dict] | None = None) -> dict:
+    atts, ratings = rows or mastery_rows(db, user_id, gp_id)
+
     def recent(types, n, first_try_no_hint=False, exclude_unclear=False, unlabeled=False):
-        q = (
-            select(Attempt.result)
-            .join(Exercise)
-            .where(Attempt.user_id == user_id, Exercise.grammar_point_id == gp_id, Exercise.type.in_(types))
-        )
-        if unlabeled:  # lesson screens show the grammar name; only lab/review/placement count (22.5)
-            q = q.where(Attempt.context != "lesson")
-        if first_try_no_hint:
-            q = q.where(Attempt.try_no == 1, Attempt.hint_level == 0)
-        if exclude_unclear:
-            q = q.where(Attempt.result != "unclear")
-        return list(db.scalars(q.order_by(Attempt.created_at.desc()).limit(n)))
+        return [
+            a.result
+            for a in atts.get(gp_id, [])
+            if a.type in types
+            # lesson screens show the grammar name; only lab/review/placement count (22.5)
+            and not (unlabeled and a.context == "lesson")
+            and not (first_try_no_hint and (a.try_no != 1 or a.hint_level != 0))
+            and not (exclude_unclear and a.result == "unclear")
+        ][:n]
 
     data = {
         "understanding": recent(["concept"], 1, exclude_unclear=True),
@@ -216,15 +258,7 @@ def mastery_components(db: Session, user_id, gp_id: str) -> dict:
         ),
         "production": recent(["production"], 8, exclude_unclear=True),
     }
-    delayed = list(
-        db.scalars(
-            select(ReviewLog.rating)
-            .join(ReviewItem)
-            .where(ReviewItem.user_id == user_id, ReviewItem.grammar_point_id == gp_id, ReviewLog.elapsed_days >= 7)
-            .order_by(ReviewLog.reviewed_at.desc())
-            .limit(10)
-        )
-    )
+    delayed = ratings.get(gp_id, [])[:10]
     comps = {}
     for k, rows in data.items():
         comps[k] = {"value": _acc(rows) if len(rows) >= MIN_SAMPLES[k] else None, "n": len(rows)}

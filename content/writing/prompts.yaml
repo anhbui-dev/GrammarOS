@@ -124,3 +124,105 @@ prompts:
       - explain what is wrong with it
       - say what you would like the company to do
       Begin your letter as follows: Dear Sir or Madam,
+  - id: w1_town_map
+    task: task1
+    exam: academic
+    kind: map
+    min_words: 150
+    text: |
+      The plans below describe a small town centre in 2000 and today. (Practice plan, invented.)
+      Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+    visual:
+      type: map
+      title: Riverside town centre, 2000 and today
+      panels:
+        - label: "2000"
+          features:
+            - A river runs along the north side, with no bridge
+            - A market square sits in the centre
+            - A car park lies east of the square
+            - Rows of small houses stand to the south
+            - Farmland covers the west side
+        - label: Today
+          features:
+            - A footbridge crosses the river in the north
+            - The market square is now a pedestrian plaza
+            - A library has replaced the car park to the east
+            - Blocks of flats have replaced the houses to the south
+            - A sports centre and a car park occupy the former farmland to the west
+  - id: w1_letter_invite
+    task: task1
+    exam: general
+    kind: letter
+    min_words: 150
+    text: |
+      A friend from another country wants to visit you during a festival in your area.
+      Write a letter to your friend. In your letter:
+      - say why the festival is worth seeing
+      - suggest what you could do together
+      - give advice on what to bring
+      Begin your letter as follows: Dear ...,
+  - id: w1_letter_neighbour
+    task: task1
+    exam: general
+    kind: letter
+    min_words: 150
+    text: |
+      Your neighbour has been making a lot of noise late at night.
+      Write a letter to your neighbour. In your letter:
+      - describe the problem
+      - explain how it affects you
+      - suggest a solution
+      Begin your letter as follows: Dear ...,
+  - id: w1_letter_manager
+    task: task1
+    exam: general
+    kind: letter
+    min_words: 150
+    text: |
+      You would like to take a short course related to your job.
+      Write a letter to your manager. In your letter:
+      - describe the course
+      - explain how it would help your work
+      - say how your duties could be covered while you attend
+      Begin your letter as follows: Dear ...,
+  - id: w2_prison_rehab
+    task: task2
+    kind: discussion
+    topic_id: topic_crime
+    text: "Some people think longer prison sentences are the best way to reduce crime, while others believe education and job training work better. Discuss both views and give your own opinion."
+  - id: w2_car_free_centres
+    task: task2
+    kind: adv_disadv
+    topic_id: topic_cities_transport
+    text: "Some cities have banned private cars from their centres. Do the advantages of this outweigh the disadvantages?"
+  - id: w2_child_advertising
+    task: task2
+    kind: opinion
+    topic_id: topic_media_advertising
+    text: "Advertising aimed at children should be banned. To what extent do you agree or disagree?"
+  - id: w2_local_culture
+    task: task2
+    kind: two_part
+    topic_id: topic_globalisation_culture
+    text: "In many countries, local customs are disappearing as people adopt a global way of life. Why is this happening? Is it a positive or a negative development?"
+  - id: w2_older_relatives
+    task: task2
+    kind: problem_solution
+    topic_id: topic_family_society
+    text: "In many societies, more elderly people are living alone. What problems does this cause, and what can be done to help?"
+  - id: w2_tourist_sites
+    task: task2
+    kind: problem_solution
+    topic_id: topic_tourism
+    text: "Popular tourist sites are being damaged by the number of visitors. What problems does this cause, and what solutions can you suggest?"
+  - id: w2_public_spending
+    task: task2
+    kind: discussion
+    topic_id: topic_government_society
+    text: "Some people think governments should spend money on the arts, while others believe it should go to public services such as health care. Discuss both views and give your opinion."
+  - id: w2_health_responsibility
+    task: task2
+    kind: opinion
+    topic_id: topic_health
+    text: "Individuals, not governments, are responsible for their own health. To what extent do you agree or disagree?"

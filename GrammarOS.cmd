@@ -19,6 +19,10 @@ uv run alembic upgrade head >nul 2>&1 || (timeout /t 2 /nobreak >nul & goto wait
 uv run python -m app.content_ops import || goto fail
 popd
 
+rem Sao luu database moi lan mo, giu 7 file theo thu trong tuan
+if not exist backups mkdir backups
+for /f %%d in ('powershell -NoProfile -c "(Get-Date).DayOfWeek"') do docker compose exec -T db pg_dump -U grammaros grammaros > "backups\local-%%d.sql"
+
 netstat -ano | findstr /r /c:":8000 .*LISTENING" >nul || start "GrammarOS API" /min cmd /c "cd /d %~dp0apps\api && uv run uvicorn app.main:app --port 8000"
 
 netstat -ano | findstr /r /c:":3000 .*LISTENING" >nul

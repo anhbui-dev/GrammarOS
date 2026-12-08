@@ -24,6 +24,8 @@ class Settings(BaseSettings):
     registration_open: bool = True  # set false on a public deployment once your account exists
     web_origin: str = "http://localhost:3000"
     content_dir: Path = ROOT / "content"
+    telegram_bot_token: str = ""  # from @BotFather; empty turns reminders off
+    cron_secret: str = ""  # shared with the cron worker; empty disables /cron/tick
 
     @field_validator("database_url")
     @classmethod

@@ -10,6 +10,7 @@ type Home = {
   onboarded: boolean;
   daily_minutes: number;
   review_due: number;
+  catch_up: boolean;
   recurring_due: number;
   next_lesson: { id: string; title: string; can_shorten: boolean } | null;
   top_errors: { tag: string; label: string; last_30d: number; prev_30d: number }[];
@@ -57,6 +58,7 @@ export default function HomePage() {
       <ul className="divide-y divide-rule border-y border-rule">
         <li className="flex flex-wrap items-center justify-between gap-4 py-5">
           <div>
+            {data.catch_up && <p className="mb-2">{vi.home.catchUp}</p>}
             <p className="text-l">{vi.home.reviewDue(data.review_due)}</p>
             {data.recurring_due > 0 && <Muted>{vi.home.recurringDue(data.recurring_due)}</Muted>}
           </div>

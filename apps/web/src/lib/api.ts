@@ -183,7 +183,8 @@ export type Visual =
   | { type: "line" | "bar"; title: string; y_label?: string; unit?: string; categories: string[]; series: { name: string; values: number[] }[] }
   | { type: "pie"; title: string; unit?: string; pies: { label: string; slices: { name: string; value: number }[] }[] }
   | { type: "table"; title: string; columns: string[]; rows: (string | number)[][] }
-  | { type: "process"; title: string; steps: string[] };
+  | { type: "process"; title: string; steps: string[] }
+  | { type: "map"; title: string; panels: { label: string; features: string[] }[] };
 
 /** Method and tips for a task kind (content/writing/guides.yaml), general + kind merged by the API. */
 export type Guide = {

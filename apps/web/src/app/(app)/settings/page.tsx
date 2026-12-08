@@ -6,7 +6,7 @@ import { Button, H1, H2, Loading, Muted } from "@/components/ui";
 import { type AiUsage, api } from "@/lib/api";
 import { vi } from "@/messages/vi";
 
-type Me = { email: string; is_admin: boolean; settings: Record<string, string | number | boolean | null>; onboarded: boolean; ai: AiUsage };
+type Me = { email: string; is_admin: boolean; settings: Record<string, string | number | boolean | null>; onboarded: boolean; ai: AiUsage; telegram_ready: boolean };
 type Queue = {
   candidates: { id: string; exercise_id: string; text: string }[];
   reports: { id: string; kind: string; ref_id: string; note: string }[];
@@ -100,6 +100,23 @@ export default function SettingsPage() {
           </select>
         </label>
       </div>
+
+      <H2>{vi.settings.remind}</H2>
+      <Muted className="mb-3 max-w-[68ch] break-words">{vi.settings.remindIntro}</Muted>
+      <div className="grid max-w-md gap-4">
+        <label className="grid gap-1">{vi.settings.chatId}
+          <input inputMode="numeric" className={field} defaultValue={String(s.telegram_chat_id ?? "")}
+            onBlur={(e) => e.target.value !== String(s.telegram_chat_id ?? "") && save({ telegram_chat_id: e.target.value.trim() })
+              .catch((x) => setMsg(x instanceof Error ? x.message : String(x)))} />
+        </label>
+        <label className="grid gap-1">{vi.settings.remindAt}
+          {/* whole hours only: the server is woken once an hour */}
+          <select className={field} value={String(s.reminder_time ?? "20:00")} onChange={(e) => save({ reminder_time: e.target.value })}>
+            {Array.from({ length: 18 }, (_, i) => `${String(i + 6).padStart(2, "0")}:00`).map((h) => <option key={h}>{h}</option>)}
+          </select>
+        </label>
+      </div>
+      {!data.telegram_ready && <p className="mt-2 text-pencil">{vi.settings.noBot}</p>}
 
       <H2>{vi.settings.ai}</H2>
       <label className="flex min-h-11 items-center gap-3">

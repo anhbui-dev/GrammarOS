@@ -6,6 +6,7 @@ has revised the text themself (PRD 3D step 8)."""
 import re
 import uuid
 from collections import Counter
+from datetime import timedelta
 from typing import Literal
 
 from fastapi import APIRouter, Depends, HTTPException
@@ -19,7 +20,16 @@ from .content_ops import merge_guide, visual_text
 from .db import get_db
 from .grading import normalize
 from .knowledge import clusters_of
-from .models import ErrorRecord, GrammarPoint, IdeaCluster, User, WritingDraft, WritingGuide, WritingPrompt
+from .models import (
+    BenchmarkEssay,
+    ErrorRecord,
+    GrammarPoint,
+    IdeaCluster,
+    User,
+    WritingDraft,
+    WritingGuide,
+    WritingPrompt,
+)
 from .taxonomy import ERROR_TAGS
 
 router = APIRouter(prefix="/api/v1/writing", dependencies=[Depends(current_user)])
@@ -323,6 +333,81 @@ def reveal(draft_id: uuid.UUID, user: User = Depends(current_user), db: Session 
     d.revealed = True
     db.commit()
     return draft_out(db, d)
+
+
+# ---------- benchmark essays (27): the same unaided task at weeks 0, 4 and 8 ----------
+
+CHECKPOINT_AFTER = timedelta(weeks=4)
+MAX_COUNTED = 12  # the grammar check reports at most this many issues
+
+
+class BenchmarkIn(BaseModel):
+    prompt_id: str = Field(max_length=200)
+    text: str = Field(max_length=20000)
+
+
+def _benchmarks(db: Session, user_id) -> list[BenchmarkEssay]:
+    q = select(BenchmarkEssay).where(BenchmarkEssay.user_id == user_id).order_by(BenchmarkEssay.written_at)
+    return list(db.scalars(q))
+
+
+@router.get("/benchmarks")
+def benchmarks(user: User = Depends(current_user), db: Session = Depends(get_db)):
+    rows = _benchmarks(db, user.id)
+    items = []
+    for b in rows:
+        n = words(b.content)
+        items.append(
+            {
+                "id": str(b.id),
+                "written_at": b.written_at,
+                "week": (b.written_at - rows[0].written_at).days // 7,
+                "words": n,
+                "errors": b.errors,
+                "capped": b.errors == MAX_COUNTED,
+                "per_100_words": round(100 * b.errors / n, 1) if n and b.errors is not None else None,
+            }
+        )
+    used = {b.prompt for b in rows}
+    q = select(WritingPrompt).where(WritingPrompt.task == "task2").order_by(WritingPrompt.order)
+    fresh = next((p for p in db.scalars(q) if p.text not in used), None)
+    next_on = rows[-1].written_at + CHECKPOINT_AFTER if rows else None
+    return {
+        "items": items,
+        "next_on": next_on,
+        "due": not next_on or learning.utcnow() >= next_on,
+        "prompt": {"id": fresh.id, "text": fresh.text} if fresh else None,
+    }
+
+
+@router.post("/benchmarks", status_code=201)
+def add_benchmark(body: BenchmarkIn, user: User = Depends(current_user), db: Session = Depends(get_db)):
+    p = db.get(WritingPrompt, body.prompt_id)
+    if p is None or p.task != "task2":
+        raise HTTPException(422, "Đề không hợp lệ")
+    if words(body.text) < 50:
+        raise HTTPException(422, "Bài viết mốc cần ít nhất 50 từ")
+    b = BenchmarkEssay(user_id=user.id, task_type="task2_checkpoint", prompt=p.text, content=body.text)
+    db.add(b)
+    db.commit()
+    return {"id": str(b.id)}
+
+
+@router.post("/benchmarks/{essay_id}/count")
+def count_benchmark(essay_id: uuid.UUID, user: User = Depends(current_user), db: Session = Depends(get_db)):
+    """Counts errors only: nothing goes to the Error Bank, the essay stays a measurement."""
+    b = db.get(BenchmarkEssay, essay_id)
+    if b is None or b.user_id != user.id:
+        raise HTTPException(404, "Không tìm thấy")
+    if not ai.enabled_for(user):
+        raise HTTPException(409, "AI đang tắt hoặc chưa cấu hình nên chưa đếm được lỗi")
+    try:
+        out = ai.check_writing_grammar(db, b.content, b.prompt)
+    except ai.AIUnavailable:
+        raise HTTPException(503, "Chưa đếm được: dịch vụ AI không phản hồi. Bài vẫn được lưu, hãy thử lại sau.") from None
+    b.errors = sum(i["certainty"] == "error" for i in out["issues"])
+    db.commit()
+    return {"errors": b.errors}
 
 
 @router.get("/trends")

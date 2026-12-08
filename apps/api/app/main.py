@@ -4,19 +4,20 @@ import csv
 import io
 import json
 import random
+import secrets
 import statistics
 import uuid
 from datetime import UTC, date, datetime, timedelta
 from typing import Literal
 
-from fastapi import APIRouter, Depends, FastAPI, HTTPException, Request, Response
+from fastapi import APIRouter, Depends, FastAPI, Header, HTTPException, Request, Response
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 from sqlalchemy import Integer, cast, delete, func, select
 from sqlalchemy.orm import Session
 
-from . import ai, content_ops, knowledge, learning, vocab, writing
+from . import ai, content_ops, knowledge, learning, remind, vocab, writing
 from .auth import (
     COOKIE,
     DEFAULT_SETTINGS,
@@ -43,12 +44,14 @@ from .models import (
     Exercise,
     Favorite,
     GrammarPoint,
+    IdeaCluster,
     Mastery,
     Report,
     ReviewItem,
     ReviewLog,
     Source,
     StageTest,
+    Topic,
     User,
     VocabChunk,
     WritingDraft,
@@ -204,6 +207,7 @@ class SettingsIn(BaseModel):
     exam_type: Literal["academic", "general"] | None = None
     target_band: float | None = Field(None, ge=4, le=9)
     exam_date: date | None = None
+    telegram_chat_id: str | None = Field(None, pattern=r"^(-?\d{3,20})?$")  # empty turns reminders off
 
 
 def ai_usage(db: Session) -> dict:
@@ -220,6 +224,7 @@ def me(user: User = Depends(current_user), db: Session = Depends(get_db)):
         "settings": user.settings,
         "onboarded": user.onboarded_at is not None,
         "ai": ai_usage(db),
+        "telegram_ready": bool(settings.telegram_bot_token),
     }
 
 
@@ -781,7 +786,7 @@ def review_queue(minutes: int | None = None, user: User = Depends(current_user),
                 continue
             entry["exercise"] = public_exercise(ex)
         out.append(entry)
-    return {"items": out, "total_due": len(out)}
+    return {"items": out, "total_due": len(out), "catch_up": learning.catching_up(db, user.id)}
 
 
 class RateIn(BaseModel):
@@ -959,6 +964,7 @@ def home(user: User = Depends(current_user), db: Session = Depends(get_db)):
         "daily_minutes": user.settings.get("daily_minutes", 30),
         "review_due": len(q),
         "recurring_due": sum(1 for r in q if r["recurring"]),
+        "catch_up": learning.catching_up(db, user.id),
         "next_lesson": {"id": nxt.id, "title": nxt.title, "can_shorten": float(diag.get(nxt.id) or 0) >= 1.0}
         if nxt
         else None,
@@ -971,13 +977,14 @@ def home(user: User = Depends(current_user), db: Session = Depends(get_db)):
 def progress(user: User = Depends(current_user), db: Session = Depends(get_db)):
     states = {m.grammar_point_id: m.state for m in db.scalars(select(Mastery).where(Mastery.user_id == user.id))}
     points = []
+    rows = learning.mastery_rows(db, user.id)
     for g in db.scalars(select(GrammarPoint).where(GrammarPoint.review_status.in_(VISIBLE)).order_by(GrammarPoint.order)):
         points.append(
             {
                 "id": g.id,
                 "title": g.title,
                 "state": states.get(g.id, "not_started"),
-                **learning.mastery_components(db, user.id, g.id),
+                **learning.mastery_components(db, user.id, g.id, rows),
             }
         )
     atts = list(
@@ -1037,7 +1044,29 @@ def progress(user: User = Depends(current_user), db: Session = Depends(get_db)):
             "attempts": len(atts),
         },
         "weekly_unlabeled": weeks,
+        "streak_days": _streak(db, user.id),
+        "topics": _topic_coverage(db, user.id),
     }
+
+
+def _streak(db: Session, user_id) -> int:
+    """Days in a row with at least one answer, ending today or yesterday (today may not be studied yet)."""
+    days = {t.astimezone(remind.VN).date() for t in db.scalars(select(Attempt.created_at).where(Attempt.user_id == user_id))}
+    day = datetime.now(remind.VN).date()
+    if day not in days:
+        day -= timedelta(days=1)
+    n = 0
+    while day in days:
+        n, day = n + 1, day - timedelta(days=1)
+    return n
+
+
+def _topic_coverage(db: Session, user_id) -> dict:
+    """A topic counts once the learner has saved an idea from it or added vocabulary to it."""
+    saved = select(IdeaCluster.topic_id).join(Favorite, Favorite.ref_id == IdeaCluster.id).where(Favorite.user_id == user_id)
+    words = select(VocabChunk.topic_id).where(VocabChunk.user_id == user_id, VocabChunk.topic_id.is_not(None))
+    touched = set(db.scalars(saved)) | set(db.scalars(words))
+    return {"covered": len(touched), "total": db.scalar(select(func.count(Topic.id)))}
 
 
 # ---------- reports, answer candidates ----------
@@ -1101,6 +1130,17 @@ def close_report(rid: uuid.UUID, db: Session = Depends(get_db)):
     r.status = "closed"
     db.commit()
     return {"ok": True}
+
+
+# ---------- daily reminder and backup (25.2, 25.3) ----------
+
+
+@api.post("/cron/tick")
+def cron_tick(x_cron_secret: str = Header(""), db: Session = Depends(get_db)):
+    """Called hourly by the cron worker: a free server sleeps, so it cannot keep its own clock."""
+    if not settings.cron_secret or not secrets.compare_digest(x_cron_secret.encode(), settings.cron_secret.encode()):
+        raise HTTPException(404, "Không tìm thấy")
+    return {"sent": remind.tick(db, lambda u: _export(u, db))}
 
 
 # ---------- data export / import / delete (25.3) ----------

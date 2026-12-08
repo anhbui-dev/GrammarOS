@@ -163,6 +163,20 @@ export function Task1Visual({ v }: { v: Visual }) {
       rows: v.pies[0].slices.map((s) => [s.name, ...v.pies.map((p) => `${p.slices.find((x) => x.name === s.name)?.value ?? "–"}%`)]) };
   } else if (v.type === "table") {
     body = <DataTable columns={v.columns} rows={v.rows} />;
+  } else if (v.type === "map") {
+    // the plan is described in words, one column per year, so it reads on a phone and with a screen reader
+    body = (
+      <div className="grid gap-4 sm:grid-cols-2">
+        {v.panels.map((p) => (
+          <div key={p.label} className="rounded-input border border-rule bg-paper-sunken px-3 py-2">
+            <p className="font-en font-semibold">{p.label}</p>
+            <ul className="list-disc pl-5 font-en">
+              {p.features.map((f) => <li key={f}>{f}</li>)}
+            </ul>
+          </div>
+        ))}
+      </div>
+    );
   } else if (v.type === "process") {
     body = (
       <ol className="flex flex-wrap items-stretch gap-2">

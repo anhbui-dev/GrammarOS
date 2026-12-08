@@ -1,0 +1,9 @@
+{
+  // Wakes the sleeping API once an hour; the API decides who is due for a reminder.
+  "name": "grammaros-cron",
+  "main": "worker.js",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": false,
+  "triggers": { "crons": ["0 * * * *"] },
+  "vars": { "API_ORIGIN": "https://grammaros-api.onrender.com" }
+}
