@@ -1,6 +1,7 @@
 """HTTP API, prefix /api/v1, errors as application/problem+json (PRD 11)."""
 
 import csv
+import html
 import io
 import json
 import random
@@ -13,7 +14,7 @@ from typing import Literal
 import httpx
 from fastapi import APIRouter, BackgroundTasks, Depends, FastAPI, Header, HTTPException, Request, Response
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import JSONResponse, RedirectResponse
+from fastapi.responses import HTMLResponse, JSONResponse
 from pydantic import BaseModel, Field
 from sqlalchemy import Integer, cast, delete, func, select
 from sqlalchemy.orm import Session
@@ -1234,8 +1235,10 @@ def chatgpt_status(db: Session = Depends(get_db)):
 
 @admin.get("/chatgpt/login")
 def chatgpt_login():
-    """Open in the browser: redirects to the OpenAI sign-in page. Afterwards copy the (failing) localhost:1455 URL."""
-    return RedirectResponse(chatgpt_web.start_login())
+    """Open in the browser: goes to the OpenAI sign-in page. Afterwards copy the (failing) localhost:1455 URL."""
+    # not a 3xx: the web's proxy on Cloudflare follows it and serves OpenAI's page under our own domain
+    url = html.escape(chatgpt_web.start_login())
+    return HTMLResponse(f'<meta http-equiv="refresh" content="0;url={url}"><a href="{url}">OpenAI</a>')
 
 
 @admin.post("/chatgpt/callback")

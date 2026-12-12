@@ -98,7 +98,7 @@ def test_lite_models_get_the_system_prompt_as_a_developer_message():
 def test_admin_endpoints(client, db, monkeypatch):
     assert client.get("/api/v1/admin/chatgpt").json() == {"connected": False}
     r = client.get("/api/v1/admin/chatgpt/login", follow_redirects=False)
-    assert r.status_code == 307 and r.headers["location"].startswith("https://auth.openai.com/oauth/authorize?")
+    assert r.status_code == 200 and 'url=https://auth.openai.com/oauth/authorize?' in r.text  # never a 3xx
     assert (
         client.post(
             "/api/v1/admin/chatgpt/callback", json={"callback_url": "http://localhost:1455/x?code=c&state=bad"}
