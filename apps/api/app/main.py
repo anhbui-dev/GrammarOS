@@ -10,14 +10,15 @@ import uuid
 from datetime import UTC, date, datetime, timedelta
 from typing import Literal
 
+import httpx
 from fastapi import APIRouter, BackgroundTasks, Depends, FastAPI, Header, HTTPException, Request, Response
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, RedirectResponse
 from pydantic import BaseModel, Field
 from sqlalchemy import Integer, cast, delete, func, select
 from sqlalchemy.orm import Session
 
-from . import ai, content_ops, knowledge, learning, remind, vocab, writing
+from . import ai, chatgpt_web, content_ops, knowledge, learning, remind, vocab, writing
 from .auth import (
     COOKIE,
     DEFAULT_SETTINGS,
@@ -1220,6 +1221,38 @@ def close_report(rid: uuid.UUID, db: Session = Depends(get_db)):
     r.status = "closed"
     db.commit()
     return {"ok": True}
+
+
+class ChatGPTCallbackIn(BaseModel):
+    callback_url: str = Field(max_length=4000)
+
+
+@admin.get("/chatgpt")
+def chatgpt_status(db: Session = Depends(get_db)):
+    return chatgpt_web.status(db)
+
+
+@admin.get("/chatgpt/login")
+def chatgpt_login():
+    """Open in the browser: redirects to the OpenAI sign-in page. Afterwards copy the (failing) localhost:1455 URL."""
+    return RedirectResponse(chatgpt_web.start_login())
+
+
+@admin.post("/chatgpt/callback")
+def chatgpt_callback(body: ChatGPTCallbackIn, db: Session = Depends(get_db)):
+    try:
+        chatgpt_web.finish_login(db, body.callback_url)
+    except ValueError as e:
+        raise HTTPException(400, str(e)) from e
+    except (RuntimeError, httpx.HTTPError) as e:
+        raise HTTPException(502, "OpenAI không đổi được code lấy token, hãy đăng nhập lại") from e
+    return chatgpt_web.status(db)
+
+
+@admin.delete("/chatgpt")
+def chatgpt_logout(db: Session = Depends(get_db)):
+    chatgpt_web.logout(db)
+    return {"connected": False}
 
 
 # ---------- daily reminder and backup (25.2, 25.3) ----------

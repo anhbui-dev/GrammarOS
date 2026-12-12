@@ -102,7 +102,7 @@ export const vi = {
     prev30: "30 ngày trước đó",
     onboard: "Bạn chưa thiết lập mục tiêu và làm bài kiểm tra xếp lớp.",
     startOnboarding: "Thiết lập ban đầu",
-    aiOff: "AI chưa được cấu hình (GROQ_API_KEY và GEMINI_WEB_MODELS đều trống). Bài tự viết sẽ chuyển sang tự đánh giá.",
+    aiOff: "AI chưa được cấu hình (chưa có GROQ_API_KEY, GEMINI_API_KEY và CHATGPT_MODELS đang trống). Bài tự viết sẽ chuyển sang tự đánh giá.",
   },
   grammar: {
     title: "Ngữ pháp",
@@ -343,7 +343,7 @@ export const vi = {
     ai: "AI",
     aiEnabled: "Dùng AI để chấm câu tự viết và giải thích thêm",
     aiPrivacy:
-      "Khi bật, câu bạn viết được gửi tới Groq, và tới Gemini (API của Google nếu máy chủ có key, hoặc giao diện web ẩn danh) khi Groq không trả lời được. Khi bạn dùng ô hỏi đáp, tóm tắt tiến độ học của bạn cũng được gửi kèm để AI trả lời được. Email và số điện thoại được lọc trước khi gửi. Khi tắt, bạn vẫn học được bằng nội dung có sẵn và tự đánh giá câu tự viết.",
+      "Khi bật, câu bạn viết được gửi tới ChatGPT (tài khoản của chủ ứng dụng, nếu đã đăng nhập), rồi tới Groq và Gemini (API của Google nếu máy chủ có key) khi nhà cung cấp trước không trả lời được. Khi bạn dùng ô hỏi đáp, tóm tắt tiến độ học của bạn cũng được gửi kèm để AI trả lời được. Email và số điện thoại được lọc trước khi gửi. Khi tắt, bạn vẫn học được bằng nội dung có sẵn và tự đánh giá câu tự viết.",
     aiCalls: (n: number) => `Hôm nay đã gọi AI ${n} lần.`,
     aiMissing: "Chưa cấu hình provider AI nào trong .env nên AI không chạy.",
     data: "Dữ liệu cá nhân",

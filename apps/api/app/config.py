@@ -10,15 +10,16 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=ROOT / ".env", extra="ignore")
 
     database_url: str = "postgresql+psycopg://grammaros:grammaros@localhost:5433/grammaros"
-    # Same chain as lexi_ielts: Groq (free API key) first, then Gemini through the web UI (no key).
+    # ChatGPT (owner's own account, log in through /api/v1/admin/chatgpt/login) first, then Groq, then the Gemini API.
     groq_api_key: str = ""
     groq_models: str = "openai/gpt-oss-120b,openai/gpt-oss-20b"
     # Official free key from aistudio.google.com/apikey; the fallback that works from a server.
     gemini_api_key: str = ""
     gemini_api_models: str = "gemini-3.6-flash"
-    # Unofficial: breaks when Google changes the web app. Empty string turns it off.
-    gemini_web_models: str = "gemini-3.6-flash"
-    gemini_web_bl: str = "boq_assistant-bard-web-server_20260716.08_p0"
+    # Unofficial: breaks when OpenAI changes the Codex backend. Used only after the owner has logged in.
+    # Empty string turns it off. Names come from GET {BASE}/models (the account's plan decides which exist).
+    chatgpt_models: str = "gpt-6-luna,gpt-5.6-luna"
+    chatgpt_reasoning_effort: str = "low"
     llm_timeout_s: float = 30
     session_secret: str = "dev-secret"
     registration_open: bool = True  # set false on a public deployment once your account exists

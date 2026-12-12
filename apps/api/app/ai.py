@@ -11,7 +11,7 @@ from openai import OpenAI
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from . import gemini_web
+from . import chatgpt_web
 from .config import settings
 from .grading import normalize
 from .models import AiCallLog, GrammarPoint
@@ -23,7 +23,7 @@ GEMINI_API = "https://generativelanguage.googleapis.com/v1beta/openai/"
 
 def enabled_for(user) -> bool:
     """AI runs when the learner has it on (25.3) and at least one provider is configured."""
-    configured = settings.groq_api_key or settings.gemini_api_key or settings.gemini_web_models
+    configured = settings.groq_api_key or settings.gemini_api_key or settings.chatgpt_models
     return bool(user.settings.get("ai_enabled", True)) and bool(configured)
 
 
@@ -35,14 +35,16 @@ class AIUnavailable(Exception):
 
 
 class LLMClient:
-    """Tries providers in order: Groq, then the Gemini API (both OpenAI-compatible), then Gemini via the web UI."""
+    """Tries providers in order: ChatGPT (owner's account, once logged in), Groq, then the Gemini API."""
 
     def __init__(self, db: Session):
         self.db = db
         self.providers: list[dict] = []
+        if chatgpt_web.connected(db):
+            for m in filter(None, (x.strip() for x in settings.chatgpt_models.split(","))):
+                self.providers.append({"kind": "chatgpt", "model": f"chatgpt:{m}", "chatgpt_model": m})
         for base_url, key, models in (
             ("https://api.groq.com/openai/v1", settings.groq_api_key, settings.groq_models),
-            # the Gemini web UI refuses datacenter IPs (405), so a server needs this official API as the fallback
             (GEMINI_API, settings.gemini_api_key, settings.gemini_api_models),
         ):
             if not key:
@@ -50,8 +52,6 @@ class LLMClient:
             client = OpenAI(base_url=base_url, api_key=key, timeout=settings.llm_timeout_s, max_retries=1)
             for m in filter(None, (x.strip() for x in models.split(","))):
                 self.providers.append({"kind": "api", "client": client, "model": m})
-        for m in filter(None, (x.strip() for x in settings.gemini_web_models.split(","))):
-            self.providers.append({"kind": "web", "model": f"web:{m}", "web_model": m})
 
     @property
     def configured(self) -> bool:
@@ -86,10 +86,10 @@ class LLMClient:
         raise AIUnavailable("validation_failed")
 
     def _raw(self, prov: dict, system: str, user: str, max_tokens: int) -> tuple[str, int, int]:
-        if prov["kind"] == "web":
-            # no response_format on the web UI: gemini_web adds a strict format rule, parse_json strips fences
-            text = gemini_web.generate(system, user, prov["web_model"], settings.llm_timeout_s)
-            return json.dumps(gemini_web.parse_json(text)), 0, 0
+        if prov["kind"] == "chatgpt":
+            # no response_format on the Codex backend: chatgpt_web adds a strict format rule, parse_json strips fences
+            text = chatgpt_web.generate(self.db, system, user, prov["chatgpt_model"], settings.llm_timeout_s)
+            return json.dumps(chatgpt_web.parse_json(text)), 0, 0
         extra = {"reasoning_effort": "low"} if "gpt-oss" in prov["model"] else None  # else thinking eats max_tokens
         r = prov["client"].chat.completions.create(
             model=prov["model"],

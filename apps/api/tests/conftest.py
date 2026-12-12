@@ -2,7 +2,7 @@ import os
 
 os.environ["DATABASE_URL"] = "postgresql+psycopg://grammaros:grammaros@localhost:5433/grammaros_test"
 if not os.environ.get("RUN_EVAL"):  # tests never reach the network; only the gold-set run keeps the keys
-    for name in ("GROQ_API_KEY", "GEMINI_API_KEY", "GEMINI_WEB_MODELS"):
+    for name in ("GROQ_API_KEY", "GEMINI_API_KEY", "CHATGPT_MODELS"):
         os.environ[name] = ""
 os.environ["WEB_ORIGIN"] = "http://localhost:3000"
 

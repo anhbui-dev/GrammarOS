@@ -189,6 +189,19 @@ class AiCallLog(Base):
     created_at: Mapped[datetime] = ts(index=True)
 
 
+class ChatGPTAuth(Base):
+    """OAuth tokens of the owner's ChatGPT account (chatgpt_web.py). One row, id=1: the whole server shares it."""
+
+    __tablename__ = "chatgpt_auth"
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    access_token: Mapped[str] = mapped_column(Text)
+    refresh_token: Mapped[str | None] = mapped_column(Text)
+    id_token: Mapped[str | None] = mapped_column(Text)
+    account_id: Mapped[str] = mapped_column(String)
+    expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    updated_at: Mapped[datetime] = ts(onupdate=now)
+
+
 class AiCache(Base):
     __tablename__ = "ai_cache"
     key: Mapped[str] = mapped_column(String, primary_key=True)

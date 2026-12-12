@@ -105,7 +105,7 @@ def test_retry_recovers(db):
     assert c.complete("t", "s", "u", lambda o: []) == {"ok": 1}
 
 
-def test_groq_down_falls_through_to_gemini_web(db, monkeypatch):
+def test_groq_down_falls_through_to_chatgpt(db, monkeypatch):
     class Down:
         def create(self, **kw):
             raise ConnectionError("rate limited")
@@ -113,28 +113,35 @@ def test_groq_down_falls_through_to_gemini_web(db, monkeypatch):
     c = ai.LLMClient(db)
     c.providers = [
         {"kind": "api", "client": SimpleNamespace(chat=SimpleNamespace(completions=Down())), "model": "g"},
-        {"kind": "web", "model": "web:gemini-3.6-flash", "web_model": "gemini-3.6-flash"},
+        {"kind": "chatgpt", "model": "chatgpt:gpt-6-luna", "chatgpt_model": "gpt-6-luna"},
     ]
     replies = iter(["Sorry, I encountered an error.", 'Here:\n```json\n{"ok": 1}\n```'])
-    monkeypatch.setattr(ai.gemini_web, "generate", lambda *a: next(replies))
+    monkeypatch.setattr(ai.chatgpt_web, "generate", lambda *a: next(replies))
     assert c.complete("t", "s", "u", lambda o: []) == {"ok": 1}
 
 
-def test_gemini_web_parse_json():
-    from app.gemini_web import parse_json
+def test_chatgpt_parse_json():
+    from app.chatgpt_web import parse_json
 
     assert parse_json('Đây:\n```json\n{"a": [1, {"b": "}"}]}\n```') == {"a": [1, {"b": "}"}]}
     assert parse_json('{"items": [{"x": 1}\n {"x": 2},]}') == {"items": [{"x": 1}, {"x": 2}]}
 
 
-def test_gemini_api_is_the_fallback_after_groq(db, monkeypatch):
+def test_chatgpt_leads_once_logged_in_then_groq_then_gemini_api(db, monkeypatch):
+    from datetime import UTC, datetime
+
+    from app.models import ChatGPTAuth
+
     monkeypatch.setattr(ai.settings, "groq_api_key", "g")
     monkeypatch.setattr(ai.settings, "gemini_api_key", "k")
-    monkeypatch.setattr(ai.settings, "gemini_web_models", "gemini-3.6-flash")
+    monkeypatch.setattr(ai.settings, "chatgpt_models", "gpt-6-luna")
     monkeypatch.setattr(ai.settings, "gemini_api_models", "api-model")
+    assert not any(p["kind"] == "chatgpt" for p in ai.LLMClient(db).providers)  # not logged in: skipped
+    db.add(ChatGPTAuth(id=1, access_token="a", account_id="acc", expires_at=datetime.now(UTC)))
+    db.commit()
     models = [p["model"] for p in ai.LLMClient(db).providers]
+    assert models[0] == "chatgpt:gpt-6-luna"
     assert models.index("api-model") > models.index("openai/gpt-oss-20b")
-    assert models[-1].startswith("web:")
 
 
 def test_gold_set_is_well_formed():
