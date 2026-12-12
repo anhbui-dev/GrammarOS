@@ -214,6 +214,8 @@ def build_body(system: str, user: str, model: str, lite: bool) -> dict:
         "include": ["reasoning.encrypted_content"],
         "reasoning": {"effort": settings.chatgpt_reasoning_effort},
     }
+    if settings.chatgpt_service_tier:
+        body["service_tier"] = settings.chatgpt_service_tier
     if lite:
         body["input"].insert(0, {"role": "developer", "content": [{"type": "input_text", "text": system}]})
         body["instructions"] = ""
@@ -252,13 +254,16 @@ def generate(db: Session, system: str, user: str, model: str, timeout: float) ->
     row = _fresh(db)
     lite = bool(_model_info(row, model).get("use_responses_lite"))
     headers = {**_headers(row), "Accept": "text/event-stream", **({LITE_HEADER: "true"} if lite else {})}
-    with httpx.stream(
-        "POST", f"{BASE}/responses", json=build_body(system, user, model, lite), headers=headers, timeout=timeout
-    ) as r:
-        if r.status_code == 401:
-            raise NotConnected("ChatGPT từ chối token, hãy đăng nhập lại")
-        r.raise_for_status()
-        text = read_sse(r.iter_lines())
+    body = build_body(system, user, model, lite)
+    while True:
+        with httpx.stream("POST", f"{BASE}/responses", json=body, headers=headers, timeout=timeout) as r:
+            if r.status_code == 401:
+                raise NotConnected("ChatGPT từ chối token, hãy đăng nhập lại")
+            if r.status_code == 400 and body.pop("service_tier", None):
+                continue  # this plan or model has no fast mode: same call at normal speed
+            r.raise_for_status()
+            text = read_sse(r.iter_lines())
+        break
     if not text:
         raise RuntimeError("ChatGPT trả về rỗng")
     return text

@@ -1,5 +1,6 @@
 import base64
 import json
+from contextlib import contextmanager
 from datetime import UTC, datetime, timedelta
 from urllib.parse import parse_qs, urlparse
 
@@ -93,6 +94,24 @@ def test_lite_models_get_the_system_prompt_as_a_developer_message():
     assert plain["instructions"] == "sys" and [i["role"] for i in plain["input"]] == ["user"]
     lite = chatgpt_web.build_body("sys", "usr", "m", lite=True)
     assert lite["instructions"] == "" and [i["role"] for i in lite["input"]] == ["developer", "user"]
+
+
+def test_fast_mode_is_dropped_when_refused(db, monkeypatch):
+    later = datetime.now(UTC) + timedelta(hours=1)
+    db.add(ChatGPTAuth(id=1, access_token="a", account_id="acc", expires_at=later))
+    db.commit()
+    monkeypatch.setattr(chatgpt_web, "_model_info", lambda row, model: {})
+    tiers = []
+
+    @contextmanager
+    def fake_stream(method, url, json, headers, timeout):
+        tiers.append(json.get("service_tier"))
+        sse = 'data: {"type":"response.output_text.delta","delta":"ok"}'
+        yield httpx.Response(400 if "service_tier" in json else 200, text=sse, request=httpx.Request(method, url))
+
+    monkeypatch.setattr(httpx, "stream", fake_stream)
+    assert chatgpt_web.generate(db, "s", "u", "m", 5) == "ok"
+    assert tiers == ["priority", None]
 
 
 def test_admin_endpoints(client, db, monkeypatch):

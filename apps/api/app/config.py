@@ -20,6 +20,8 @@ class Settings(BaseSettings):
     # Empty string turns it off. Names come from GET {BASE}/models (the account's plan decides which exist).
     chatgpt_models: str = "gpt-6-luna"
     chatgpt_reasoning_effort: str = "low"
+    # "priority" is Codex's fast mode: quicker replies, the plan's quota drains faster. Empty string turns it off.
+    chatgpt_service_tier: str = "priority"
     llm_timeout_s: float = 30
     session_secret: str = "dev-secret"
     registration_open: bool = True  # set false on a public deployment once your account exists
