@@ -181,7 +181,7 @@ def test_chat_answers_about_the_screen(client, monkeypatch):
 
     seen = {}
 
-    def fake(db, q, history, screen, gp, record):
+    def fake(db, q, history, screen, gp, record, _band):
         seen.update(q=q, history=history, screen=screen, gp=gp and gp.id)
         return {"answer_vi": "Vì chủ ngữ là 'the number', số ít."}
 

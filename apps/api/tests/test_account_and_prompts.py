@@ -35,7 +35,7 @@ def test_password_change_signs_out_other_sessions(client):
 def test_new_situation_once_authored_ones_are_used(client, db, user, monkeypatch):
     made = []
 
-    def fake(_db, gp, existing):
+    def fake(_db, gp, existing, _band):
         made.append(len(existing))
         return {"prompt_vi": "Kể một việc bạn của bạn làm mỗi tối.", "model_answer": "My friend reads every night."}
 

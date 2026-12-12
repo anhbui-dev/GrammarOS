@@ -582,7 +582,7 @@ def _ai_grade(db, user, ex_prompt: str, response: str, gp: GrammarPoint | None) 
     if not ai_on(user):
         return "unclear", {"message": "AI đang tắt. Xem đáp án mẫu và tự đánh giá câu."}
     try:
-        ev = ai.evaluate_sentence(db, response, ex_prompt, gp)
+        ev = ai.evaluate_sentence(db, response, ex_prompt, gp, learning.example_band(db, user.id))
     except ai.AIUnavailable:
         msg = (
             "Chưa kiểm tra được câu này. Kết nối tới dịch vụ AI bị gián đoạn. "
@@ -639,7 +639,8 @@ def top_up_production(user_id, gp_id: str) -> None:
         if db.scalars(mine.where(Exercise.id.not_in(tried))).first():
             return
         try:
-            out = ai.make_production_prompt(db, gp, [e.prompt for e in db.scalars(mine)])
+            prompts = [e.prompt for e in db.scalars(mine)]
+            out = ai.make_production_prompt(db, gp, prompts, learning.example_band(db, user_id))
         except ai.AIUnavailable:
             return  # the authored situations simply repeat
         db.add(
@@ -1482,7 +1483,8 @@ def chat(body: ChatIn, user: User = Depends(current_user), db: Session = Depends
     gp = db.get(GrammarPoint, body.grammar_id) if body.grammar_id else None
     try:
         history = [t.model_dump() for t in body.history]
-        out = ai.chat_answer(db, body.question, history, body.screen, gp, learner_record(user, db))
+        band = learning.example_band(db, user.id)
+        out = ai.chat_answer(db, body.question, history, body.screen, gp, learner_record(user, db), band)
     except ai.AIUnavailable:
         raise HTTPException(503, "AI chưa trả lời được lúc này. Bạn thử lại sau ít phút nhé.") from None
     return {"answer_vi": out["answer_vi"], "ai_generated": True}

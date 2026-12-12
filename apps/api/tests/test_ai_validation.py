@@ -177,3 +177,13 @@ def test_gold_set_is_well_formed():
         assert f"id: {i['target']}\n" in points, i["target"]
         assert set(i.get("expected_tags", [])) <= set(ERROR_TAGS)
         assert (i["label"] == "error") == bool(i.get("expected_tags")), i["sentence"]
+
+
+def test_example_level_moves_half_a_band_per_window_of_sentences():
+    from app.learning import band_from
+
+    assert band_from([True] * 19) == 5.0  # not enough evidence yet
+    assert band_from([True] * 40) == 6.0
+    assert band_from([True] * 20 + [False] * 20) == 5.0
+    assert band_from([True] * 20 + [True, False] * 10) == 5.5  # between the two thresholds: stays
+    assert band_from([False] * 40) == 5.0 and band_from([True] * 400) == 7.5

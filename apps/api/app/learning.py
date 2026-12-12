@@ -208,6 +208,35 @@ def _acc(rows) -> float | None:
     return 100 * sum(r in OK for r in rows) / len(rows) if rows else None
 
 
+BAND_START, BAND_MAX, BAND_WINDOW = 5.0, 7.5, 20
+
+
+def band_from(clean: list[bool]) -> float:
+    """Oldest first. Each full window of sentences moves the level half a band: up at 80% clean, down under 50%."""
+    band = BAND_START
+    for i in range(0, len(clean) - BAND_WINDOW + 1, BAND_WINDOW):
+        share = sum(clean[i : i + BAND_WINDOW]) / BAND_WINDOW
+        band += 0.5 if share >= 0.8 else -0.5 if share < 0.5 else 0
+        band = min(max(band, BAND_START), BAND_MAX)
+    return band
+
+
+def example_band(db: Session, user_id) -> float:
+    """Level the AI writes its examples at: half a band above the learner. Not an IELTS score and never shown as one.
+    Evidence is the AI-checked sentences the learner wrote on the first try without hints."""
+    rows = db.execute(
+        select(Attempt.result, Attempt.feedback)
+        .where(Attempt.user_id == user_id, Attempt.grading_tier == "T3", Attempt.try_no == 1, Attempt.hint_level == 0)
+        .order_by(Attempt.created_at)
+    )
+    clean = [
+        r in OK and (f.get("naturalness") or {}).get("level") != "awkward"
+        for r, f in rows
+        if r != "unclear" and f and "verdict" in f
+    ]
+    return band_from(clean) + 0.5
+
+
 def mastery_rows(db: Session, user_id, gp_id: str | None = None) -> tuple[dict, dict]:
     """What mastery needs, newest first, per grammar point: two queries however many points, so /progress stays fast."""
     atts_q = (
