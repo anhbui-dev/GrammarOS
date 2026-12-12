@@ -18,7 +18,7 @@ class Settings(BaseSettings):
     gemini_api_models: str = "gemini-3.6-flash"
     # Unofficial: breaks when OpenAI changes the Codex backend. Used only after the owner has logged in.
     # Empty string turns it off. Names come from GET {BASE}/models (the account's plan decides which exist).
-    chatgpt_models: str = "gpt-6-luna,gpt-5.6-luna"
+    chatgpt_models: str = "gpt-6-luna"
     chatgpt_reasoning_effort: str = "low"
     llm_timeout_s: float = 30
     session_secret: str = "dev-secret"

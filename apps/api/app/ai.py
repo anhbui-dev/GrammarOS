@@ -221,6 +221,30 @@ Return json only, in this format:
    "tips_vi": ["..."]}}}}"""
 
 
+def repair_issues(out: dict, ctx: dict[str, str]) -> dict:
+    """Run before 23.4 so one bad issue does not throw away the whole reply: drop no-op corrections, and strip a
+    rule claim that the passage does not back, which makes that issue unsure instead of an error."""
+    issues = out.get("issues")
+    if not isinstance(issues, list):
+        return out
+    kept, downgraded = [], False
+    for it in issues:
+        if isinstance(it, dict):
+            if str(it.get("correction") or "").strip() == str(it.get("span") or "").strip():
+                continue
+            rule_id, quote = str(it.get("rule_id")), str(it.get("evidence_quote") or "")
+            passage = normalize(ctx.get(rule_id, ""), keep_case=True)
+            if not (quote and normalize(quote, keep_case=True) in passage):
+                it["rule_id"] = it["evidence_quote"] = None
+                if it.get("certainty") == "error":
+                    it["certainty"], downgraded = "needs_context", True
+        kept.append(it)
+    out["issues"] = kept
+    if downgraded and out.get("verdict") == "error" and not any(i.get("certainty") == "error" for i in kept):
+        out["verdict"] = "needs_context"
+    return out
+
+
 def issue_problems(issues: list, text: str, ctx: dict[str, str]) -> list[str]:
     """Per-issue checks of 23.4: enum tag, span really in the text, rule grounded in a passage, Vietnamese."""
     p: list[str] = []
@@ -239,7 +263,7 @@ def issue_problems(issues: list, text: str, ctx: dict[str, str]) -> list[str]:
         if not span or span not in text:
             p.append(f"issue {i}: span not found in learner text")
         corr = it.get("correction") or ""
-        if not corr or normalize(corr) == normalize(span):
+        if not corr or corr.strip() == span.strip():  # "i" -> "I" counts
             p.append(f"issue {i}: correction must differ from span")
         rule_id, quote = it.get("rule_id"), it.get("evidence_quote")
         if rule_id is not None:
@@ -313,7 +337,7 @@ def evaluate_sentence(db: Session, sentence: str, task_prompt: str, target: Gram
         "evaluate_sentence",
         system,
         user,
-        lambda o: validate_evaluation(o, clean, ctx),
+        lambda o: validate_evaluation(repair_issues(o, ctx), clean, ctx),
     )
 
 
@@ -347,7 +371,8 @@ def make_production_prompt(db: Session, gp: GrammarPoint, existing: list[str]) -
     out = LLMClient(db).complete("production_prompt", PROMPT_SYSTEM, user, validate, max_tokens=600)
     # the model sentence is shown to the learner as correct, so it must pass the same checker the learner faces
     check = evaluate_sentence(db, out["model_answer"], out["prompt_vi"], gp)
-    if not check["target_used"] or any(i["certainty"] == "error" for i in check["issues"]):
+    unsure = check.get("verdict") == "needs_context"
+    if unsure or not check["target_used"] or any(i["certainty"] == "error" for i in check["issues"]):
         raise AIUnavailable("model_answer_rejected")
     return {"prompt_vi": out["prompt_vi"], "model_answer": out["model_answer"]}
 
@@ -444,7 +469,11 @@ def check_writing_grammar(db: Session, text: str, task_text: str) -> dict:
     )
     system = WRITING_GRAMMAR_SYSTEM.format(tags=", ".join(ERROR_TAGS))
     out = LLMClient(db).complete(
-        "writing_grammar", system, user, lambda o: validate_writing_grammar(o, clean, ctx), max_tokens=3000
+        "writing_grammar",
+        system,
+        user,
+        lambda o: validate_writing_grammar(repair_issues(o, ctx), clean, ctx),
+        max_tokens=3000,
     )
     out["text"] = clean  # spans refer to this exact text; later edits are compared against it
     return out

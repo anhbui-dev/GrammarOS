@@ -68,6 +68,23 @@ def test_ungrounded_issue_allowed_only_as_suggestion():
     assert ai.validate_evaluation(o, SENT, CTX) == []
 
 
+def test_capital_i_and_final_stop_count_as_corrections():
+    o = good()
+    o["issues"][0].update(span="he", correction="He")
+    assert ai.validate_evaluation(o, "he has a car", CTX) == []
+
+
+def test_repair_keeps_the_reply_but_never_keeps_an_unbacked_error():
+    o = good()
+    o["issues"][0].update(evidence_quote="Quy tắc bịa ra.")
+    o["issues"].append({**o["issues"][0], "correction": "He have"})  # changes nothing
+    ai.repair_issues(o, CTX)
+    assert len(o["issues"]) == 1 and o["verdict"] == "needs_context"
+    assert (o["issues"][0]["certainty"], o["issues"][0]["rule_id"]) == ("needs_context", None)
+    assert ai.validate_evaluation(o, SENT, CTX) == []
+    assert ai.repair_issues(good(), CTX) == good()  # a grounded error is untouched
+
+
 def test_scrub_pii():
     assert ai.scrub_pii("mail me at a.b@x.com or 0912 345 678") == "mail me at [email] or [phone]"
 
