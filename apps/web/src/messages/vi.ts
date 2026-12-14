@@ -439,8 +439,8 @@ export const vi = {
   vocab: {
     title: "Sổ từ vựng",
     intro:
-      "Dán từ hoặc cụm từ bạn gặp ở ngoài, cách nhau bằng dấu phẩy. Từ đơn được AI đổi thành một chunk hay dùng; cụm từ được giữ nguyên. AI xếp mỗi cụm vào chủ đề IELTS phù hợp, rồi bạn ôn bằng cách dùng vài cụm cùng chủ đề trong một câu trả lời.",
-    addLabel: "Từ hoặc cụm từ, cách nhau bằng dấu phẩy",
+      "Dán từ, cụm từ hoặc cả câu, cả đoạn văn bạn gặp ở ngoài. Từ đơn được AI đổi thành một chunk hay dùng, cụm từ được giữ nguyên, câu văn được tách thành các chunk đáng học. AI xếp mỗi cụm vào chủ đề IELTS phù hợp, rồi bạn ôn bằng cách dùng vài cụm cùng chủ đề trong một câu trả lời.",
+    addLabel: "Từ, cụm từ hoặc cả câu văn",
     add: "Thêm vào sổ",
     adding: "AI đang tạo chunk và xếp chủ đề…",
     added: (n: number) => `Đã thêm ${n} cụm.`,

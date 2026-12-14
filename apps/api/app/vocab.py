@@ -17,7 +17,6 @@ from .models import Attempt, IdeaCluster, ReviewItem, Topic, User, VocabChunk
 
 router = APIRouter(prefix="/api/v1/vocab", dependencies=[Depends(current_user)])
 ai_on = ai.enabled_for
-MAX_ITEMS = 30
 COMBINE = 3  # chunks per practice round
 
 
@@ -75,26 +74,20 @@ def add_chunks(body: AddIn, user: User = Depends(current_user), db: Session = De
         for c in db.scalars(select(VocabChunk).where(VocabChunk.user_id == user.id))
         for x in (c.chunk, c.source_text)
     }
-    inputs, skipped = [], []
-    for raw in body.text.replace("\n", ",").split(","):
-        s = " ".join(raw.split()).strip(" .;")
-        if not s:
-            continue
-        if normalize(s) in have or normalize(s) in {normalize(x) for x in inputs}:
-            skipped.append(s)
-        else:
-            inputs.append(s[:120])
-    if len(inputs) > MAX_ITEMS:
-        raise HTTPException(422, f"Mỗi lần thêm tối đa {MAX_ITEMS} từ hoặc cụm từ.")
-    if not inputs:
-        return {"added": [], "skipped": skipped}
+    if len(ai.listed(body.text)) > ai.MAX_CHUNKS:
+        raise HTTPException(422, f"Mỗi lần thêm tối đa {ai.MAX_CHUNKS} từ hoặc cụm từ.")
     try:
-        made = ai.make_chunks(db, inputs, _topics(db))
+        made = ai.make_chunks(db, body.text, _topics(db))
     except ai.AIUnavailable:
         raise HTTPException(503, "AI chưa xử lý được lúc này. Bạn thử lại sau ít phút nhé.") from None
-    added = []
-    for src, m in zip(inputs, made, strict=True):
-        c = VocabChunk(user_id=user.id, source_text=src, **m)
+    added, skipped = [], []
+    for m in made:
+        keys = {normalize(m["chunk"]), normalize(m["source_text"])}
+        if keys & have:
+            skipped.append(m["source_text"])
+            continue
+        have |= keys
+        c = VocabChunk(user_id=user.id, **m)
         db.add(c)
         db.flush()
         added.append((c, learning.new_item(db, user.id, "chunk", ref_id=str(c.id))))

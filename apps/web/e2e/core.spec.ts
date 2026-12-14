@@ -172,7 +172,7 @@ test("vocab bank: words become chunks sorted by topic, then combined in practice
   test.setTimeout(150_000);
   await login(page);
   await page.goto("/vocab");
-  await page.getByPlaceholder("Từ hoặc cụm từ, cách nhau bằng dấu phẩy").fill("commute, pack light");
+  await page.getByPlaceholder("Từ, cụm từ hoặc cả câu văn").fill("commute, pack light");
   await page.getByRole("button", { name: "Thêm vào sổ" }).click();
   await expect(page.getByText(/Đã thêm \d+ cụm|Đã có trong sổ/)).toBeVisible({ timeout: 90_000 });
   await expect(page.getByText("pack light").first()).toBeVisible();

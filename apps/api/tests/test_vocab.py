@@ -3,9 +3,10 @@ from app import ai, vocab
 V = "/api/v1/vocab"
 
 
-def _fake_chunks(db, inputs, topics):
+def _fake_chunks(db, text, topics):
     return [
         {
+            "source_text": s,
             "chunk": "a minimalistic lifestyle" if s == "minimalistic" else s,
             "converted": len(s.split()) == 1,
             "pos": "noun phrase",
@@ -13,7 +14,7 @@ def _fake_chunks(db, inputs, topics):
             "example": f"I like {s}.",
             "topic_id": "topic_tourism" if "pack" in s or "minimal" in s else None,
         }
-        for s in inputs
+        for s in ai.listed(text)
     ]
 
 
@@ -24,6 +25,7 @@ def test_add_sorts_skips_duplicates_and_practices(client, monkeypatch):
     r = client.post(V, json={"text": "minimalistic, pack light,\nleave behind, Pack light, "}).json()
     assert [c["chunk"] for c in r["added"]] == ["a minimalistic lifestyle", "pack light", "leave behind"]
     assert r["skipped"] == ["Pack light"]
+    assert client.post(V, json={"text": ", ".join(["a"] * 31)}).status_code == 422
     assert client.post(V, json={"text": "minimalistic"}).json() == {"added": [], "skipped": ["minimalistic"]}
 
     data = client.get(V).json()
@@ -59,19 +61,30 @@ def test_add_sorts_skips_duplicates_and_practices(client, monkeypatch):
 
 def test_chunk_validation():
     good = {
+        "source": "minimalistic",
         "chunk": "a minimalistic lifestyle",
         "pos": "noun phrase",
         "meaning_vi": "lối sống tối giản",
         "example": "She lives a minimalistic lifestyle.",
         "topic_id": "other",
     }
-    assert ai.validate_chunks({"items": [good]}, ["minimalistic"], {"topic_tourism"}) == []
-    assert ai.validate_chunks({"items": [{**good, "chunk": "simple living"}]}, ["minimalistic"], set())
-    assert ai.validate_chunks({"items": [{**good, "topic_id": "topic_x"}]}, ["minimalistic"], set())
-    assert ai.validate_chunks({"items": [{**good, "meaning_vi": "simple"}]}, ["minimalistic"], set())
-    assert ai.validate_chunks({"items": []}, ["minimalistic"], set())
-    # a phrase is kept as typed, so only its example is checked against it
-    assert ai.validate_chunks({"items": [{**good, "example": "We packed light."}]}, ["pack light"], set()) == []
+    def check(items, text="minimalistic"):
+        return ai.validate_chunks({"items": items}, text, {"topic_tourism"})
+
+    assert check([good]) == []
+    assert check([{**good, "chunk": "simple living"}])
+    assert check([{**good, "topic_id": "topic_x"}])
+    assert check([{**good, "meaning_vi": "simple"}])
+    assert check([])
+    assert check([good], "minimalistic, commute") == ["missing an item for 'commute'"]
+    # running text: the chunk is the dictionary form of words copied from the sentence
+    sentence = "Last year I finally gave up smoking, and it was hard."
+    gave = {**good, "source": "gave up smoking", "chunk": "give up smoking", "example": "You should give up smoking."}
+    assert ai.listed(sentence) == [] and check([gave], sentence) == []
+    assert check([{**gave, "source": "quit smoking"}], sentence)  # not in the text
+    way = {**good, "source": "went out of their way", "chunk": "go out of one's way",
+           "example": "They go out of their way to help."}
+    assert check([way], "Locals went out of their way.") == []  # a placeholder need not appear in the example
 
     chunks = {"1": "pack light", "2": "leave behind"}
     ok = {
